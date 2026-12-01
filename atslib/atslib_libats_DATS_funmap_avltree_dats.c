@@ -1147,7 +1147,7 @@ ATSLIB_056_libats_056_funmap_avltree__funmap_foreach__fwork__16(atstyvar_type(ke
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret29) ;
-ATStmpdec(tmp30, atstkind_type(atstype_ptrk)) ;
+ATStmpdec(tmp30, atsrefarg1_type(atstyvar_type(env))) ;
 ATStmpdec(tmp31, atstyvar_type(ki2)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -1155,14 +1155,14 @@ ATSINSflab(__patsflab_funmap_foreach__fwork):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp30, ATSPMVcastfn(ptr1_vtake, atstkind_type(atstype_ptrk), arg2)) ;
+ATSINSmove(tmp30, arg2) ;
 ATSINSmove(tmp31, PMVtmpltcst(funmap_flistize$fopr<S2Evar(key(4561)), S2Evar(itm(4562))><S2Evar(ki2(4563))>)(arg0, arg1)) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove_void(tmpret29, PMVtmpltcst(qstruct_insert<S2Evar(ki2(4563))>)(ATSPMVrefarg1(tmp30), tmp31)) ;
+ATSINSmove_void(tmpret29, PMVtmpltcst(qstruct_insert<S2Evar(ki2(4563))>)(ATSPMVrefarg1(ATSPMVcastfn(ptr1_vtake, atstkind_type(atstype_ptrk), tmp30)), tmp31)) ;
 
 /*
 INSletpop()

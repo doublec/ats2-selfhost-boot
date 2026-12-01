@@ -2150,8 +2150,8 @@ letpush(beg)
 */
 ATSINSmove(tmp121, _057_src2_057_pats_stacst2_056_sats__s2cstref_get_cst(arg1)) ;
 
-ATSINSmove(tmp122, ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), ATSderef(arg0, atstkind_type(atstype_ptrk)))) ;
-ATSINSmove(tmp123, _057_src2_057_pats_staexp2_056_sats__s2cstmap_add(tmp122, tmp121, arg2)) ;
+ATSINSmove(tmp122, ATSderef(arg0, atstkind_type(atstype_ptrk))) ;
+ATSINSmove(tmp123, _057_src2_057_pats_staexp2_056_sats__s2cstmap_add(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp122), tmp121, arg2)) ;
 
 /*
 letpush(end)

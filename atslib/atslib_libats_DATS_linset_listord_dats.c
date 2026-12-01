@@ -2333,7 +2333,7 @@ ATStmpdec(tmp100, atstkind_t0ype(atstype_int)) ;
 ATStmpdec(tmp101, atstkind_t0ype(atstype_bool)) ;
 ATStmpdec(tmp102, atstkind_t0ype(atstype_bool)) ;
 ATStmpdec(tmp103, atstype_boxed) ;
-ATStmpdec(tmp104, atstkind_type(atstype_ptrk)) ;
+ATStmpdec(tmp104, atstype_datconptr) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_takeout_43):
@@ -2392,13 +2392,13 @@ INSletpop()
 letpush(beg)
 */
 ATSINSmove(tmp103, ATSSELcon(tmp97, postiats_tysum_13, atslab__1)) ;
-ATSINSmove(tmp104, ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), ATSderef(arg0, atstype_datconptr))) ;
+ATSINSmove(tmp104, ATSderef(arg0, atstype_datconptr)) ;
 ATSINSstore(ATSderef(arg0, atstkind_type(atstype_ptrk)), tmp103) ;
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret96, tmp104) ;
+ATSINSmove(tmpret96, ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), tmp104)) ;
 /*
 INSletpop()
 */

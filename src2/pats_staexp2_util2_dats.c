@@ -4066,11 +4066,11 @@ ATSreturn(tmpret192) ;
 
 ATSextern()
 atstkind_t0ype(atstype_bool)
-_057_src2_057_pats_staexp2_util_056_sats__s2hnf_syneq(atstkind_type(atstype_ptrk) arg0, atstkind_type(atstype_ptrk) arg1)
+_057_src2_057_pats_staexp2_util_056_sats__s2hnf_syneq(atstkind_type(atstype_ptrk) volatile arg0, atstkind_type(atstype_ptrk) volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret193, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp194, atstype_exnconptr) ;
+ATStmpdec_volatile(tmpret193, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec_volatile(tmp194, atstype_exnconptr) ;
 // ATStmpdec_void(tmp195) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -4115,11 +4115,11 @@ ATSreturn(tmpret193) ;
 
 ATSextern()
 atstkind_t0ype(atstype_bool)
-_057_src2_057_pats_staexp2_util_056_sats__s2exp_syneq(atstype_boxed arg0, atstype_boxed arg1)
+_057_src2_057_pats_staexp2_util_056_sats__s2exp_syneq(atstype_boxed volatile arg0, atstype_boxed volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret196, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp197, atstype_exnconptr) ;
+ATStmpdec_volatile(tmpret196, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec_volatile(tmp197, atstype_exnconptr) ;
 // ATStmpdec_void(tmp198) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -4164,11 +4164,11 @@ ATSreturn(tmpret196) ;
 
 ATSextern()
 atstkind_t0ype(atstype_bool)
-_057_src2_057_pats_staexp2_util_056_sats__s2explst_syneq(atstype_boxed arg0, atstype_boxed arg1)
+_057_src2_057_pats_staexp2_util_056_sats__s2explst_syneq(atstype_boxed volatile arg0, atstype_boxed volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret199, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp200, atstype_exnconptr) ;
+ATStmpdec_volatile(tmpret199, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec_volatile(tmp200, atstype_exnconptr) ;
 // ATStmpdec_void(tmp201) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -4508,11 +4508,11 @@ ATSreturn_void(tmpret219) ;
 
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-s2eff_syneq_52(atstype_boxed arg0, atstype_boxed arg1)
+s2eff_syneq_52(atstype_boxed volatile arg0, atstype_boxed volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret226, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp227, atstype_exnconptr) ;
+ATStmpdec_volatile(tmpret226, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec_volatile(tmp227, atstype_exnconptr) ;
 // ATStmpdec_void(tmp228) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -4682,11 +4682,11 @@ ATSreturn_void(tmpret229) ;
 
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-s2lab_syneq_54(atstype_boxed arg0, atstype_boxed arg1)
+s2lab_syneq_54(atstype_boxed volatile arg0, atstype_boxed volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret243, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp244, atstype_exnconptr) ;
+ATStmpdec_volatile(tmpret243, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec_volatile(tmp244, atstype_exnconptr) ;
 // ATStmpdec_void(tmp245) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -4731,11 +4731,11 @@ ATSreturn(tmpret243) ;
 
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-s2lablst_syneq_55(atstype_boxed arg0, atstype_boxed arg1)
+s2lablst_syneq_55(atstype_boxed volatile arg0, atstype_boxed volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret246, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp247, atstype_exnconptr) ;
+ATStmpdec_volatile(tmpret246, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec_volatile(tmp247, atstype_exnconptr) ;
 // ATStmpdec_void(tmp248) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()

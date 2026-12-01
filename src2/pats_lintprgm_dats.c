@@ -2358,13 +2358,13 @@ tmparg = S2Evar(a(8909))
 tmpsub = None()
 */
 atstyvar_type(a)
-_057_src2_057_pats_lintprgm_056_sats__myintvec_cffgcd__35(atsrefarg0_type(atstkind_type(atstype_ptrk)) arg0, atstkind_t0ype(atstype_int) arg1)
+_057_src2_057_pats_lintprgm_056_sats__myintvec_cffgcd__35(atsrefarg0_type(atstkind_type(atstype_ptrk)) volatile arg0, atstkind_t0ype(atstype_int) volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret136, atstyvar_type(a)) ;
-ATStmpdec(tmpref137, atstyvar_type(a)) ;
+ATStmpdec_volatile(tmpret136, atstyvar_type(a)) ;
+ATStmpdec_volatile(tmpref137, atstyvar_type(a)) ;
 // ATStmpdec_void(tmp138) ;
-ATStmpdec(tmp139, atstype_exnconptr) ;
+ATStmpdec_volatile(tmp139, atstype_exnconptr) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_myintvec_cffgcd):
@@ -2405,7 +2405,7 @@ INSletpop()
 letpush(end)
 */
 
-ATSINSmove_void(tmp138, PMVtmpltvar(myintvec_cffgcd_main$4884(0)<S2Evar(a(8909))>)(ATSPMVrefarg0(ATSPMVcastfn(__cast, atstkind_type(atstype_ptrk), ATSPMVcastfn(__cast, atstkind_type(atstype_ptrk), ATSPMVrefarg0(arg0)))), arg1, ATSPMVptrof(tmpref137))) ;
+ATSINSmove_void(tmp138, PMVtmpltvar(myintvec_cffgcd_main$4884(0)<S2Evar(a(8909))>)(ATSPMVrefarg0(ATSPMVcastfn(__cast, atstkind_type(atstype_ptrk), ATSPMVcastfn(__cast, atstkind_type(atstype_ptrk), ATSPMVrefarg0(arg0)))), arg1, ATSPMVptrof_volatile(tmpref137))) ;
 
 /*
 INSletpop()

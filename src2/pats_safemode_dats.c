@@ -172,8 +172,9 @@ patsopt_safemode_nodollar (atstype_ptr name)
 
 /* the deny list of pervasive prelude names (an audit of the prelude
    and its review), of narrowing conversions (#90; size2socklen is in
-   libats), of p2tr_wvar (#138) and of libats refcnt_vtakeout (#152):
-   name, reason; a name ending in '*' is a prefix (per-kind instances) */
+   libats), of p2tr_wvar (#138), of libats refcnt_vtakeout (#152) and
+   of the libats vStrptr getters whose string is freed under the
+   borrow (#162, #163): name, reason; a name ending in '*' is a prefix (per-kind instances) */
 static const char *patsopt_safemode_denied_tbl[][2] = {
   { "praxi_int", "an axiom that makes a value from nothing" },
   { "praxi_ptr", "an axiom that makes a value from nothing" },
@@ -190,6 +191,18 @@ static const char *patsopt_safemode_denied_tbl[][2] = {
   { "refcnt_vtakeout",
     "the handle stays usable while the view is out, so a decref frees the"
     " cell under it, and two calls give two views of one cell (#152)" },
+  { "stringbuf_get_strptr",
+    "the string points into the buffer, which stays usable while the"
+    " string is out, so stringbuf_free frees it under the borrow (#162)" },
+  { "dlerror",
+    "the next dlerror call frees the string while it is still borrowed"
+    " (#163)" },
+  { "dirent_get_d_name",
+    "the string points into the dirent, which can go away while the"
+    " string is borrowed (#163)" },
+  { "direntp_get_d_name",
+    "the string points into the entry, which direntp_free frees while"
+    " the string is borrowed (#163)" },
   { "fileref_close", "it frees a non-linear file handle" },
   { "arrayptr_objectify",
     "arrayptr_free frees what it gives without its mfree_ngc_v proof" },

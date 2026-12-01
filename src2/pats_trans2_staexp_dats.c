@@ -20717,7 +20717,7 @@ ATSINSmove_void(tmp1556, aux_314(ATSPMVrefarg1(ATSPMVptrof(tmpref1538)), arg3)) 
 /*
 INSletpop()
 */
-ATSINSmove(tmp1557, ATSPMVcastfn(list_of_list_vt, atstype_boxed, tmpref1538)) ;
+ATSINSmove(tmp1557, tmpref1538) ;
 /*
 letpush(beg)
 */
@@ -21033,7 +21033,7 @@ ATSINSmove(tmp1649, ATSPMVi0nt(1)) ;
 ATSINSmove(tmp1649, ATSPMVi0nt(0)) ;
 } /* ATSendif */
 } /* ATSendif */
-ATSINSmove(tmp1650, _057_src2_057_pats_staexp2_056_sats__d2con_make(tmp1648, arg4, tmp1577, arg0, tmp1649, tmp1557, tmp1562, tmp1576, tmp1579)) ;
+ATSINSmove(tmp1650, _057_src2_057_pats_staexp2_056_sats__d2con_make(tmp1648, arg4, tmp1577, arg0, tmp1649, ATSPMVcastfn(list_of_list_vt, atstype_boxed, tmp1557), tmp1562, tmp1576, tmp1579)) ;
 
 ATSINSmove_void(tmp1651, _057_src2_057_pats_trans2_env_056_sats__the_d2expenv_add_dcon(tmp1650)) ;
 

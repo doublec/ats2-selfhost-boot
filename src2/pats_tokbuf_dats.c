@@ -2745,7 +2745,7 @@ _057_src2_057_pats_tokbuf_056_sats__tokbuf_get_token(atsrefarg1_type(pats_tokbuf
 {
 /* tmpvardeclst(beg) */
 ATStmpdec(tmpret152, atstype_boxed) ;
-ATStmpdec(tmp153, atstkind_t0ype(atstype_size)) ;
+ATStmpdec(tmp153, atstkind_t0ype(atstype_uint)) ;
 ATStmpdec(tmp154, atstkind_t0ype(atstype_size)) ;
 ATStmpdec(tmp156, atstkind_t0ype(atstype_bool)) ;
 ATStmpdec(tmp167, atstype_boxed) ;
@@ -2761,19 +2761,19 @@ ATSINSflab(__patsflab_tokbuf_get_token):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp153, ATSPMVcastfn(u2sz1, atstkind_t0ype(atstype_size), ATSSELfltrec(ATSderef(arg0, pats_tokbuf_struct), pats_tokbuf_struct, ntok))) ;
+ATSINSmove(tmp153, ATSSELfltrec(ATSderef(arg0, pats_tokbuf_struct), pats_tokbuf_struct, ntok)) ;
 ATSINSmove(tmp154, ATSLIB_056_libats_056_deqarray__deqarray_get_size__37__4(ATSPMVrefarg0(ATSSELfltrec(ATSderef(arg0, pats_tokbuf_struct), pats_tokbuf_struct, tbuf)))) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove(tmp156, atspre_g1uint_lt_size(tmp153, tmp154)) ;
+ATSINSmove(tmp156, atspre_g1uint_lt_size(ATSPMVcastfn(u2sz1, atstkind_t0ype(atstype_size), tmp153), tmp154)) ;
 
 ATSif(
 tmp156
 ) ATSthen() {
-ATSINSmove(tmpret152, ATSLIB_056_libats_056_deqarray__deqarray_get_at__76__1(ATSPMVrefarg0(ATSSELfltrec(ATSderef(arg0, pats_tokbuf_struct), pats_tokbuf_struct, tbuf)), tmp153)) ;
+ATSINSmove(tmpret152, ATSLIB_056_libats_056_deqarray__deqarray_get_at__76__1(ATSPMVrefarg0(ATSSELfltrec(ATSderef(arg0, pats_tokbuf_struct), pats_tokbuf_struct, tbuf)), ATSPMVcastfn(u2sz1, atstkind_t0ype(atstype_size), tmp153))) ;
 
 } ATSelse() {
 /*

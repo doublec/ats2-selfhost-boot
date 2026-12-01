@@ -1968,7 +1968,7 @@ ibranch-mbody:
 /*
 letpush(beg)
 */
-ATSINSmove(tmp39, ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmpref23)) ;
+ATSINSmove(tmp39, tmpref23) ;
 ATScaseof_beg()
 /*
 ** ibranchlst-beg
@@ -1978,7 +1978,7 @@ ATSINSlab(__atstmplab2):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp46, patsopt_strcasecmp(tmp39, ATSPMVstring("U"))) ;
+ATSINSmove(tmp46, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("U"))) ;
 
 ATSINSmove(tmp41, ATSLIB_056_prelude__eq_g0int_int__21__1(tmp46, ATSPMVi0nt(0))) ;
 
@@ -1996,7 +1996,7 @@ ATSINSlab(__atstmplab3):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp50, patsopt_strcasecmp(tmp39, ATSPMVstring("L"))) ;
+ATSINSmove(tmp50, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("L"))) ;
 
 ATSINSmove(tmp47, ATSLIB_056_prelude__eq_g0int_int__21__2(tmp50, ATSPMVi0nt(0))) ;
 
@@ -2014,7 +2014,7 @@ ATSINSlab(__atstmplab4):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp54, patsopt_strcasecmp(tmp39, ATSPMVstring("UL"))) ;
+ATSINSmove(tmp54, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("UL"))) ;
 
 ATSINSmove(tmp51, ATSLIB_056_prelude__eq_g0int_int__21__3(tmp54, ATSPMVi0nt(0))) ;
 
@@ -2032,7 +2032,7 @@ ATSINSlab(__atstmplab5):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp58, patsopt_strcasecmp(tmp39, ATSPMVstring("LU"))) ;
+ATSINSmove(tmp58, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("LU"))) ;
 
 ATSINSmove(tmp55, ATSLIB_056_prelude__eq_g0int_int__21__4(tmp58, ATSPMVi0nt(0))) ;
 
@@ -2050,7 +2050,7 @@ ATSINSlab(__atstmplab6):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp62, patsopt_strcasecmp(tmp39, ATSPMVstring("LL"))) ;
+ATSINSmove(tmp62, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("LL"))) ;
 
 ATSINSmove(tmp59, ATSLIB_056_prelude__eq_g0int_int__21__5(tmp62, ATSPMVi0nt(0))) ;
 
@@ -2068,7 +2068,7 @@ ATSINSlab(__atstmplab7):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp66, patsopt_strcasecmp(tmp39, ATSPMVstring("ULL"))) ;
+ATSINSmove(tmp66, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("ULL"))) ;
 
 ATSINSmove(tmp63, ATSLIB_056_prelude__eq_g0int_int__21__6(tmp66, ATSPMVi0nt(0))) ;
 
@@ -2086,7 +2086,7 @@ ATSINSlab(__atstmplab8):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp70, patsopt_strcasecmp(tmp39, ATSPMVstring("LLU"))) ;
+ATSINSmove(tmp70, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp39), ATSPMVstring("LLU"))) ;
 
 ATSINSmove(tmp67, ATSLIB_056_prelude__eq_g0int_int__21__7(tmp70, ATSPMVi0nt(0))) ;
 
@@ -3090,7 +3090,7 @@ INSletpop()
 } ATSelse() {
 ATSINSmove_void(tmp113, ATSPMVempty()) ;
 } /* ATSendif */
-ATSINSmove(tmp126, ATSPMVcastfn(g1ofg0_string, atstkind_type(atstype_ptrk), tmpref112)) ;
+ATSINSmove(tmp126, tmpref112) ;
 ATScaseof_beg()
 /*
 ** ibranchlst-beg
@@ -3102,7 +3102,7 @@ ATSINSlab(__atstmplab55):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmp127, _057_src2_057_pats_intinf_056_sats__intinf_make_base_string_ofs(ATSPMVi0nt(8), tmp126, ATSPMVi0nt(1))) ;
+ATSINSmove(tmp127, _057_src2_057_pats_intinf_056_sats__intinf_make_base_string_ofs(ATSPMVi0nt(8), ATSPMVcastfn(g1ofg0_string, atstkind_type(atstype_ptrk), tmp126), ATSPMVi0nt(1))) ;
 
 ATSbranch_end()
 
@@ -3113,7 +3113,7 @@ ATSINSlab(__atstmplab57):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmp127, _057_src2_057_pats_intinf_056_sats__intinf_make_base_string_ofs(ATSPMVi0nt(16), tmp126, ATSPMVi0nt(2))) ;
+ATSINSmove(tmp127, _057_src2_057_pats_intinf_056_sats__intinf_make_base_string_ofs(ATSPMVi0nt(16), ATSPMVcastfn(g1ofg0_string, atstkind_type(atstype_ptrk), tmp126), ATSPMVi0nt(2))) ;
 
 ATSbranch_end()
 
@@ -3122,7 +3122,7 @@ ATSINSlab(__atstmplab58):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmp127, _057_src2_057_pats_intinf_056_sats__intinf_make_base_string_ofs(ATSPMVi0nt(10), tmp126, ATSPMVi0nt(0))) ;
+ATSINSmove(tmp127, _057_src2_057_pats_intinf_056_sats__intinf_make_base_string_ofs(ATSPMVi0nt(10), ATSPMVcastfn(g1ofg0_string, atstkind_type(atstype_ptrk), tmp126), ATSPMVi0nt(0))) ;
 
 ATSbranch_end()
 
@@ -3143,7 +3143,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmp128, __free_45(tmp126)) ;
+ATSINSmove_void(tmp128, __free_45(ATSPMVcastfn(g1ofg0_string, atstkind_type(atstype_ptrk), tmp126))) ;
 
 /*
 INSletpop()
@@ -3197,7 +3197,7 @@ ibranch-mbody:
 /*
 letpush(beg)
 */
-ATSINSmove(tmp134, ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmpref111)) ;
+ATSINSmove(tmp134, tmpref111) ;
 ATScaseof_beg()
 /*
 ** ibranchlst-beg
@@ -3207,7 +3207,7 @@ ATSINSlab(__atstmplab61):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp139, patsopt_strcasecmp(tmp134, ATSPMVstring("U"))) ;
+ATSINSmove(tmp139, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("U"))) ;
 
 ATSINSmove(tmp136, ATSLIB_056_prelude__eq_g0int_int__21__8(tmp139, ATSPMVi0nt(0))) ;
 
@@ -3225,7 +3225,7 @@ ATSINSlab(__atstmplab62):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp143, patsopt_strcasecmp(tmp134, ATSPMVstring("L"))) ;
+ATSINSmove(tmp143, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("L"))) ;
 
 ATSINSmove(tmp140, ATSLIB_056_prelude__eq_g0int_int__21__9(tmp143, ATSPMVi0nt(0))) ;
 
@@ -3243,7 +3243,7 @@ ATSINSlab(__atstmplab63):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp147, patsopt_strcasecmp(tmp134, ATSPMVstring("UL"))) ;
+ATSINSmove(tmp147, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("UL"))) ;
 
 ATSINSmove(tmp144, ATSLIB_056_prelude__eq_g0int_int__21__10(tmp147, ATSPMVi0nt(0))) ;
 
@@ -3261,7 +3261,7 @@ ATSINSlab(__atstmplab64):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp151, patsopt_strcasecmp(tmp134, ATSPMVstring("LU"))) ;
+ATSINSmove(tmp151, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("LU"))) ;
 
 ATSINSmove(tmp148, ATSLIB_056_prelude__eq_g0int_int__21__11(tmp151, ATSPMVi0nt(0))) ;
 
@@ -3279,7 +3279,7 @@ ATSINSlab(__atstmplab65):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp155, patsopt_strcasecmp(tmp134, ATSPMVstring("LL"))) ;
+ATSINSmove(tmp155, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("LL"))) ;
 
 ATSINSmove(tmp152, ATSLIB_056_prelude__eq_g0int_int__21__12(tmp155, ATSPMVi0nt(0))) ;
 
@@ -3297,7 +3297,7 @@ ATSINSlab(__atstmplab66):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp159, patsopt_strcasecmp(tmp134, ATSPMVstring("ULL"))) ;
+ATSINSmove(tmp159, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("ULL"))) ;
 
 ATSINSmove(tmp156, ATSLIB_056_prelude__eq_g0int_int__21__13(tmp159, ATSPMVi0nt(0))) ;
 
@@ -3315,7 +3315,7 @@ ATSINSlab(__atstmplab67):
 /*
 ibranch-guard:
 */
-ATSINSmove(tmp163, patsopt_strcasecmp(tmp134, ATSPMVstring("LLU"))) ;
+ATSINSmove(tmp163, patsopt_strcasecmp(ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp134), ATSPMVstring("LLU"))) ;
 
 ATSINSmove(tmp160, ATSLIB_056_prelude__eq_g0int_int__21__14(tmp163, ATSPMVi0nt(0))) ;
 

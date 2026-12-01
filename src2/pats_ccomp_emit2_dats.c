@@ -1762,6 +1762,7 @@ ATSdyncst_extfun(_057_src2_057_pats_ccomp_056_sats__emit2_funlab, (atstkind_type
 ATSdyncst_extfun(_057_src2_057_pats_ccomp_056_sats__emit_primvalist, (atstkind_type(atstype_ptrk), atstype_boxed), atsvoid_t0ype) ;
 ATSdyncst_extfun(_057_src2_057_pats_ccomp_056_sats__d2env_get_type, (atstkind_type(atstype_ptrk)), atstype_boxed) ;
 ATSdyncst_extfun(_057_src2_057_pats_histaexp_056_sats__hisexp_is_void, (atstype_boxed), atstkind_t0ype(atstype_bool)) ;
+ATSdyncst_extfun(_057_src2_057_pats_ccomp_056_sats__emit_get_volatile, (), atstkind_t0ype(atstype_bool)) ;
 /*
 dyncstlst-declaration(end)
 */
@@ -4025,9 +4026,11 @@ ATStmpdec(tmp221, atstkind_t0ype(atstype_int)) ;
 ATStmpdec(tmp223, atstkind_t0ype(atstype_bool)) ;
 // ATStmpdec_void(tmp226) ;
 // ATStmpdec_void(tmp227) ;
-// ATStmpdec_void(tmp228) ;
-ATStmpdec(tmp229, atstkind_t0ype(atstype_int)) ;
-ATStmpdec(tmp230, atstkind_t0ype(atstype_int)) ;
+ATStmpdec(tmp228, atstkind_t0ype(atstype_bool)) ;
+// ATStmpdec_void(tmp229) ;
+// ATStmpdec_void(tmp230) ;
+ATStmpdec(tmp231, atstkind_t0ype(atstype_int)) ;
+ATStmpdec(tmp232, atstkind_t0ype(atstype_int)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_loop_36):
@@ -4093,24 +4096,34 @@ ATSINSmove_void(tmp222, ATSPMVempty()) ;
 } /* ATSendif */
 ATSINSmove_void(tmp226, _057_src2_057_pats_ccomp_056_sats__emit_hisexp(arg0, tmp218)) ;
 
-ATSINSmove_void(tmp227, atspre_fprint_string(arg0, ATSPMVstring(" arg"))) ;
+ATSINSmove(tmp228, _057_src2_057_pats_ccomp_056_sats__emit_get_volatile()) ;
 
-ATSINSmove_void(tmp228, atspre_fprint_int(arg0, arg4)) ;
+ATSif(
+tmp228
+) ATSthen() {
+ATSINSmove_void(tmp227, _057_src2_057_pats_ccomp_056_sats__emit_text(arg0, ATSPMVstring(" volatile"))) ;
+
+} ATSelse() {
+ATSINSmove_void(tmp227, ATSPMVempty()) ;
+} /* ATSendif */
+ATSINSmove_void(tmp229, atspre_fprint_string(arg0, ATSPMVstring(" arg"))) ;
+
+ATSINSmove_void(tmp230, atspre_fprint_int(arg0, arg4)) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove(tmp229, atspre_g0int_add_int(arg1, ATSPMVi0nt(1))) ;
+ATSINSmove(tmp231, atspre_g0int_add_int(arg1, ATSPMVi0nt(1))) ;
 
-ATSINSmove(tmp230, atspre_g0int_add_int(arg4, ATSPMVi0nt(1))) ;
+ATSINSmove(tmp232, atspre_g0int_add_int(arg4, ATSPMVi0nt(1))) ;
 
 ATStailcal_beg()
 ATSINSmove_tlcal(apy0, arg0) ;
-ATSINSmove_tlcal(apy1, tmp229) ;
+ATSINSmove_tlcal(apy1, tmp231) ;
 ATSINSmove_tlcal(apy2, tmp219) ;
 ATSINSmove_tlcal(apy3, arg3) ;
-ATSINSmove_tlcal(apy4, tmp230) ;
+ATSINSmove_tlcal(apy4, tmp232) ;
 ATSINSargmove_tlcal(arg0, apy0) ;
 ATSINSargmove_tlcal(arg1, apy1) ;
 ATSINSargmove_tlcal(arg2, apy2) ;

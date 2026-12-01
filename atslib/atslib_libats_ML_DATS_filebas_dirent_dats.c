@@ -1195,14 +1195,14 @@ ATSLIB_056_libats_056_qlist__qstruct_initize__23(atsrefarg1_type(atslib_qlist_st
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret52) ;
-ATStmpdec(tmp53, atstkind_type(atstype_ptrk)) ;
+ATStmpdec(tmp53, atsrefarg1_type(atslib_qlist_struct)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_qstruct_initize):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp53, ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), arg0)) ;
+ATSINSmove(tmp53, arg0) ;
 #if(0)
 
 #endif
@@ -1210,7 +1210,7 @@ ATSINSmove(tmp53, ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), arg0)) ;
 letpush(end)
 */
 
-ATSINSstore(ATSSELcon(tmp53, postiats_tysum_2, atslab__1), ATSPMVptrof(ATSSELcon(tmp53, postiats_tysum_2, atslab__0))) ;
+ATSINSstore(ATSSELcon(ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), tmp53), postiats_tysum_2, atslab__1), ATSPMVptrof(ATSSELcon(ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), tmp53), postiats_tysum_2, atslab__0))) ;
 ATSINSmove_void(tmpret52, ATSPMVempty()) ;
 /*
 INSletpop()
@@ -1231,14 +1231,14 @@ ATSLIB_056_libats_056_qlist__qstruct_initize__23__1(atsrefarg1_type(atslib_qlist
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret52__1) ;
-ATStmpdec(tmp53__1, atstkind_type(atstype_ptrk)) ;
+ATStmpdec(tmp53__1, atsrefarg1_type(atslib_qlist_struct)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_qstruct_initize):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp53__1, ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), arg0)) ;
+ATSINSmove(tmp53__1, arg0) ;
 #if(0)
 
 #endif
@@ -1246,7 +1246,7 @@ ATSINSmove(tmp53__1, ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), arg0))
 letpush(end)
 */
 
-ATSINSstore(ATSSELcon(tmp53__1, postiats_tysum_2, atslab__1), ATSPMVptrof(ATSSELcon(tmp53__1, postiats_tysum_2, atslab__0))) ;
+ATSINSstore(ATSSELcon(ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), tmp53__1), postiats_tysum_2, atslab__1), ATSPMVptrof(ATSSELcon(ATSPMVcastfn(castvwtp0, atstkind_type(atstype_ptrk), tmp53__1), postiats_tysum_2, atslab__0))) ;
 ATSINSmove_void(tmpret52__1, ATSPMVempty()) ;
 /*
 INSletpop()
@@ -1336,7 +1336,7 @@ ATSLIB_056_libats_056_qlist__qlist_takeout_list__27(atsrefarg0_type(atstkind_typ
 /* tmpvardeclst(beg) */
 ATStmpdec(tmpret63, atstype_boxed) ;
 // ATStmpdec_void(tmp64) ;
-ATStmpdec(tmp65, atstype_boxed) ;
+ATStmpdec(tmp65, atstkind_type(atstype_ptrk)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_qlist_takeout_list):
@@ -1348,13 +1348,13 @@ letpush(beg)
 #endif
 ATSINSmove_void(tmp64, PMVtmpltcst(ptr0_set<S2Ecst(ptr_type)>)(ATSSELcon(arg0, postiats_tysum_2, atslab__1), the_atsptr_null)) ;
 
-ATSINSmove(tmp65, ATSPMVcastfn(castvwtp0, atstype_boxed, ATSSELcon(arg0, postiats_tysum_2, atslab__0))) ;
+ATSINSmove(tmp65, ATSSELcon(arg0, postiats_tysum_2, atslab__0)) ;
 ATSINSstore(ATSSELcon(arg0, postiats_tysum_2, atslab__1), ATSPMVptrof(ATSSELcon(arg0, postiats_tysum_2, atslab__0))) ;
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret63, tmp65) ;
+ATSINSmove(tmpret63, ATSPMVcastfn(castvwtp0, atstype_boxed, tmp65)) ;
 /*
 INSletpop()
 */
@@ -1375,7 +1375,7 @@ ATSLIB_056_libats_056_qlist__qlist_takeout_list__27__1(atsrefarg0_type(atstkind_
 /* tmpvardeclst(beg) */
 ATStmpdec(tmpret63__1, atstype_boxed) ;
 // ATStmpdec_void(tmp64__1) ;
-ATStmpdec(tmp65__1, atstype_boxed) ;
+ATStmpdec(tmp65__1, atstkind_type(atstype_ptrk)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_qlist_takeout_list):
@@ -1387,13 +1387,13 @@ letpush(beg)
 #endif
 ATSINSmove_void(tmp64__1, ATSLIB_056_prelude_056_unsafe__ptr0_set__21__2(ATSSELcon(arg0, postiats_tysum_2, atslab__1), the_atsptr_null)) ;
 
-ATSINSmove(tmp65__1, ATSPMVcastfn(castvwtp0, atstype_boxed, ATSSELcon(arg0, postiats_tysum_2, atslab__0))) ;
+ATSINSmove(tmp65__1, ATSSELcon(arg0, postiats_tysum_2, atslab__0)) ;
 ATSINSstore(ATSSELcon(arg0, postiats_tysum_2, atslab__1), ATSPMVptrof(ATSSELcon(arg0, postiats_tysum_2, atslab__0))) ;
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret63__1, tmp65__1) ;
+ATSINSmove(tmpret63__1, ATSPMVcastfn(castvwtp0, atstype_boxed, tmp65__1)) ;
 /*
 INSletpop()
 */

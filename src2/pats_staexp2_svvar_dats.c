@@ -1815,7 +1815,7 @@ _057_src2_057_pats_staexp2_056_sats__s2Var_add_sVarlst(atstkind_type(atstype_ptr
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret31) ;
-ATStmpdec(tmp32, atstype_boxed) ;
+ATStmpdec(tmp32, atstkind_type(atstype_ptrk)) ;
 ATStmpdec(tmp33, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -1824,7 +1824,7 @@ ATSINSflab(__patsflab_s2Var_add_sVarlst):
 letpush(beg)
 */
 /* (*nothing*) */
-ATSINSmove(tmp32, ATSPMVcastfn(cast, atstype_boxed, ATSSELfltrec(ATSderef(ATSPMVcastfn(ref_get_viewptr, atstkind_type(atstype_ptrk), arg0), postiats_tyrec_7), postiats_tyrec_7, atslab__s2Var_sVarlst))) ;
+ATSINSmove(tmp32, ATSSELfltrec(ATSderef(ATSPMVcastfn(ref_get_viewptr, atstkind_type(atstype_ptrk), arg0), postiats_tyrec_7), postiats_tyrec_7, atslab__s2Var_sVarlst)) ;
 /*
 letpush(end)
 */
@@ -1839,7 +1839,7 @@ ATSINSmove_con1_new(tmp33, postiats_tysum_8) ;
 ATSINSstore_con1_tag(tmp33, 1) ;
 #endif
 ATSINSstore_con1_ofs(tmp33, postiats_tysum_8, atslab__0, arg1) ;
-ATSINSstore_con1_ofs(tmp33, postiats_tysum_8, atslab__1, tmp32) ;
+ATSINSstore_con1_ofs(tmp33, postiats_tysum_8, atslab__1, ATSPMVcastfn(cast, atstype_boxed, tmp32)) ;
 ATSINSmove_con1_end()
 ATSINSstore(ATSSELfltrec(ATSderef(ATSPMVcastfn(ref_get_viewptr, atstkind_type(atstype_ptrk), arg0), postiats_tyrec_7), postiats_tyrec_7, atslab__s2Var_sVarlst), ATSPMVcastfn(cast, atstkind_type(atstype_ptrk), tmp33)) ;
 ATSINSmove_void(tmpret31, ATSPMVempty()) ;
@@ -8804,7 +8804,7 @@ ATSstatic()
 /*
 imparg = a(8692)
 tmparg = S2Evar(a(8692))
-tmpsub = Some(a(8692) -> S2EVar(7153))
+tmpsub = Some(a(8692) -> S2EVar(7154))
 */
 atsvoid_t0ype
 _057_src2_057_pats_utils_056_sats__fprintlst__136__1(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1, atstkind_type(atstype_ptrk) arg2, atstype_funptr arg3)

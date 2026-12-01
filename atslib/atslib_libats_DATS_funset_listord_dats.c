@@ -1551,7 +1551,7 @@ ATSINStmpdec(tmpref51) ;
 */
 ATSINSmove_void(tmp52, PMVtmpltcst(qstruct_initize<>)(ATSPMVrefarg1(ATSPMVptrof(tmpref51)))) ;
 
-ATSINSmove_void(tmp53, PMVtmpltcst(funset_foreach_env<S2Evar(a(4563))><S2Eexi(n$1524(5191); ; S2Eapp(S2Ecst(qstruct_vt0ype); S2Evar(b(4564)), S2Evar(n$1524(5191))))>)(arg0, ATSPMVrefarg1(ATSPMVptrof(tmpref51)))) ;
+ATSINSmove_void(tmp53, PMVtmpltcst(funset_foreach_env<S2Evar(a(4563))><S2Eexi(n$1525(5192); ; S2Eapp(S2Ecst(qstruct_vt0ype); S2Evar(b(4564)), S2Evar(n$1525(5192))))>)(arg0, ATSPMVrefarg1(ATSPMVptrof(tmpref51)))) ;
 
 /*
 letpush(end)
@@ -1579,7 +1579,7 @@ ATSLIB_056_libats_056_funset_listord__funset_foreach__fwork__22(atstyvar_type(a)
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret48) ;
-ATStmpdec(tmp49, atstkind_type(atstype_ptrk)) ;
+ATStmpdec(tmp49, atsrefarg1_type(atstyvar_type(env))) ;
 ATStmpdec(tmp50, atstyvar_type(b)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
@@ -1587,14 +1587,14 @@ ATSINSflab(__patsflab_funset_foreach__fwork):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp49, ATSPMVcastfn(ptr1_vtake, atstkind_type(atstype_ptrk), arg1)) ;
+ATSINSmove(tmp49, arg1) ;
 ATSINSmove(tmp50, PMVtmpltcst(funset_flistize$fopr<S2Evar(a(4563))><S2Evar(b(4564))>)(arg0)) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove_void(tmpret48, PMVtmpltcst(qstruct_insert<S2Evar(b(4564))>)(ATSPMVrefarg1(tmp49), tmp50)) ;
+ATSINSmove_void(tmpret48, PMVtmpltcst(qstruct_insert<S2Evar(b(4564))>)(ATSPMVrefarg1(ATSPMVcastfn(ptr1_vtake, atstkind_type(atstype_ptrk), tmp49)), tmp50)) ;
 
 /*
 INSletpop()
@@ -3455,12 +3455,14 @@ ATSbranch_end()
 
 ATSbranch_beg()
 ATSINSlab(__atstmplab62):
-ATSifthen(ATSCKptriscons(arg0)) { ATSINScaseof_fail("libats/DATS/funset_listord.dats: 10180(line=409, offs=9) -- 10691(line=422, offs=32)") ; } ;
+ATSifthen(ATSCKptriscons(arg0)) { ATSINScaseof_fail("libats/DATS/funset_listord.dats: 10180(line=409, offs=9) -- 10699(line=422, offs=40)") ; } ;
 ATSINSlab(__atstmplab63):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmpret154, arg1) ;
+
+ATSINSmove_nil(tmpret154) ;
+
 ATSbranch_end()
 
 /*
@@ -3637,7 +3639,7 @@ ATSbranch_end()
 
 ATSbranch_beg()
 ATSINSlab(__atstmplab70):
-ATSifthen(ATSCKptriscons(arg0)) { ATSINScaseof_fail("libats/DATS/funset_listord.dats: 10944(line=436, offs=9) -- 11502(line=450, offs=32)") ; } ;
+ATSifthen(ATSCKptriscons(arg0)) { ATSINScaseof_fail("libats/DATS/funset_listord.dats: 10952(line=436, offs=9) -- 11510(line=450, offs=32)") ; } ;
 ATSINSlab(__atstmplab71):
 /*
 ibranch-mbody:

@@ -3275,7 +3275,7 @@ letpush(end)
 ATSINSmove_con1_beg()
 ATSINSmove_con1_new(tmp54, postiats_tysum_8) ;
 // #if(1)
-ATSINSstore_con1_tag(tmp54, 87) ;
+ATSINSstore_con1_tag(tmp54, 88) ;
 // #endif
 ATSINSstore_con1_ofs(tmp54, postiats_tysum_8, atslab__0, arg1) ;
 ATSINSstore_con1_ofs(tmp54, postiats_tysum_8, atslab__1, arg4) ;
@@ -3532,7 +3532,7 @@ letpush(end)
 ATSINSmove_con1_beg()
 ATSINSmove_con1_new(tmp88, postiats_tysum_9) ;
 // #if(1)
-ATSINSstore_con1_tag(tmp88, 88) ;
+ATSINSstore_con1_tag(tmp88, 89) ;
 // #endif
 ATSINSstore_con1_ofs(tmp88, postiats_tysum_9, atslab__0, arg0) ;
 ATSINSmove_con1_end()
@@ -4307,7 +4307,7 @@ letpush(end)
 ATSINSmove_con1_beg()
 ATSINSmove_con1_new(tmp144, postiats_tysum_10) ;
 // #if(1)
-ATSINSstore_con1_tag(tmp144, 89) ;
+ATSINSstore_con1_tag(tmp144, 90) ;
 // #endif
 ATSINSstore_con1_ofs(tmp144, postiats_tysum_10, atslab__0, env1) ;
 ATSINSstore_con1_ofs(tmp144, postiats_tysum_10, atslab__1, env0) ;

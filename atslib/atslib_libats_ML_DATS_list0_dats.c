@@ -4084,12 +4084,12 @@ tmparg = S2Evar(a(4723))
 tmpsub = None()
 */
 atstype_boxed
-ATSLIB_056_libats_056_ML__list0_nth_opt__36(atstype_boxed arg0, atstkind_t0ype(atstype_int) arg1)
+ATSLIB_056_libats_056_ML__list0_nth_opt__36(atstype_boxed volatile arg0, atstkind_t0ype(atstype_int) volatile arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret114, atstype_boxed) ;
-ATStmpdec(tmp115, atstype_exnconptr) ;
-ATStmpdec(tmp116, atstyvar_type(a)) ;
+ATStmpdec_volatile(tmpret114, atstype_boxed) ;
+ATStmpdec_volatile(tmp115, atstype_exnconptr) ;
+ATStmpdec_volatile(tmp116, atstyvar_type(a)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_list0_nth_opt):
@@ -4323,12 +4323,12 @@ tmparg = S2Evar(a(4732))
 tmpsub = None()
 */
 atstype_boxed
-ATSLIB_056_libats_056_ML__list0_fset_at_opt__41(atstype_boxed arg0, atstkind_t0ype(atstype_int) arg1, atstyvar_type(a) arg2)
+ATSLIB_056_libats_056_ML__list0_fset_at_opt__41(atstype_boxed volatile arg0, atstkind_t0ype(atstype_int) volatile arg1, atstyvar_type(a) volatile arg2)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret129, atstype_boxed) ;
-ATStmpdec(tmp130, atstype_exnconptr) ;
-ATStmpdec(tmp131, atstype_boxed) ;
+ATStmpdec_volatile(tmpret129, atstype_boxed) ;
+ATStmpdec_volatile(tmp130, atstype_exnconptr) ;
+ATStmpdec_volatile(tmp131, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_list0_fset_at_opt):
@@ -4569,13 +4569,13 @@ tmparg = S2Evar(a(4739))
 tmpsub = None()
 */
 atstype_boxed
-ATSLIB_056_libats_056_ML__list0_fexch_at_opt__44(atstype_boxed arg0, atstkind_t0ype(atstype_int) arg1, atsrefarg1_type(atstyvar_type(a)) arg2)
+ATSLIB_056_libats_056_ML__list0_fexch_at_opt__44(atstype_boxed volatile arg0, atstkind_t0ype(atstype_int) volatile arg1, atsrefarg1_type(atstyvar_type(a)) volatile arg2)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret149, atstype_boxed) ;
-ATStmpdec(tmp150, atsrefarg1_type(atstyvar_type(a))) ;
-ATStmpdec(tmp151, atstype_exnconptr) ;
-ATStmpdec(tmp152, atstype_boxed) ;
+ATStmpdec_volatile(tmpret149, atstype_boxed) ;
+ATStmpdec_volatile(tmp150, atsrefarg1_type(atstyvar_type(a))) ;
+ATStmpdec_volatile(tmp151, atstype_exnconptr) ;
+ATStmpdec_volatile(tmp152, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_list0_fexch_at_opt):

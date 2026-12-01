@@ -9175,12 +9175,12 @@ ATSreturn(tmpret118__9) ;
 
 ATSextern()
 atsvoid_t0ype
-_057_src2_057_pats_main_056_dats__do_transfinal2(atsrefarg1_type(postiats_tyrec_0) arg0, atstkind_type(atstype_ptrk) arg1, atstype_boxed arg2)
+_057_src2_057_pats_main_056_dats__do_transfinal2(atsrefarg1_type(postiats_tyrec_0) volatile arg0, atstkind_type(atstype_ptrk) volatile arg1, atstype_boxed volatile arg2)
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret347) ;
-ATStmpdec(tmp348, atsrefarg1_type(postiats_tyrec_0)) ;
-ATStmpdec(tmp349, atstype_exnconptr) ;
+ATStmpdec_volatile(tmp348, atsrefarg1_type(postiats_tyrec_0)) ;
+ATStmpdec_volatile(tmp349, atstype_exnconptr) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_do_transfinal2):
