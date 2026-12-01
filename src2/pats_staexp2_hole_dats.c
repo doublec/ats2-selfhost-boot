@@ -268,8 +268,8 @@ ATSreturn(tmpret0) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(4763)
-tmparg = S2Evar(a(4763))
+imparg = a(4767)
+tmparg = S2Evar(a(4767))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -289,9 +289,9 @@ ATSreturn(tmpret3) ;
 
 ATSstatic()
 /*
-imparg = a(4763)
-tmparg = S2Evar(a(4763))
-tmpsub = Some(a(4763) -> S2Etyrec(flt0; npf=-1; s2hole_srt=S2Ecst(s2rt), s2hole_stamp=S2Ecst(stamp)))
+imparg = a(4767)
+tmparg = S2Evar(a(4767))
+tmpsub = Some(a(4767) -> S2Etyrec(flt0; npf=-1; s2hole_srt=S2Ecst(s2rt), s2hole_stamp=S2Ecst(stamp)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__1__1()

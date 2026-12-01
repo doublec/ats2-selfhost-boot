@@ -539,8 +539,8 @@ ATSreturn(tmpret9) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(4763)
-tmparg = S2Evar(a(4763))
+imparg = a(4767)
+tmparg = S2Evar(a(4767))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -560,9 +560,9 @@ ATSreturn(tmpret11) ;
 
 ATSstatic()
 /*
-imparg = a(4763)
-tmparg = S2Evar(a(4763))
-tmpsub = Some(a(4763) -> S2Etyrec(flt0; npf=-1; map=S2Eapp(S2Ecst(symmap); S2Evar(itm(8548))), maplst=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(8548))), savedlst=S2Eapp(S2Ecst(List_vt); S2Etyrec(flt0; npf=-1; 0=S2Eapp(S2Ecst(symmap); S2Evar(itm(8548))), 1=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(8548))))), pervasive=S2Eapp(S2Ecst(symmap); S2Evar(itm(8548)))))
+imparg = a(4767)
+tmparg = S2Evar(a(4767))
+tmpsub = Some(a(4767) -> S2Etyrec(flt0; npf=-1; map=S2Eapp(S2Ecst(symmap); S2Evar(itm(8552))), maplst=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(8552))), savedlst=S2Eapp(S2Ecst(List_vt); S2Etyrec(flt0; npf=-1; 0=S2Eapp(S2Ecst(symmap); S2Evar(itm(8552))), 1=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(8552))))), pervasive=S2Eapp(S2Ecst(symmap); S2Evar(itm(8552)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__3__1()

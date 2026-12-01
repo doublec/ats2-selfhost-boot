@@ -214,8 +214,8 @@ ATSLIB_056_prelude__char2strptr__9(atstkind_t0ype(atstype_char)) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4393)
-tmparg = S2Evar(tk(4393))
+imparg = tk(4397)
+tmparg = S2Evar(tk(4397))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -245,8 +245,8 @@ ATSreturn(tmpret0) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4394)
-tmparg = S2Evar(tk(4394))
+imparg = tk(4398)
+tmparg = S2Evar(tk(4398))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -276,8 +276,8 @@ ATSreturn(tmpret1) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4395)
-tmparg = S2Evar(tk(4395))
+imparg = tk(4399)
+tmparg = S2Evar(tk(4399))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -307,8 +307,8 @@ ATSreturn(tmpret2) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4396)
-tmparg = S2Evar(tk(4396))
+imparg = tk(4400)
+tmparg = S2Evar(tk(4400))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -338,8 +338,8 @@ ATSreturn(tmpret3) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4397)
-tmparg = S2Evar(tk(4397))
+imparg = tk(4401)
+tmparg = S2Evar(tk(4401))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -369,8 +369,8 @@ ATSreturn(tmpret4) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4400)
-tmparg = S2Evar(tk(4400))
+imparg = tk(4404)
+tmparg = S2Evar(tk(4404))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -400,8 +400,8 @@ ATSreturn(tmpret5) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4403)
-tmparg = S2Evar(tk(4403))
+imparg = tk(4407)
+tmparg = S2Evar(tk(4407))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -431,8 +431,8 @@ ATSreturn(tmpret6) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4406)
-tmparg = S2Evar(tk(4406))
+imparg = tk(4410)
+tmparg = S2Evar(tk(4410))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))

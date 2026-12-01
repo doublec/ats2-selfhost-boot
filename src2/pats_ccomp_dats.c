@@ -2570,8 +2570,8 @@ ATSreturn_void(tmpret1) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(5748)
-tmparg = S2Evar(a(5748))
+imparg = a(5752)
+tmparg = S2Evar(a(5752))
 tmpsub = None()
 */
 atsvoid_t0ype
@@ -2602,9 +2602,9 @@ ATSreturn_void(tmpret2) ;
 
 ATSstatic()
 /*
-imparg = a(5748)
-tmparg = S2Evar(a(5748))
-tmpsub = Some(a(5748) -> S2Eexi(b$12479(18330); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Ecst(ccomp_funlab_type), S2Evar(b$12479(18330)))))
+imparg = a(5752)
+tmparg = S2Evar(a(5752))
+tmpsub = Some(a(5752) -> S2Eexi(b$12478(18333); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Ecst(ccomp_funlab_type), S2Evar(b$12478(18333)))))
 */
 atsvoid_t0ype
 ATSLIB_056_prelude_056_unsafe__ptr0_set__2__1(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1)
@@ -2665,9 +2665,9 @@ ATSreturn_void(tmpret6) ;
 
 ATSstatic()
 /*
-imparg = a(5748)
-tmparg = S2Evar(a(5748))
-tmpsub = Some(a(5748) -> S2Eexi(b$12544(18395); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Ecst(ccomp_funlab_type), S2Evar(b$12544(18395)))))
+imparg = a(5752)
+tmparg = S2Evar(a(5752))
+tmpsub = Some(a(5752) -> S2Eexi(b$12543(18398); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Ecst(ccomp_funlab_type), S2Evar(b$12543(18398)))))
 */
 atsvoid_t0ype
 ATSLIB_056_prelude_056_unsafe__ptr0_set__2__2(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1)
@@ -2728,9 +2728,9 @@ ATSreturn_void(tmpret10) ;
 
 ATSstatic()
 /*
-imparg = a(5748)
-tmparg = S2Evar(a(5748))
-tmpsub = Some(a(5748) -> S2Eexi(b$12621(18472); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Eexi(n$12620(18471); ; S2Eapp(S2Ecst(list_t0ype_int_type); S2Etyrec(box; npf=-1; instr_loc=S2Ecst(loc_t), instr_node=S2Ecst(instr_node)), S2Evar(n$12620(18471)))), S2Evar(b$12621(18472)))))
+imparg = a(5752)
+tmparg = S2Evar(a(5752))
+tmpsub = Some(a(5752) -> S2Eexi(b$12620(18475); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Eexi(n$12619(18474); ; S2Eapp(S2Ecst(list_t0ype_int_type); S2Etyrec(box; npf=-1; instr_loc=S2Ecst(loc_t), instr_node=S2Ecst(instr_node)), S2Evar(n$12619(18474)))), S2Evar(b$12620(18475)))))
 */
 atsvoid_t0ype
 ATSLIB_056_prelude_056_unsafe__ptr0_set__2__3(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1)

@@ -169,8 +169,8 @@ ATSLIB_056_libats_056_libc__strndupa_with__3(atstkind_type(atstype_ptrk), atstki
 #if(0)
 ATSextern()
 /*
-imparg = res(4344)
-tmparg = S2Evar(res(4344))
+imparg = res(4348)
+tmparg = S2Evar(res(4348))
 tmpsub = None()
 */
 atstyvar_type(res)
@@ -189,7 +189,7 @@ letpush(beg)
 */
 ATSINSmove(tmp1, atslib_libats_libc_strdupa(arg0)) ;
 
-ATSINSmove(tmp2, PMVtmpltcst(strdupa_with$fwork<S2Evar(res(4344))>)(ATSPMVrefarg0(tmp1))) ;
+ATSINSmove(tmp2, PMVtmpltcst(strdupa_with$fwork<S2Evar(res(4348))>)(ATSPMVrefarg0(tmp1))) ;
 
 ATSINSmove_void(tmp3, atslib_libats_libc_strdupa_free(tmp1)) ;
 
@@ -209,8 +209,8 @@ ATSreturn(tmpret0) ;
 #if(0)
 ATSextern()
 /*
-imparg = res(4345)
-tmparg = S2Evar(res(4345))
+imparg = res(4349)
+tmparg = S2Evar(res(4349))
 tmpsub = None()
 */
 atstyvar_type(res)
@@ -229,7 +229,7 @@ letpush(beg)
 */
 ATSINSmove(tmp5, atslib_libats_libc_strndupa(arg0, arg1)) ;
 
-ATSINSmove(tmp6, PMVtmpltcst(strdupa_with$fwork<S2Evar(res(4345))>)(ATSPMVrefarg0(tmp5))) ;
+ATSINSmove(tmp6, PMVtmpltcst(strdupa_with$fwork<S2Evar(res(4349))>)(ATSPMVrefarg0(tmp5))) ;
 
 ATSINSmove_void(tmp7, atslib_libats_libc_strdupa_free(tmp5)) ;
 
