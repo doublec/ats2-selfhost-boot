@@ -8,14 +8,14 @@
 ** include runtime header files
 */
 #ifndef _ATS_CCOMP_HEADER_NONE_
-#include "pats_ccomp_config.h"
-#include "pats_ccomp_basics.h"
-#include "pats_ccomp_typedefs.h"
-#include "pats_ccomp_instrset.h"
-#include "pats_ccomp_memalloc.h"
-#include "pats_ccomp_memalloca.h"
+#include <pats_ccomp_config.h>
+#include <pats_ccomp_basics.h>
+#include <pats_ccomp_typedefs.h>
+#include <pats_ccomp_instrset.h>
+#include <pats_ccomp_memalloc.h>
+#include <pats_ccomp_memalloca.h>
 #ifndef _ATS_CCOMP_EXCEPTION_NONE_
-#include "pats_ccomp_exception.h"
+#include <pats_ccomp_exception.h>
 #endif // end of [_ATS_CCOMP_EXCEPTION_NONE_]
 #endif /* _ATS_CCOMP_HEADER_NONE_ */
 
@@ -25,32 +25,32 @@
 */
 #ifndef _ATS_CCOMP_PRELUDE_NONE_
 //
-#include "prelude/CATS/basics.cats"
-#include "prelude/CATS/integer.cats"
-#include "prelude/CATS/pointer.cats"
-#include "prelude/CATS/integer_long.cats"
-#include "prelude/CATS/integer_size.cats"
-#include "prelude/CATS/integer_short.cats"
-#include "prelude/CATS/bool.cats"
-#include "prelude/CATS/char.cats"
-#include "prelude/CATS/float.cats"
-#include "prelude/CATS/integer_ptr.cats"
-#include "prelude/CATS/integer_fixed.cats"
-#include "prelude/CATS/memory.cats"
-#include "prelude/CATS/string.cats"
-#include "prelude/CATS/strptr.cats"
+#include <prelude/CATS/basics.cats>
+#include <prelude/CATS/integer.cats>
+#include <prelude/CATS/pointer.cats>
+#include <prelude/CATS/integer_long.cats>
+#include <prelude/CATS/integer_size.cats>
+#include <prelude/CATS/integer_short.cats>
+#include <prelude/CATS/bool.cats>
+#include <prelude/CATS/char.cats>
+#include <prelude/CATS/float.cats>
+#include <prelude/CATS/integer_ptr.cats>
+#include <prelude/CATS/integer_fixed.cats>
+#include <prelude/CATS/memory.cats>
+#include <prelude/CATS/string.cats>
+#include <prelude/CATS/strptr.cats>
 //
-#include "prelude/CATS/fprintf.cats"
+#include <prelude/CATS/fprintf.cats>
 //
-#include "prelude/CATS/filebas.cats"
+#include <prelude/CATS/filebas.cats>
 //
-#include "prelude/CATS/list.cats"
-#include "prelude/CATS/option.cats"
-#include "prelude/CATS/array.cats"
-#include "prelude/CATS/arrayptr.cats"
-#include "prelude/CATS/arrayref.cats"
-#include "prelude/CATS/matrix.cats"
-#include "prelude/CATS/matrixptr.cats"
+#include <prelude/CATS/list.cats>
+#include <prelude/CATS/option.cats>
+#include <prelude/CATS/array.cats>
+#include <prelude/CATS/arrayptr.cats>
+#include <prelude/CATS/arrayref.cats>
+#include <prelude/CATS/matrix.cats>
+#include <prelude/CATS/matrixptr.cats>
 //
 #endif /* _ATS_CCOMP_PRELUDE_NONE_ */
 /*
@@ -75,22 +75,22 @@ staload-prologues(beg)
 */
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include \
-"libats/libc/CATS/sys/stat.cats"
+<libats/libc/CATS/sys/stat.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -103,10 +103,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -119,28 +119,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -155,10 +137,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -173,26 +155,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -207,10 +173,44 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -825,8 +825,8 @@ ATSreturn(tmpret21) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(8667), b(8668)
-tmparg = S2Evar(a(8667)); S2Evar(b(8668))
+imparg = a(8658), b(8659)
+tmparg = S2Evar(a(8658)); S2Evar(b(8659))
 tmpsub = None()
 */
 atstype_boxed
@@ -845,7 +845,7 @@ letpush(beg)
 /*
 ATSINStmpdec(tmpref31) ;
 */
-ATSINSmove_void(tmp32, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4852(1), flab=loop_9$0(level=1)), (atstype_boxed, atstype_cloptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref31)))) ;
+ATSINSmove_void(tmp32, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4853(1), flab=loop_9$0(level=1)), (atstype_boxed, atstype_cloptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref31)))) ;
 
 /*
 letpush(end)
@@ -963,9 +963,9 @@ ATSreturn_void(tmpret24) ;
 
 ATSstatic()
 /*
-imparg = a(8667), b(8668)
-tmparg = S2Evar(a(8667)); S2Evar(b(8668))
-tmpsub = Some(a(8667) -> S2EVar(5440); b(8668) -> S2EVar(5441))
+imparg = a(8658), b(8659)
+tmparg = S2Evar(a(8658)); S2Evar(b(8659))
+tmpsub = Some(a(8658) -> S2EVar(5441); b(8659) -> S2EVar(5442))
 */
 atstype_boxed
 _057_src2_057_pats_list_056_sats__list_map_cloref__8__1(atstype_boxed arg0, atstype_cloptr arg1)
@@ -1187,9 +1187,9 @@ ATSreturn(tmpret48) ;
 
 ATSstatic()
 /*
-imparg = a(8667), b(8668)
-tmparg = S2Evar(a(8667)); S2Evar(b(8668))
-tmpsub = Some(a(8667) -> S2EVar(5448); b(8668) -> S2EVar(5449))
+imparg = a(8658), b(8659)
+tmparg = S2Evar(a(8658)); S2Evar(b(8659))
+tmpsub = Some(a(8658) -> S2EVar(5449); b(8659) -> S2EVar(5450))
 */
 atstype_boxed
 _057_src2_057_pats_list_056_sats__list_map_cloref__8__2(atstype_boxed arg0, atstype_cloptr arg1)
@@ -1412,9 +1412,9 @@ ATSreturn(tmpret66) ;
 
 ATSstatic()
 /*
-imparg = a(8667), b(8668)
-tmparg = S2Evar(a(8667)); S2Evar(b(8668))
-tmpsub = Some(a(8667) -> S2EVar(5462); b(8668) -> S2EVar(5463))
+imparg = a(8658), b(8659)
+tmparg = S2Evar(a(8658)); S2Evar(b(8659))
+tmpsub = Some(a(8658) -> S2EVar(5463); b(8659) -> S2EVar(5464))
 */
 atstype_boxed
 _057_src2_057_pats_list_056_sats__list_map_cloref__8__3(atstype_boxed arg0, atstype_cloptr arg1)
@@ -2707,8 +2707,8 @@ ATSreturn(tmpret151) ;
 #if(0)
 ATSextern()
 /*
-imparg = x(6040)
-tmparg = S2Evar(x(6040))
+imparg = x(6031)
+tmparg = S2Evar(x(6031))
 tmpsub = None()
 */
 atstype_boxed
@@ -2723,7 +2723,7 @@ ATSINSflab(__patsflab_list_reverse):
 
 ATSINSmove_nil(tmp158) ;
 
-ATSINSmove(tmpret157, PMVtmpltcst(list_reverse_append2_vt<S2Evar(x(6040))>)(arg0, tmp158)) ;
+ATSINSmove(tmpret157, PMVtmpltcst(list_reverse_append2_vt<S2Evar(x(6031))>)(arg0, tmp158)) ;
 
 ATSfunbody_end()
 ATSreturn(tmpret157) ;
@@ -2732,9 +2732,9 @@ ATSreturn(tmpret157) ;
 
 ATSstatic()
 /*
-imparg = x(6040)
-tmparg = S2Evar(x(6040))
-tmpsub = Some(x(6040) -> S2Etyrec(box; npf=-1; d1exp_loc=S2Ecst(loc_t), d1exp_node=S2Ecst(d1exp_node)))
+imparg = x(6031)
+tmparg = S2Evar(x(6031))
+tmpsub = Some(x(6031) -> S2Etyrec(box; npf=-1; d1exp_loc=S2Ecst(loc_t), d1exp_node=S2Ecst(d1exp_node)))
 */
 atstype_boxed
 ATSLIB_056_prelude__list_reverse__38__1(atstype_boxed arg0)
@@ -2757,8 +2757,8 @@ ATSreturn(tmpret157__1) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(6057)
-tmparg = S2Evar(a(6057))
+imparg = a(6048)
+tmparg = S2Evar(a(6048))
 tmpsub = None()
 */
 atstype_boxed
@@ -2860,9 +2860,9 @@ ATSreturn(tmpret162) ;
 
 ATSstatic()
 /*
-imparg = a(6057)
-tmparg = S2Evar(a(6057))
-tmpsub = Some(a(6057) -> S2Etyrec(box; npf=-1; d1exp_loc=S2Ecst(loc_t), d1exp_node=S2Ecst(d1exp_node)))
+imparg = a(6048)
+tmparg = S2Evar(a(6048))
+tmpsub = Some(a(6048) -> S2Etyrec(box; npf=-1; d1exp_loc=S2Ecst(loc_t), d1exp_node=S2Ecst(d1exp_node)))
 */
 atstype_boxed
 ATSLIB_056_prelude__list_reverse_append2_vt__40__1(atstype_boxed arg0, atstype_boxed arg1)

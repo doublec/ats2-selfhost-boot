@@ -8,14 +8,14 @@
 ** include runtime header files
 */
 #ifndef _ATS_CCOMP_HEADER_NONE_
-#include "pats_ccomp_config.h"
-#include "pats_ccomp_basics.h"
-#include "pats_ccomp_typedefs.h"
-#include "pats_ccomp_instrset.h"
-#include "pats_ccomp_memalloc.h"
-#include "pats_ccomp_memalloca.h"
+#include <pats_ccomp_config.h>
+#include <pats_ccomp_basics.h>
+#include <pats_ccomp_typedefs.h>
+#include <pats_ccomp_instrset.h>
+#include <pats_ccomp_memalloc.h>
+#include <pats_ccomp_memalloca.h>
 #ifndef _ATS_CCOMP_EXCEPTION_NONE_
-#include "pats_ccomp_exception.h"
+#include <pats_ccomp_exception.h>
 #endif // end of [_ATS_CCOMP_EXCEPTION_NONE_]
 #endif /* _ATS_CCOMP_HEADER_NONE_ */
 
@@ -25,32 +25,32 @@
 */
 #ifndef _ATS_CCOMP_PRELUDE_NONE_
 //
-#include "prelude/CATS/basics.cats"
-#include "prelude/CATS/integer.cats"
-#include "prelude/CATS/pointer.cats"
-#include "prelude/CATS/integer_long.cats"
-#include "prelude/CATS/integer_size.cats"
-#include "prelude/CATS/integer_short.cats"
-#include "prelude/CATS/bool.cats"
-#include "prelude/CATS/char.cats"
-#include "prelude/CATS/float.cats"
-#include "prelude/CATS/integer_ptr.cats"
-#include "prelude/CATS/integer_fixed.cats"
-#include "prelude/CATS/memory.cats"
-#include "prelude/CATS/string.cats"
-#include "prelude/CATS/strptr.cats"
+#include <prelude/CATS/basics.cats>
+#include <prelude/CATS/integer.cats>
+#include <prelude/CATS/pointer.cats>
+#include <prelude/CATS/integer_long.cats>
+#include <prelude/CATS/integer_size.cats>
+#include <prelude/CATS/integer_short.cats>
+#include <prelude/CATS/bool.cats>
+#include <prelude/CATS/char.cats>
+#include <prelude/CATS/float.cats>
+#include <prelude/CATS/integer_ptr.cats>
+#include <prelude/CATS/integer_fixed.cats>
+#include <prelude/CATS/memory.cats>
+#include <prelude/CATS/string.cats>
+#include <prelude/CATS/strptr.cats>
 //
-#include "prelude/CATS/fprintf.cats"
+#include <prelude/CATS/fprintf.cats>
 //
-#include "prelude/CATS/filebas.cats"
+#include <prelude/CATS/filebas.cats>
 //
-#include "prelude/CATS/list.cats"
-#include "prelude/CATS/option.cats"
-#include "prelude/CATS/array.cats"
-#include "prelude/CATS/arrayptr.cats"
-#include "prelude/CATS/arrayref.cats"
-#include "prelude/CATS/matrix.cats"
-#include "prelude/CATS/matrixptr.cats"
+#include <prelude/CATS/list.cats>
+#include <prelude/CATS/option.cats>
+#include <prelude/CATS/array.cats>
+#include <prelude/CATS/arrayptr.cats>
+#include <prelude/CATS/arrayref.cats>
+#include <prelude/CATS/matrix.cats>
+#include <prelude/CATS/matrixptr.cats>
 //
 #endif /* _ATS_CCOMP_PRELUDE_NONE_ */
 /*
@@ -75,22 +75,22 @@ staload-prologues(beg)
 */
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include \
-"libats/libc/CATS/sys/stat.cats"
+<libats/libc/CATS/sys/stat.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -103,28 +103,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -139,10 +121,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -157,10 +139,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -175,10 +157,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -193,10 +175,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -211,10 +193,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -229,10 +211,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -247,10 +229,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -265,10 +247,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -283,10 +265,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -301,26 +283,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -335,12 +301,26 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -355,30 +335,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -395,10 +355,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -413,186 +373,12 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
 
 #include "pats_location.cats"
 
@@ -609,10 +395,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -627,10 +413,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -645,10 +431,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -663,26 +449,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -697,12 +467,26 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -717,10 +501,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -735,12 +519,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -755,10 +537,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -773,10 +555,26 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -791,116 +589,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_location.cats"
-
-#include "pats_lexbuf.cats"
-
-#include "pats_location.cats"
-
-#include \
-"libats/libc/CATS/stdio.cats"
-
-#include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -917,10 +609,10 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 
@@ -935,10 +627,318 @@ staload-prologues(beg)
 #include "pats_location.cats"
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_location.cats"
+
+#include "pats_lexbuf.cats"
+
+#include "pats_location.cats"
+
+#include \
+<libats/libc/CATS/stdio.cats>
+
+#include \
+<libats/libc/CATS/sys/types.cats>
 
 #include "pats_location.cats"
 /*
@@ -1405,7 +1405,7 @@ ATSstatic()
 /*
 imparg = a(5457)
 tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$12417(18404); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$12417(18404)))))
+tmpsub = Some(a(5457) -> S2Eexi(n$12418(18396); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$12418(18396)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__2__1(atstype_boxed arg0)
@@ -1460,7 +1460,7 @@ ATSstatic()
 /*
 imparg = a(4767)
 tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$12417(18404); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$12417(18404)))))
+tmpsub = Some(a(4767) -> S2Eexi(n$12418(18396); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$12418(18396)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__4__1()
@@ -1607,8 +1607,8 @@ ATSreturn(tmpret24) ;
 #if(0)
 ATSextern()
 /*
-imparg = init(8639), a(8640)
-tmparg = S2Evar(init(8639)); S2Evar(a(8640))
+imparg = init(8630), a(8631)
+tmparg = S2Evar(init(8630)); S2Evar(a(8631))
 tmpsub = None()
 */
 atstyvar_type(init)
@@ -1676,9 +1676,9 @@ ATSreturn(tmpret27) ;
 
 ATSstatic()
 /*
-imparg = init(8639), a(8640)
-tmparg = S2Evar(init(8639)); S2Evar(a(8640))
-tmpsub = Some(init(8639) -> S2Ecst(stampset_viewtype); a(8640) -> S2Ecst(d2var_type))
+imparg = init(8630), a(8631)
+tmparg = S2Evar(init(8630)); S2Evar(a(8631))
+tmpsub = Some(init(8630) -> S2Ecst(stampset_viewtype); a(8631) -> S2Ecst(d2var_type))
 */
 atstkind_type(atstype_ptrk)
 _057_src2_057_pats_list_056_sats__list_fold_left_fun__10__1(atstype_funptr arg0, atstkind_type(atstype_ptrk) arg1, atstype_boxed arg2)
@@ -2299,8 +2299,8 @@ ATSreturn(tmpret46) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(8645), b(8646)
-tmparg = S2Evar(a(8645)); S2Evar(b(8646))
+imparg = a(8636), b(8637)
+tmparg = S2Evar(a(8636)); S2Evar(b(8637))
 tmpsub = None()
 */
 atstype_boxed
@@ -2319,7 +2319,7 @@ letpush(beg)
 /*
 ATSINStmpdec(tmpref74) ;
 */
-ATSINSmove_void(tmp75, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4830(1), flab=loop_18$0(level=1)), (atstype_boxed, atstype_funptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref74)))) ;
+ATSINSmove_void(tmp75, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4831(1), flab=loop_18$0(level=1)), (atstype_boxed, atstype_funptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref74)))) ;
 
 /*
 letpush(end)
@@ -2437,9 +2437,9 @@ ATSreturn_void(tmpret67) ;
 
 ATSstatic()
 /*
-imparg = a(8645), b(8646)
-tmparg = S2Evar(a(8645)); S2Evar(b(8646))
-tmpsub = Some(a(8645) -> S2Etyrec(box; npf=-1; s2exp_srt=S2Ecst(s2rt), s2exp_node=S2Ecst(s2exp_node)); b(8646) -> S2Ecst(s2rt))
+imparg = a(8636), b(8637)
+tmparg = S2Evar(a(8636)); S2Evar(b(8637))
+tmpsub = Some(a(8636) -> S2Etyrec(box; npf=-1; s2exp_srt=S2Ecst(s2rt), s2exp_node=S2Ecst(s2exp_node)); b(8637) -> S2Ecst(s2rt))
 */
 atstype_boxed
 _057_src2_057_pats_list_056_sats__list_map_fun__17__1(atstype_boxed arg0, atstype_funptr arg1)

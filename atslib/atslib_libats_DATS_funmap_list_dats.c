@@ -8,14 +8,14 @@
 ** include runtime header files
 */
 #ifndef _ATS_CCOMP_HEADER_NONE_
-#include "pats_ccomp_config.h"
-#include "pats_ccomp_basics.h"
-#include "pats_ccomp_typedefs.h"
-#include "pats_ccomp_instrset.h"
-#include "pats_ccomp_memalloc.h"
-#include "pats_ccomp_memalloca.h"
+#include <pats_ccomp_config.h>
+#include <pats_ccomp_basics.h>
+#include <pats_ccomp_typedefs.h>
+#include <pats_ccomp_instrset.h>
+#include <pats_ccomp_memalloc.h>
+#include <pats_ccomp_memalloca.h>
 #ifndef _ATS_CCOMP_EXCEPTION_NONE_
-#include "pats_ccomp_exception.h"
+#include <pats_ccomp_exception.h>
 #endif // end of [_ATS_CCOMP_EXCEPTION_NONE_]
 #endif /* _ATS_CCOMP_HEADER_NONE_ */
 
@@ -25,32 +25,32 @@
 */
 #ifndef _ATS_CCOMP_PRELUDE_NONE_
 //
-#include "prelude/CATS/basics.cats"
-#include "prelude/CATS/integer.cats"
-#include "prelude/CATS/pointer.cats"
-#include "prelude/CATS/integer_long.cats"
-#include "prelude/CATS/integer_size.cats"
-#include "prelude/CATS/integer_short.cats"
-#include "prelude/CATS/bool.cats"
-#include "prelude/CATS/char.cats"
-#include "prelude/CATS/float.cats"
-#include "prelude/CATS/integer_ptr.cats"
-#include "prelude/CATS/integer_fixed.cats"
-#include "prelude/CATS/memory.cats"
-#include "prelude/CATS/string.cats"
-#include "prelude/CATS/strptr.cats"
+#include <prelude/CATS/basics.cats>
+#include <prelude/CATS/integer.cats>
+#include <prelude/CATS/pointer.cats>
+#include <prelude/CATS/integer_long.cats>
+#include <prelude/CATS/integer_size.cats>
+#include <prelude/CATS/integer_short.cats>
+#include <prelude/CATS/bool.cats>
+#include <prelude/CATS/char.cats>
+#include <prelude/CATS/float.cats>
+#include <prelude/CATS/integer_ptr.cats>
+#include <prelude/CATS/integer_fixed.cats>
+#include <prelude/CATS/memory.cats>
+#include <prelude/CATS/string.cats>
+#include <prelude/CATS/strptr.cats>
 //
-#include "prelude/CATS/fprintf.cats"
+#include <prelude/CATS/fprintf.cats>
 //
-#include "prelude/CATS/filebas.cats"
+#include <prelude/CATS/filebas.cats>
 //
-#include "prelude/CATS/list.cats"
-#include "prelude/CATS/option.cats"
-#include "prelude/CATS/array.cats"
-#include "prelude/CATS/arrayptr.cats"
-#include "prelude/CATS/arrayref.cats"
-#include "prelude/CATS/matrix.cats"
-#include "prelude/CATS/matrixptr.cats"
+#include <prelude/CATS/list.cats>
+#include <prelude/CATS/option.cats>
+#include <prelude/CATS/array.cats>
+#include <prelude/CATS/arrayptr.cats>
+#include <prelude/CATS/arrayref.cats>
+#include <prelude/CATS/matrix.cats>
+#include <prelude/CATS/matrixptr.cats>
 //
 #endif /* _ATS_CCOMP_PRELUDE_NONE_ */
 /*
@@ -74,7 +74,7 @@
 staload-prologues(beg)
 */
 
-#include "libats/CATS/qlist.cats"
+#include <libats/CATS/qlist.cats>
 /*
 staload-prologues(end)
 */
@@ -243,8 +243,16 @@ ATSLIB_056_libats_056_funmap_list__funmap_insert_opt__4(atsrefarg1_type(atstype_
 #if(0)
 #if(0)
 ATSextern()
+atsvoid_t0ype
+ATSLIB_056_libats_056_funmap_list__funmap_insert_any__5(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atstyvar_type(itm)) ;
+#endif // end of [QUALIFIED]
+#endif // end of [TEMPLATE]
+
+#if(0)
+#if(0)
+ATSextern()
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__5(atsrefarg1_type(atstype_boxed), atstyvar_type(key)) ;
+ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__6(atsrefarg1_type(atstype_boxed), atstyvar_type(key)) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -252,7 +260,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__5(atsrefarg1_type(atstype
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_remove__6(atsrefarg1_type(atstype_boxed), atstyvar_type(key)) ;
+ATSLIB_056_libats_056_funmap_list__funmap_remove__7(atsrefarg1_type(atstype_boxed), atstyvar_type(key)) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -260,7 +268,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_remove__6(atsrefarg1_type(atstype_boxe
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach__7(atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__funmap_foreach__8(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -268,7 +276,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_foreach__7(atstype_boxed) ;
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__8(atstkind_type(atstype_ptrk)) ;
+ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__9(atstkind_type(atstype_ptrk)) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -276,7 +284,7 @@ ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__8(atstkind_type(atstype_p
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__9(atstkind_type(atstype_ptrk)) ;
+ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__10(atstkind_type(atstype_ptrk)) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -284,7 +292,7 @@ ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__9(atstkind_type(atstype
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__fprint_funmap__10(atstkind_type(atstype_ptrk), atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__fprint_funmap__11(atstkind_type(atstype_ptrk), atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -292,7 +300,7 @@ ATSLIB_056_libats_056_funmap_list__fprint_funmap__10(atstkind_type(atstype_ptrk)
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__11(atstkind_type(atstype_ptrk), atstyvar_type(key), atstyvar_type(itm), atsrefarg1_type(atstkind_t0ype(atstype_int))) ;
+ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__12(atstkind_type(atstype_ptrk), atstyvar_type(key), atstyvar_type(itm), atsrefarg1_type(atstkind_t0ype(atstype_int))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -300,7 +308,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__11(atstkind_type(atsty
 #if(0)
 ATSextern()
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_listize__12(atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__funmap_listize__13(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -308,7 +316,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_listize__12(atstype_boxed) ;
 #if(0)
 ATSextern()
 postiats_tyrec_0
-ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__13(atstyvar_type(key), atstyvar_type(itm)) ;
+ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__14(atstyvar_type(key), atstyvar_type(itm)) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -316,7 +324,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__13(atstyvar_type(key),
 #if(0)
 ATSextern()
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_flistize__14(atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__funmap_flistize__15(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -324,7 +332,15 @@ ATSLIB_056_libats_056_funmap_list__funmap_flistize__14(atstype_boxed) ;
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__15(atstyvar_type(key), atstyvar_type(itm), atsrefarg1_type(atstyvar_type(env))) ;
+ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__16(atstyvar_type(key), atstyvar_type(itm), atsrefarg1_type(atstyvar_type(env))) ;
+#endif // end of [QUALIFIED]
+#endif // end of [TEMPLATE]
+
+#if(0)
+#if(0)
+ATSextern()
+atstkind_type(atstype_ptrk)
+ATSLIB_056_libats_056_funmap_list__funmap_streamize__17(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -332,7 +348,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__15(atstyvar_type(key),
 #if(0)
 ATSextern()
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_nil__16() ;
+ATSLIB_056_libats_056_funmap_list__funmap_nil__18() ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -340,7 +356,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_nil__16() ;
 #if(0)
 ATSextern()
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_make_nil__17() ;
+ATSLIB_056_libats_056_funmap_list__funmap_make_nil__19() ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -348,7 +364,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_make_nil__17() ;
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_is_nil__18(atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__funmap_is_nil__20(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -356,7 +372,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_is_nil__18(atstype_boxed) ;
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__19(atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__21(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -364,7 +380,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__19(atstype_boxed) ;
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_size)
-ATSLIB_056_libats_056_funmap_list__funmap_size__20(atstype_boxed) ;
+ATSLIB_056_libats_056_funmap_list__funmap_size__22(atstype_boxed) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -372,21 +388,21 @@ ATSLIB_056_libats_056_funmap_list__funmap_size__20(atstype_boxed) ;
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_search__21(atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
+ATSLIB_056_libats_056_funmap_list__funmap_search__23(atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-search_22__22(atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
+search_24__24(atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
 #endif // end of [TEMPLATE]
 
 #if(0)
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_insert__23(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atstyvar_type(itm), atsrefarg1_type(atstyvar_type(itm))) ;
+ATSLIB_056_libats_056_funmap_list__funmap_insert__25(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atstyvar_type(itm), atsrefarg1_type(atstyvar_type(itm))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -394,7 +410,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_insert__23(atsrefarg1_type(atstype_box
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_insert_any__24(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atstyvar_type(itm)) ;
+ATSLIB_056_libats_056_funmap_list__funmap_insert_any__26(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atstyvar_type(itm)) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -402,21 +418,21 @@ ATSLIB_056_libats_056_funmap_list__funmap_insert_any__24(atsrefarg1_type(atstype
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_takeout__25(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
+ATSLIB_056_libats_056_funmap_list__funmap_takeout__27(atsrefarg1_type(atstype_boxed), atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-loop_26__26(atsrefarg1_type(atstype_boxed), atstype_boxed, atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
+loop_28__28(atsrefarg1_type(atstype_boxed), atstype_boxed, atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))) ;
 #endif // end of [TEMPLATE]
 
 #if(0)
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__27(atstype_boxed, atsrefarg1_type(atstyvar_type(env))) ;
+ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__29(atstype_boxed, atsrefarg1_type(atstyvar_type(env))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -424,7 +440,7 @@ ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__27(atstype_boxed, atsrefa
 #if(0)
 ATSextern()
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_prelude__list_foreach__cont__28(atstyvar_type(ki), atsrefarg1_type(atstyvar_type(env))) ;
+ATSLIB_056_prelude__list_foreach__cont__30(atstyvar_type(ki), atsrefarg1_type(atstyvar_type(env))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -432,7 +448,7 @@ ATSLIB_056_prelude__list_foreach__cont__28(atstyvar_type(ki), atsrefarg1_type(at
 #if(0)
 ATSextern()
 atsvoid_t0ype
-ATSLIB_056_prelude__list_foreach__fwork__29(postiats_tyrec_1, atsrefarg1_type(atstyvar_type(env))) ;
+ATSLIB_056_prelude__list_foreach__fwork__31(postiats_tyrec_1, atsrefarg1_type(atstyvar_type(env))) ;
 #endif // end of [QUALIFIED]
 #endif // end of [TEMPLATE]
 
@@ -580,53 +596,35 @@ imparg = key(4463), itm(4464)
 tmparg = S2Evar(key(4463)), S2Evar(itm(4464))
 tmpsub = None()
 */
-atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__5(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1)
+atsvoid_t0ype
+ATSLIB_056_libats_056_funmap_list__funmap_insert_any__5(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atstyvar_type(itm) arg2)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret8, atstype_boxed) ;
+// ATStmpdec_void(tmpret8) ;
 ATStmpdec(tmpref9, atstyvar_type(itm)) ;
 ATStmpdec(tmp10, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_funmap_takeout_opt):
+ATSINSflab(__patsflab_funmap_insert_any):
 /*
 letpush(beg)
 */
 /*
 ATSINStmpdec(tmpref9) ;
 */
-ATSINSmove(tmp10, PMVtmpltcst(funmap_takeout<S2Evar(key(4463)), S2Evar(itm(4464))>)(ATSPMVrefarg1(arg0), arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref9)))) ;
+ATSINSmove(tmp10, PMVtmpltcst(funmap_insert<S2Evar(key(4463)), S2Evar(itm(4464))>)(ATSPMVrefarg1(arg0), arg1, arg2, ATSPMVrefarg1(ATSPMVptrof(tmpref9)))) ;
 
 /*
 letpush(end)
 */
 
-ATSif(
-tmp10
-) ATSthen() {
-
-/*
-#LINCONSTATUS==0
-*/
-ATSINSmove_con1_beg()
-ATSINSmove_con1_new(tmpret8, postiats_tysum_4) ;
-#if(0)
-ATSINSstore_con1_tag(tmpret8, 0) ;
-#endif
-ATSINSstore_con1_ofs(tmpret8, postiats_tysum_4, atslab__0, tmpref9) ;
-ATSINSmove_con1_end()
-} ATSelse() {
-
-ATSINSmove_nil(tmpret8) ;
-
-} /* ATSendif */
+ATSINSmove_void(tmpret8, ATSPMVempty()) ;
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn(tmpret8) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__5] */
+ATSreturn_void(tmpret8) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_insert_any__5] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -636,33 +634,53 @@ imparg = key(4466), itm(4467)
 tmparg = S2Evar(key(4466)), S2Evar(itm(4467))
 tmpsub = None()
 */
-atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_remove__6(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1)
+atstype_boxed
+ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__6(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret11, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpret11, atstype_boxed) ;
 ATStmpdec(tmpref12, atstyvar_type(itm)) ;
+ATStmpdec(tmp13, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_funmap_remove):
+ATSINSflab(__patsflab_funmap_takeout_opt):
 /*
 letpush(beg)
 */
 /*
 ATSINStmpdec(tmpref12) ;
 */
+ATSINSmove(tmp13, PMVtmpltcst(funmap_takeout<S2Evar(key(4466)), S2Evar(itm(4467))>)(ATSPMVrefarg1(arg0), arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref12)))) ;
+
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret11, PMVtmpltcst(funmap_takeout<S2Evar(key(4466)), S2Evar(itm(4467))>)(ATSPMVrefarg1(arg0), arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref12)))) ;
+ATSif(
+tmp13
+) ATSthen() {
 
+/*
+#LINCONSTATUS==0
+*/
+ATSINSmove_con1_beg()
+ATSINSmove_con1_new(tmpret11, postiats_tysum_4) ;
+#if(0)
+ATSINSstore_con1_tag(tmpret11, 0) ;
+#endif
+ATSINSstore_con1_ofs(tmpret11, postiats_tysum_4, atslab__0, tmpref12) ;
+ATSINSmove_con1_end()
+} ATSelse() {
+
+ATSINSmove_nil(tmpret11) ;
+
+} /* ATSendif */
 /*
 INSletpop()
 */
 ATSfunbody_end()
 ATSreturn(tmpret11) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_remove__6] */
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_takeout_opt__6] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -672,78 +690,33 @@ imparg = key(4469), itm(4470)
 tmparg = S2Evar(key(4469)), S2Evar(itm(4470))
 tmpsub = None()
 */
-atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach__7(atstype_boxed arg0)
+atstkind_t0ype(atstype_bool)
+ATSLIB_056_libats_056_funmap_list__funmap_remove__7(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1)
 {
 /* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret13) ;
-// ATStmpdec_void(tmpref14) ;
+ATStmpdec(tmpret14, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpref15, atstyvar_type(itm)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_funmap_foreach):
+ATSINSflab(__patsflab_funmap_remove):
 /*
 letpush(beg)
 */
 /*
-ATSINStmpdec(tmpref14) ;
+ATSINStmpdec(tmpref15) ;
 */
-ATSINSmove_void(tmpref14, ATSPMVempty()) ;
 /*
 letpush(end)
 */
 
-ATSINSmove_void(tmpret13, PMVtmpltcst(funmap_foreach_env<S2Evar(key(4469)), S2Evar(itm(4470))><S2Ecst(atsvoid_t0ype)>)(arg0, ATSPMVrefarg1(ATSPMVptrof_void(tmpref14)))) ;
+ATSINSmove(tmpret14, PMVtmpltcst(funmap_takeout<S2Evar(key(4469)), S2Evar(itm(4470))>)(ATSPMVrefarg1(arg0), arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref15)))) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn_void(tmpret13) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach__7] */
-#endif // end of [TEMPLATE]
-
-#if(0)
-ATSextern()
-/*
-imparg = 
-tmparg = 
-tmpsub = None()
-*/
-atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__8(atstkind_type(atstype_ptrk) arg0)
-{
-/* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret15) ;
-/* tmpvardeclst(end) */
-ATSfunbody_beg()
-ATSINSflab(__patsflab_fprint_funmap__sep):
-ATSINSmove_void(tmpret15, atspre_fprint_string(arg0, ATSPMVstring("; "))) ;
-
-ATSfunbody_end()
-ATSreturn_void(tmpret15) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__8] */
-#endif // end of [TEMPLATE]
-
-#if(0)
-ATSextern()
-/*
-imparg = 
-tmparg = 
-tmpsub = None()
-*/
-atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__9(atstkind_type(atstype_ptrk) arg0)
-{
-/* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret16) ;
-/* tmpvardeclst(end) */
-ATSfunbody_beg()
-ATSINSflab(__patsflab_fprint_funmap__mapto):
-ATSINSmove_void(tmpret16, atspre_fprint_string(arg0, ATSPMVstring("->"))) ;
-
-ATSfunbody_end()
-ATSreturn_void(tmpret16) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__9] */
+ATSreturn(tmpret14) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_remove__7] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -754,87 +727,77 @@ tmparg = S2Evar(key(4472)), S2Evar(itm(4473))
 tmpsub = None()
 */
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__fprint_funmap__10(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1)
+ATSLIB_056_libats_056_funmap_list__funmap_foreach__8(atstype_boxed arg0)
 {
 /* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret17) ;
-ATStmpdec(tmpref24, atstkind_t0ype(atstype_int)) ;
+// ATStmpdec_void(tmpret16) ;
+// ATStmpdec_void(tmpref17) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_fprint_funmap):
+ATSINSflab(__patsflab_funmap_foreach):
 /*
 letpush(beg)
 */
 /*
-ATSINStmpdec(tmpref24) ;
+ATSINStmpdec(tmpref17) ;
 */
-ATSINSmove(tmpref24, ATSPMVi0nt(0)) ;
+ATSINSmove_void(tmpref17, ATSPMVempty()) ;
 /*
 letpush(end)
 */
 
-ATSINSmove_void(tmpret17, PMVtmpltcst(funmap_foreach_env<S2Evar(key(4472)), S2Evar(itm(4473))><S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int))>)(arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref24)))) ;
+ATSINSmove_void(tmpret16, PMVtmpltcst(funmap_foreach_env<S2Evar(key(4472)), S2Evar(itm(4473))><S2Ecst(atsvoid_t0ype)>)(arg0, ATSPMVrefarg1(ATSPMVptrof_void(tmpref17)))) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn_void(tmpret17) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__fprint_funmap__10] */
+ATSreturn_void(tmpret16) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach__8] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
 imparg = 
-tmparg = S2Evar(key(4472)), S2Evar(itm(4473)); S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int))
+tmparg = 
 tmpsub = None()
 */
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__11(atstkind_type(atstype_ptrk) env0, atstyvar_type(key) arg0, atstyvar_type(itm) arg1, atsrefarg1_type(atstkind_t0ype(atstype_int)) arg2)
+ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__9(atstkind_type(atstype_ptrk) arg0)
 {
 /* tmpvardeclst(beg) */
 // ATStmpdec_void(tmpret18) ;
-// ATStmpdec_void(tmp19) ;
-ATStmpdec(tmp20, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp21, atstkind_t0ype(atstype_int)) ;
-// ATStmpdec_void(tmp22) ;
-// ATStmpdec_void(tmp23) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_funmap_foreach__fwork):
-/*
-letpush(beg)
-*/
-ATSINSmove(tmp20, PMVtmpltcst(gt_g0int_int<S2Eextkind(atstype_int)>)(ATSderef(arg2, atstkind_t0ype(atstype_int)), ATSPMVi0nt(0))) ;
+ATSINSflab(__patsflab_fprint_funmap__sep):
+ATSINSmove_void(tmpret18, atspre_fprint_string(arg0, ATSPMVstring("; "))) ;
 
-ATSif(
-tmp20
-) ATSthen() {
-ATSINSmove_void(tmp19, PMVtmpltcst(fprint_funmap$sep<>)(env0)) ;
-
-} ATSelse() {
-ATSINSmove_void(tmp19, ATSPMVempty()) ;
-} /* ATSendif */
-ATSINSmove(tmp21, PMVtmpltcst(g0int_add<S2Eextkind(atstype_int)>)(ATSderef(arg2, atstkind_t0ype(atstype_int)), ATSPMVi0nt(1))) ;
-
-ATSINSstore(ATSderef(arg2, atstkind_t0ype(atstype_int)), tmp21) ;
-ATSINSmove_void(tmp22, PMVtmpltcst(fprint_val<S2Evar(key(4472))>)(env0, arg0)) ;
-
-ATSINSmove_void(tmp23, PMVtmpltcst(fprint_funmap$mapto<>)(env0)) ;
-
-/*
-letpush(end)
-*/
-
-ATSINSmove_void(tmpret18, PMVtmpltcst(fprint_val<S2Evar(itm(4473))>)(env0, arg1)) ;
-
-/*
-INSletpop()
-*/
 ATSfunbody_end()
 ATSreturn_void(tmpret18) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__11] */
+} /* end of [ATSLIB_056_libats_056_funmap_list__fprint_funmap__sep__9] */
+#endif // end of [TEMPLATE]
+
+#if(0)
+ATSextern()
+/*
+imparg = 
+tmparg = 
+tmpsub = None()
+*/
+atsvoid_t0ype
+ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__10(atstkind_type(atstype_ptrk) arg0)
+{
+/* tmpvardeclst(beg) */
+// ATStmpdec_void(tmpret19) ;
+/* tmpvardeclst(end) */
+ATSfunbody_beg()
+ATSINSflab(__patsflab_fprint_funmap__mapto):
+ATSINSmove_void(tmpret19, atspre_fprint_string(arg0, ATSPMVstring("->"))) ;
+
+ATSfunbody_end()
+ATSreturn_void(tmpret19) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__fprint_funmap__mapto__10] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -844,11 +807,102 @@ imparg = key(4475), itm(4476)
 tmparg = S2Evar(key(4475)), S2Evar(itm(4476))
 tmpsub = None()
 */
-atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_listize__12(atstype_boxed arg0)
+atsvoid_t0ype
+ATSLIB_056_libats_056_funmap_list__fprint_funmap__11(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret25, atstype_boxed) ;
+// ATStmpdec_void(tmpret20) ;
+ATStmpdec(tmpref27, atstkind_t0ype(atstype_int)) ;
+/* tmpvardeclst(end) */
+ATSfunbody_beg()
+ATSINSflab(__patsflab_fprint_funmap):
+/*
+letpush(beg)
+*/
+/*
+ATSINStmpdec(tmpref27) ;
+*/
+ATSINSmove(tmpref27, ATSPMVi0nt(0)) ;
+/*
+letpush(end)
+*/
+
+ATSINSmove_void(tmpret20, PMVtmpltcst(funmap_foreach_env<S2Evar(key(4475)), S2Evar(itm(4476))><S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int))>)(arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref27)))) ;
+
+/*
+INSletpop()
+*/
+ATSfunbody_end()
+ATSreturn_void(tmpret20) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__fprint_funmap__11] */
+#endif // end of [TEMPLATE]
+
+#if(0)
+ATSextern()
+/*
+imparg = 
+tmparg = S2Evar(key(4475)), S2Evar(itm(4476)); S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int))
+tmpsub = None()
+*/
+atsvoid_t0ype
+ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__12(atstkind_type(atstype_ptrk) env0, atstyvar_type(key) arg0, atstyvar_type(itm) arg1, atsrefarg1_type(atstkind_t0ype(atstype_int)) arg2)
+{
+/* tmpvardeclst(beg) */
+// ATStmpdec_void(tmpret21) ;
+// ATStmpdec_void(tmp22) ;
+ATStmpdec(tmp23, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp24, atstkind_t0ype(atstype_int)) ;
+// ATStmpdec_void(tmp25) ;
+// ATStmpdec_void(tmp26) ;
+/* tmpvardeclst(end) */
+ATSfunbody_beg()
+ATSINSflab(__patsflab_funmap_foreach__fwork):
+/*
+letpush(beg)
+*/
+ATSINSmove(tmp23, PMVtmpltcst(gt_g0int_int<S2Eextkind(atstype_int)>)(ATSderef(arg2, atstkind_t0ype(atstype_int)), ATSPMVi0nt(0))) ;
+
+ATSif(
+tmp23
+) ATSthen() {
+ATSINSmove_void(tmp22, PMVtmpltcst(fprint_funmap$sep<>)(env0)) ;
+
+} ATSelse() {
+ATSINSmove_void(tmp22, ATSPMVempty()) ;
+} /* ATSendif */
+ATSINSmove(tmp24, PMVtmpltcst(g0int_add<S2Eextkind(atstype_int)>)(ATSderef(arg2, atstkind_t0ype(atstype_int)), ATSPMVi0nt(1))) ;
+
+ATSINSstore(ATSderef(arg2, atstkind_t0ype(atstype_int)), tmp24) ;
+ATSINSmove_void(tmp25, PMVtmpltcst(fprint_val<S2Evar(key(4475))>)(env0, arg0)) ;
+
+ATSINSmove_void(tmp26, PMVtmpltcst(fprint_funmap$mapto<>)(env0)) ;
+
+/*
+letpush(end)
+*/
+
+ATSINSmove_void(tmpret21, PMVtmpltcst(fprint_val<S2Evar(itm(4476))>)(env0, arg1)) ;
+
+/*
+INSletpop()
+*/
+ATSfunbody_end()
+ATSreturn_void(tmpret21) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__12] */
+#endif // end of [TEMPLATE]
+
+#if(0)
+ATSextern()
+/*
+imparg = key(4478), itm(4479)
+tmparg = S2Evar(key(4478)), S2Evar(itm(4479))
+tmpsub = None()
+*/
+atstype_boxed
+ATSLIB_056_libats_056_funmap_list__funmap_listize__13(atstype_boxed arg0)
+{
+/* tmpvardeclst(beg) */
+ATStmpdec(tmpret28, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_listize):
@@ -859,55 +913,55 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret25, PMVtmpltcst(funmap_flistize<S2Evar(key(4475)), S2Evar(itm(4476))><S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4475)), 1=S2Evar(itm(4476)))>)(arg0)) ;
+ATSINSmove(tmpret28, PMVtmpltcst(funmap_flistize<S2Evar(key(4478)), S2Evar(itm(4479))><S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4478)), 1=S2Evar(itm(4479)))>)(arg0)) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn(tmpret25) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_listize__12] */
+ATSreturn(tmpret28) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_listize__13] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
 imparg = 
-tmparg = S2Evar(key(4475)), S2Evar(itm(4476)); S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4475)), 1=S2Evar(itm(4476)))
+tmparg = S2Evar(key(4478)), S2Evar(itm(4479)); S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4478)), 1=S2Evar(itm(4479)))
 tmpsub = None()
 */
 postiats_tyrec_0
-ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__13(atstyvar_type(key) arg0, atstyvar_type(itm) arg1)
+ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__14(atstyvar_type(key) arg0, atstyvar_type(itm) arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret26, postiats_tyrec_0) ;
+ATStmpdec(tmpret29, postiats_tyrec_0) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_flistize__fopr):
 ATSINSmove_fltrec_beg()
-ATSINSstore_fltrec_ofs(tmpret26, postiats_tyrec_0, atslab__0, arg0) ;
-ATSINSstore_fltrec_ofs(tmpret26, postiats_tyrec_0, atslab__1, arg1) ;
+ATSINSstore_fltrec_ofs(tmpret29, postiats_tyrec_0, atslab__0, arg0) ;
+ATSINSstore_fltrec_ofs(tmpret29, postiats_tyrec_0, atslab__1, arg1) ;
 ATSINSmove_fltrec_end()
 ATSfunbody_end()
-ATSreturn(tmpret26) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__13] */
+ATSreturn(tmpret29) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_flistize__fopr__14] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
-imparg = key(4558), itm(4559), ki2(4560)
-tmparg = S2Evar(key(4558)), S2Evar(itm(4559)); S2Evar(ki2(4560))
+imparg = key(4561), itm(4562), ki2(4563)
+tmparg = S2Evar(key(4561)), S2Evar(itm(4562)); S2Evar(ki2(4563))
 tmpsub = None()
 */
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_flistize__14(atstype_boxed arg0)
+ATSLIB_056_libats_056_funmap_list__funmap_flistize__15(atstype_boxed arg0)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret27, atstype_boxed) ;
-ATStmpdec(tmpref31, atslib_qlist_struct) ;
-// ATStmpdec_void(tmp32) ;
-// ATStmpdec_void(tmp33) ;
+ATStmpdec(tmpret30, atstype_boxed) ;
+ATStmpdec(tmpref34, atslib_qlist_struct) ;
+// ATStmpdec_void(tmp35) ;
+// ATStmpdec_void(tmp36) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_flistize):
@@ -915,61 +969,86 @@ ATSINSflab(__patsflab_funmap_flistize):
 letpush(beg)
 */
 /*
-ATSINStmpdec(tmpref31) ;
+ATSINStmpdec(tmpref34) ;
 */
-ATSINSmove_void(tmp32, PMVtmpltcst(qstruct_initize<>)(ATSPMVrefarg1(ATSPMVptrof(tmpref31)))) ;
+ATSINSmove_void(tmp35, PMVtmpltcst(qstruct_initize<>)(ATSPMVrefarg1(ATSPMVptrof(tmpref34)))) ;
 
-ATSINSmove_void(tmp33, PMVtmpltcst(funmap_foreach_env<S2Evar(key(4558)), S2Evar(itm(4559))><S2Eexi(n$1195(4829); ; S2Eapp(S2Ecst(qstruct_vt0ype); S2Evar(ki2(4560)), S2Evar(n$1195(4829))))>)(arg0, ATSPMVrefarg1(ATSPMVptrof(tmpref31)))) ;
+ATSINSmove_void(tmp36, PMVtmpltcst(funmap_foreach_env<S2Evar(key(4561)), S2Evar(itm(4562))><S2Eexi(n$1211(4851); ; S2Eapp(S2Ecst(qstruct_vt0ype); S2Evar(ki2(4563)), S2Evar(n$1211(4851))))>)(arg0, ATSPMVrefarg1(ATSPMVptrof(tmpref34)))) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret27, PMVtmpltcst(qstruct_takeout_list<>)(ATSPMVrefarg1(ATSPMVptrof(tmpref31)))) ;
+ATSINSmove(tmpret30, PMVtmpltcst(qstruct_takeout_list<>)(ATSPMVrefarg1(ATSPMVptrof(tmpref34)))) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn(tmpret27) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_flistize__14] */
+ATSreturn(tmpret30) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_flistize__15] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
-imparg = env(4562)
-tmparg = S2Evar(key(4558)), S2Evar(itm(4559)); S2Evar(env(4562))
+imparg = env(4565)
+tmparg = S2Evar(key(4561)), S2Evar(itm(4562)); S2Evar(env(4565))
 tmpsub = None()
 */
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__15(atstyvar_type(key) arg0, atstyvar_type(itm) arg1, atsrefarg1_type(atstyvar_type(env)) arg2)
+ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__16(atstyvar_type(key) arg0, atstyvar_type(itm) arg1, atsrefarg1_type(atstyvar_type(env)) arg2)
 {
 /* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret28) ;
-ATStmpdec(tmp29, atsrefarg1_type(atstyvar_type(env))) ;
-ATStmpdec(tmp30, atstyvar_type(ki2)) ;
+// ATStmpdec_void(tmpret31) ;
+ATStmpdec(tmp32, atsrefarg1_type(atstyvar_type(env))) ;
+ATStmpdec(tmp33, atstyvar_type(ki2)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_foreach__fwork):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp29, arg2) ;
-ATSINSmove(tmp30, PMVtmpltcst(funmap_flistize$fopr<S2Evar(key(4558)), S2Evar(itm(4559))><S2Evar(ki2(4560))>)(arg0, arg1)) ;
+ATSINSmove(tmp32, arg2) ;
+ATSINSmove(tmp33, PMVtmpltcst(funmap_flistize$fopr<S2Evar(key(4561)), S2Evar(itm(4562))><S2Evar(ki2(4563))>)(arg0, arg1)) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove_void(tmpret28, PMVtmpltcst(qstruct_insert<S2Evar(ki2(4560))>)(ATSPMVrefarg1(ATSPMVcastfn(ptr1_vtake, atstkind_type(atstype_ptrk), tmp29)), tmp30)) ;
+ATSINSmove_void(tmpret31, PMVtmpltcst(qstruct_insert<S2Evar(ki2(4563))>)(ATSPMVrefarg1(ATSPMVcastfn(ptr1_vtake, atstkind_type(atstype_ptrk), tmp32)), tmp33)) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn_void(tmpret28) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__15] */
+ATSreturn_void(tmpret31) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach__fwork__16] */
+#endif // end of [TEMPLATE]
+
+#if(0)
+ATSextern()
+/*
+imparg = key(4567), itm(4568)
+tmparg = S2Evar(key(4567)), S2Evar(itm(4568))
+tmpsub = None()
+*/
+atstkind_type(atstype_ptrk)
+ATSLIB_056_libats_056_funmap_list__funmap_streamize__17(atstype_boxed arg0)
+{
+/* tmpvardeclst(beg) */
+ATStmpdec(tmpret37, atstkind_type(atstype_ptrk)) ;
+ATStmpdec(tmp38, atstype_boxed) ;
+/* tmpvardeclst(end) */
+ATSfunbody_beg()
+ATSINSflab(__patsflab_funmap_streamize):
+ATSINSmove(tmp38, PMVtmpltcst(funmap_listize<S2Evar(key(4567)), S2Evar(itm(4568))>)(arg0)) ;
+
+ATSINSmove(tmpret37, PMVtmpltcst(streamize_list_vt_elt<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4567)), 1=S2Evar(itm(4568)))>)(tmp38)) ;
+
+ATSfunbody_end()
+ATSreturn(tmpret37) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_streamize__17] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -980,19 +1059,19 @@ tmparg =
 tmpsub = None()
 */
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_nil__16()
+ATSLIB_056_libats_056_funmap_list__funmap_nil__18()
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret34, atstype_boxed) ;
+ATStmpdec(tmpret39, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_nil):
 
-ATSINSmove_nil(tmpret34) ;
+ATSINSmove_nil(tmpret39) ;
 
 ATSfunbody_end()
-ATSreturn(tmpret34) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_nil__16] */
+ATSreturn(tmpret39) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_nil__18] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -1003,19 +1082,19 @@ tmparg =
 tmpsub = None()
 */
 atstype_boxed
-ATSLIB_056_libats_056_funmap_list__funmap_make_nil__17()
+ATSLIB_056_libats_056_funmap_list__funmap_make_nil__19()
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret35, atstype_boxed) ;
+ATStmpdec(tmpret40, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_make_nil):
 
-ATSINSmove_nil(tmpret35) ;
+ATSINSmove_nil(tmpret40) ;
 
 ATSfunbody_end()
-ATSreturn(tmpret35) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_make_nil__17] */
+ATSreturn(tmpret40) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_make_nil__19] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -1026,10 +1105,10 @@ tmparg =
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_is_nil__18(atstype_boxed arg0)
+ATSLIB_056_libats_056_funmap_list__funmap_is_nil__20(atstype_boxed arg0)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret36, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpret41, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_is_nil):
@@ -1044,7 +1123,7 @@ ATSINSlab(__atstmplab1):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmpret36, ATSPMVbool_true()) ;
+ATSINSmove(tmpret41, ATSPMVbool_true()) ;
 ATSbranch_end()
 
 ATSbranch_beg()
@@ -1056,7 +1135,7 @@ ATSINSlab(__atstmplab3):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmpret36, ATSPMVbool_false()) ;
+ATSINSmove(tmpret41, ATSPMVbool_false()) ;
 ATSbranch_end()
 
 /*
@@ -1065,8 +1144,8 @@ ATSbranch_end()
 ATScaseof_end()
 
 ATSfunbody_end()
-ATSreturn(tmpret36) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_is_nil__18] */
+ATSreturn(tmpret41) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_is_nil__20] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -1077,10 +1156,10 @@ tmparg =
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__19(atstype_boxed arg0)
+ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__21(atstype_boxed arg0)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret37, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpret42, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_isnot_nil):
@@ -1095,7 +1174,7 @@ ATSINSlab(__atstmplab5):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmpret37, ATSPMVbool_false()) ;
+ATSINSmove(tmpret42, ATSPMVbool_false()) ;
 ATSbranch_end()
 
 ATSbranch_beg()
@@ -1107,7 +1186,7 @@ ATSINSlab(__atstmplab7):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmpret37, ATSPMVbool_true()) ;
+ATSINSmove(tmpret42, ATSPMVbool_true()) ;
 ATSbranch_end()
 
 /*
@@ -1116,47 +1195,47 @@ ATSbranch_end()
 ATScaseof_end()
 
 ATSfunbody_end()
-ATSreturn(tmpret37) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__19] */
+ATSreturn(tmpret42) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_isnot_nil__21] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
-imparg = key(4580), itm(4581)
-tmparg = S2Evar(key(4580)), S2Evar(itm(4581))
+imparg = key(4585), itm(4586)
+tmparg = S2Evar(key(4585)), S2Evar(itm(4586))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_size)
-ATSLIB_056_libats_056_funmap_list__funmap_size__20(atstype_boxed arg0)
+ATSLIB_056_libats_056_funmap_list__funmap_size__22(atstype_boxed arg0)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret38, atstkind_t0ype(atstype_size)) ;
-ATStmpdec(tmp39, atstkind_t0ype(atstype_int)) ;
+ATStmpdec(tmpret43, atstkind_t0ype(atstype_size)) ;
+ATStmpdec(tmp44, atstkind_t0ype(atstype_int)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_size):
-ATSINSmove(tmp39, PMVtmpltcst(list_length<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4580)), 1=S2Einvar(S2Evar(itm(4581))))>)(arg0)) ;
+ATSINSmove(tmp44, PMVtmpltcst(list_length<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4585)), 1=S2Einvar(S2Evar(itm(4586))))>)(arg0)) ;
 
-ATSINSmove(tmpret38, PMVtmpltcst(g1int2uint<S2Eextkind(atstype_int), S2Eextkind(atstype_size)>)(tmp39)) ;
+ATSINSmove(tmpret43, PMVtmpltcst(g1int2uint<S2Eextkind(atstype_int), S2Eextkind(atstype_size)>)(tmp44)) ;
 
 ATSfunbody_end()
-ATSreturn(tmpret38) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_size__20] */
+ATSreturn(tmpret43) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_size__22] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
-imparg = key(4582), itm(4583)
-tmparg = S2Evar(key(4582)), S2Evar(itm(4583))
+imparg = key(4587), itm(4588)
+tmparg = S2Evar(key(4587)), S2Evar(itm(4588))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_search__21(atstype_boxed arg0, atstyvar_type(key) arg1, atsrefarg1_type(atstyvar_type(itm)) arg2)
+ATSLIB_056_libats_056_funmap_list__funmap_search__23(atstype_boxed arg0, atstyvar_type(key) arg1, atsrefarg1_type(atstyvar_type(itm)) arg2)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret40, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpret45, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_search):
@@ -1167,32 +1246,32 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret40, ATSfunclo_fun(PMVd2vfunlab(d2v=search$127(1), flab=search_22$0(level=1)), (atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))), atstkind_t0ype(atstype_bool))(arg0, arg1, ATSPMVrefarg1(arg2))) ;
+ATSINSmove(tmpret45, ATSfunclo_fun(PMVd2vfunlab(d2v=search$132(1), flab=search_24$0(level=1)), (atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))), atstkind_t0ype(atstype_bool))(arg0, arg1, ATSPMVrefarg1(arg2))) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn(tmpret40) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_search__21] */
+ATSreturn(tmpret45) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_search__23] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-search_22__22(atstype_boxed arg0, atstyvar_type(key) arg1, atsrefarg1_type(atstyvar_type(itm)) arg2)
+search_24__24(atstype_boxed arg0, atstyvar_type(key) arg1, atsrefarg1_type(atstyvar_type(itm)) arg2)
 {
 /* tmpvardeclst(beg) */
 ATStmpdec(apy0, atstype_boxed) ;
 ATStmpdec(apy1, atstyvar_type(key)) ;
 ATStmpdec(apy2, atsrefarg1_type(atstyvar_type(itm))) ;
-ATStmpdec(tmpret41, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp42, postiats_tyrec_5) ;
-ATStmpdec(tmp43, atstype_boxed) ;
-ATStmpdec(tmp44, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpret46, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp47, postiats_tyrec_5) ;
+ATStmpdec(tmp48, atstype_boxed) ;
+ATStmpdec(tmp49, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_search_22):
+ATSINSflab(__patsflab_search_24):
 ATScaseof_beg()
 /*
 ** ibranchlst-beg
@@ -1201,44 +1280,44 @@ ATSbranch_beg()
 ATSINSlab(__atstmplab8):
 ATSifthen(ATSCKptrisnull(arg0)) { ATSINSgoto(__atstmplab11) ; } ;
 ATSINSlab(__atstmplab9):
-ATSINSmove(tmp42, ATSSELcon(arg0, postiats_tysum_6, atslab__0)) ;
-ATSINSmove(tmp43, ATSSELcon(arg0, postiats_tysum_6, atslab__1)) ;
+ATSINSmove(tmp47, ATSSELcon(arg0, postiats_tysum_6, atslab__0)) ;
+ATSINSmove(tmp48, ATSSELcon(arg0, postiats_tysum_6, atslab__1)) ;
 /*
 ibranch-mbody:
 */
 /*
 letpush(beg)
 */
-ATSINSmove(tmp44, PMVtmpltcst(equal_key_key<S2Evar(key(4582))>)(arg1, ATSSELfltrec(tmp42, postiats_tyrec_5, atslab__0))) ;
+ATSINSmove(tmp49, PMVtmpltcst(equal_key_key<S2Evar(key(4587))>)(arg1, ATSSELfltrec(tmp47, postiats_tyrec_5, atslab__0))) ;
 
 /*
 letpush(end)
 */
 
 ATSif(
-tmp44
+tmp49
 ) ATSthen() {
 /*
 letpush(beg)
 */
-ATSINSstore(ATSderef(arg2, atstyvar_type(itm)), ATSSELfltrec(tmp42, postiats_tyrec_5, atslab__1)) ;
+ATSINSstore(ATSderef(arg2, atstyvar_type(itm)), ATSSELfltrec(tmp47, postiats_tyrec_5, atslab__1)) ;
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret41, ATSPMVbool_true()) ;
+ATSINSmove(tmpret46, ATSPMVbool_true()) ;
 /*
 INSletpop()
 */
 } ATSelse() {
 ATStailcal_beg()
-ATSINSmove_tlcal(apy0, tmp43) ;
+ATSINSmove_tlcal(apy0, tmp48) ;
 ATSINSmove_tlcal(apy1, arg1) ;
 ATSINSmove_tlcal(apy2, ATSPMVrefarg1(arg2)) ;
 ATSINSargmove_tlcal(arg0, apy0) ;
 ATSINSargmove_tlcal(arg1, apy1) ;
 ATSINSargmove_tlcal(arg2, apy2) ;
-ATSINSfgoto(__patsflab_search_22) ;
+ATSINSfgoto(__patsflab_search_24) ;
 ATStailcal_end()
 
 } /* ATSendif */
@@ -1256,7 +1335,7 @@ ATSINSlab(__atstmplab11):
 /*
 ibranch-mbody:
 */
-ATSINSmove(tmpret41, ATSPMVbool_false()) ;
+ATSINSmove(tmpret46, ATSPMVbool_false()) ;
 ATSbranch_end()
 
 /*
@@ -1265,101 +1344,8 @@ ATSbranch_end()
 ATScaseof_end()
 
 ATSfunbody_end()
-ATSreturn(tmpret41) ;
-} /* end of [search_22__22] */
-#endif // end of [TEMPLATE]
-
-#if(0)
-ATSextern()
-/*
-imparg = key(4590), itm(4591)
-tmparg = S2Evar(key(4590)), S2Evar(itm(4591))
-tmpsub = None()
-*/
-atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_insert__23(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atstyvar_type(itm) arg2, atsrefarg1_type(atstyvar_type(itm)) arg3)
-{
-/* tmpvardeclst(beg) */
-ATStmpdec(tmpret45, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp46, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp47, atstype_boxed) ;
-ATStmpdec(tmp48, postiats_tyrec_7) ;
-/* tmpvardeclst(end) */
-ATSfunbody_beg()
-ATSINSflab(__patsflab_funmap_insert):
-/*
-letpush(beg)
-*/
-ATSINSmove(tmp46, PMVtmpltcst(funmap_takeout<S2Evar(key(4590)), S2Evar(itm(4591))>)(ATSPMVrefarg1(arg0), arg1, ATSPMVrefarg1(arg3))) ;
-
-ATSINSmove_fltrec_beg()
-ATSINSstore_fltrec_ofs(tmp48, postiats_tyrec_7, atslab__0, arg1) ;
-ATSINSstore_fltrec_ofs(tmp48, postiats_tyrec_7, atslab__1, arg2) ;
-ATSINSmove_fltrec_end()
-
-/*
-#LINCONSTATUS==1
-*/
-ATSINSmove_con1_beg()
-ATSINSmove_con1_new(tmp47, postiats_tysum_8) ;
-#if(0)
-ATSINSstore_con1_tag(tmp47, 1) ;
-#endif
-ATSINSstore_con1_ofs(tmp47, postiats_tysum_8, atslab__0, tmp48) ;
-ATSINSstore_con1_ofs(tmp47, postiats_tysum_8, atslab__1, ATSderef(arg0, atstype_boxed)) ;
-ATSINSmove_con1_end()
-ATSINSstore(ATSderef(arg0, atstype_boxed), tmp47) ;
-/*
-letpush(end)
-*/
-
-ATSINSmove(tmpret45, tmp46) ;
-/*
-INSletpop()
-*/
-ATSfunbody_end()
-ATSreturn(tmpret45) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_insert__23] */
-#endif // end of [TEMPLATE]
-
-#if(0)
-ATSextern()
-/*
-imparg = key(4593), itm(4594)
-tmparg = S2Evar(key(4593)), S2Evar(itm(4594))
-tmpsub = None()
-*/
-atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_insert_any__24(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atstyvar_type(itm) arg2)
-{
-/* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret49) ;
-ATStmpdec(tmp50, atstype_boxed) ;
-ATStmpdec(tmp51, postiats_tyrec_9) ;
-/* tmpvardeclst(end) */
-ATSfunbody_beg()
-ATSINSflab(__patsflab_funmap_insert_any):
-ATSINSmove_fltrec_beg()
-ATSINSstore_fltrec_ofs(tmp51, postiats_tyrec_9, atslab__0, arg1) ;
-ATSINSstore_fltrec_ofs(tmp51, postiats_tyrec_9, atslab__1, arg2) ;
-ATSINSmove_fltrec_end()
-
-/*
-#LINCONSTATUS==1
-*/
-ATSINSmove_con1_beg()
-ATSINSmove_con1_new(tmp50, postiats_tysum_10) ;
-#if(0)
-ATSINSstore_con1_tag(tmp50, 1) ;
-#endif
-ATSINSstore_con1_ofs(tmp50, postiats_tysum_10, atslab__0, tmp51) ;
-ATSINSstore_con1_ofs(tmp50, postiats_tysum_10, atslab__1, ATSderef(arg0, atstype_boxed)) ;
-ATSINSmove_con1_end()
-ATSINSstore(ATSderef(arg0, atstype_boxed), tmp50) ;
-ATSINSmove_void(tmpret49, ATSPMVempty()) ;
-ATSfunbody_end()
-ATSreturn_void(tmpret49) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_insert_any__24] */
+ATSreturn(tmpret46) ;
+} /* end of [search_24__24] */
 #endif // end of [TEMPLATE]
 
 #if(0)
@@ -1370,12 +1356,105 @@ tmparg = S2Evar(key(4595)), S2Evar(itm(4596))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_libats_056_funmap_list__funmap_takeout__25(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atsrefarg1_type(atstyvar_type(itm)) arg2)
+ATSLIB_056_libats_056_funmap_list__funmap_insert__25(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atstyvar_type(itm) arg2, atsrefarg1_type(atstyvar_type(itm)) arg3)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret52, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp60, atstype_boxed) ;
-ATStmpdec(tmp61, atstype_boxed) ;
+ATStmpdec(tmpret50, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp51, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp52, atstype_boxed) ;
+ATStmpdec(tmp53, postiats_tyrec_7) ;
+/* tmpvardeclst(end) */
+ATSfunbody_beg()
+ATSINSflab(__patsflab_funmap_insert):
+/*
+letpush(beg)
+*/
+ATSINSmove(tmp51, PMVtmpltcst(funmap_takeout<S2Evar(key(4595)), S2Evar(itm(4596))>)(ATSPMVrefarg1(arg0), arg1, ATSPMVrefarg1(arg3))) ;
+
+ATSINSmove_fltrec_beg()
+ATSINSstore_fltrec_ofs(tmp53, postiats_tyrec_7, atslab__0, arg1) ;
+ATSINSstore_fltrec_ofs(tmp53, postiats_tyrec_7, atslab__1, arg2) ;
+ATSINSmove_fltrec_end()
+
+/*
+#LINCONSTATUS==1
+*/
+ATSINSmove_con1_beg()
+ATSINSmove_con1_new(tmp52, postiats_tysum_8) ;
+#if(0)
+ATSINSstore_con1_tag(tmp52, 1) ;
+#endif
+ATSINSstore_con1_ofs(tmp52, postiats_tysum_8, atslab__0, tmp53) ;
+ATSINSstore_con1_ofs(tmp52, postiats_tysum_8, atslab__1, ATSderef(arg0, atstype_boxed)) ;
+ATSINSmove_con1_end()
+ATSINSstore(ATSderef(arg0, atstype_boxed), tmp52) ;
+/*
+letpush(end)
+*/
+
+ATSINSmove(tmpret50, tmp51) ;
+/*
+INSletpop()
+*/
+ATSfunbody_end()
+ATSreturn(tmpret50) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_insert__25] */
+#endif // end of [TEMPLATE]
+
+#if(0)
+ATSextern()
+/*
+imparg = key(4598), itm(4599)
+tmparg = S2Evar(key(4598)), S2Evar(itm(4599))
+tmpsub = None()
+*/
+atsvoid_t0ype
+ATSLIB_056_libats_056_funmap_list__funmap_insert_any__26(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atstyvar_type(itm) arg2)
+{
+/* tmpvardeclst(beg) */
+// ATStmpdec_void(tmpret54) ;
+ATStmpdec(tmp55, atstype_boxed) ;
+ATStmpdec(tmp56, postiats_tyrec_9) ;
+/* tmpvardeclst(end) */
+ATSfunbody_beg()
+ATSINSflab(__patsflab_funmap_insert_any):
+ATSINSmove_fltrec_beg()
+ATSINSstore_fltrec_ofs(tmp56, postiats_tyrec_9, atslab__0, arg1) ;
+ATSINSstore_fltrec_ofs(tmp56, postiats_tyrec_9, atslab__1, arg2) ;
+ATSINSmove_fltrec_end()
+
+/*
+#LINCONSTATUS==1
+*/
+ATSINSmove_con1_beg()
+ATSINSmove_con1_new(tmp55, postiats_tysum_10) ;
+#if(0)
+ATSINSstore_con1_tag(tmp55, 1) ;
+#endif
+ATSINSstore_con1_ofs(tmp55, postiats_tysum_10, atslab__0, tmp56) ;
+ATSINSstore_con1_ofs(tmp55, postiats_tysum_10, atslab__1, ATSderef(arg0, atstype_boxed)) ;
+ATSINSmove_con1_end()
+ATSINSstore(ATSderef(arg0, atstype_boxed), tmp55) ;
+ATSINSmove_void(tmpret54, ATSPMVempty()) ;
+ATSfunbody_end()
+ATSreturn_void(tmpret54) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_insert_any__26] */
+#endif // end of [TEMPLATE]
+
+#if(0)
+ATSextern()
+/*
+imparg = key(4600), itm(4601)
+tmparg = S2Evar(key(4600)), S2Evar(itm(4601))
+tmpsub = None()
+*/
+atstkind_t0ype(atstype_bool)
+ATSLIB_056_libats_056_funmap_list__funmap_takeout__27(atsrefarg1_type(atstype_boxed) arg0, atstyvar_type(key) arg1, atsrefarg1_type(atstyvar_type(itm)) arg2)
+{
+/* tmpvardeclst(beg) */
+ATStmpdec(tmpret57, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp65, atstype_boxed) ;
+ATStmpdec(tmp66, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_takeout):
@@ -1386,24 +1465,24 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmp60, ATSderef(arg0, atstype_boxed)) ;
+ATSINSmove(tmp65, ATSderef(arg0, atstype_boxed)) ;
 
-ATSINSmove_nil(tmp61) ;
+ATSINSmove_nil(tmp66) ;
 
-ATSINSmove(tmpret52, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$145(1), flab=loop_26$0(level=1)), (atsrefarg1_type(atstype_boxed), atstype_boxed, atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))), atstkind_t0ype(atstype_bool))(ATSPMVrefarg1(arg0), tmp60, tmp61, arg1, ATSPMVrefarg1(arg2))) ;
+ATSINSmove(tmpret57, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$150(1), flab=loop_28$0(level=1)), (atsrefarg1_type(atstype_boxed), atstype_boxed, atstype_boxed, atstyvar_type(key), atsrefarg1_type(atstyvar_type(itm))), atstkind_t0ype(atstype_bool))(ATSPMVrefarg1(arg0), tmp65, tmp66, arg1, ATSPMVrefarg1(arg2))) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn(tmpret52) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_takeout__25] */
+ATSreturn(tmpret57) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_takeout__27] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSstatic()
 atstkind_t0ype(atstype_bool)
-loop_26__26(atsrefarg1_type(atstype_boxed) arg0, atstype_boxed arg1, atstype_boxed arg2, atstyvar_type(key) arg3, atsrefarg1_type(atstyvar_type(itm)) arg4)
+loop_28__28(atsrefarg1_type(atstype_boxed) arg0, atstype_boxed arg1, atstype_boxed arg2, atstyvar_type(key) arg3, atsrefarg1_type(atstyvar_type(itm)) arg4)
 {
 /* tmpvardeclst(beg) */
 ATStmpdec(apy0, atsrefarg1_type(atstype_boxed)) ;
@@ -1411,16 +1490,16 @@ ATStmpdec(apy1, atstype_boxed) ;
 ATStmpdec(apy2, atstype_boxed) ;
 ATStmpdec(apy3, atstyvar_type(key)) ;
 ATStmpdec(apy4, atsrefarg1_type(atstyvar_type(itm))) ;
-ATStmpdec(tmpret53, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp54, postiats_tyrec_11) ;
-ATStmpdec(tmp55, atstype_boxed) ;
-ATStmpdec(tmp56, atstkind_t0ype(atstype_bool)) ;
-ATStmpdec(tmp57, atstype_boxed) ;
-ATStmpdec(tmp58, atstype_boxed) ;
-// ATStmpdec_void(tmp59) ;
+ATStmpdec(tmpret58, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp59, postiats_tyrec_11) ;
+ATStmpdec(tmp60, atstype_boxed) ;
+ATStmpdec(tmp61, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmp62, atstype_boxed) ;
+ATStmpdec(tmp63, atstype_boxed) ;
+// ATStmpdec_void(tmp64) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
-ATSINSflab(__patsflab_loop_26):
+ATSINSflab(__patsflab_loop_28):
 ATScaseof_beg()
 /*
 ** ibranchlst-beg
@@ -1429,35 +1508,35 @@ ATSbranch_beg()
 ATSINSlab(__atstmplab12):
 ATSifthen(ATSCKptrisnull(arg1)) { ATSINSgoto(__atstmplab15) ; } ;
 ATSINSlab(__atstmplab13):
-ATSINSmove(tmp54, ATSSELcon(arg1, postiats_tysum_12, atslab__0)) ;
-ATSINSmove(tmp55, ATSSELcon(arg1, postiats_tysum_12, atslab__1)) ;
+ATSINSmove(tmp59, ATSSELcon(arg1, postiats_tysum_12, atslab__0)) ;
+ATSINSmove(tmp60, ATSSELcon(arg1, postiats_tysum_12, atslab__1)) ;
 /*
 ibranch-mbody:
 */
 /*
 letpush(beg)
 */
-ATSINSmove(tmp56, PMVtmpltcst(equal_key_key<S2Evar(key(4595))>)(arg3, ATSSELfltrec(tmp54, postiats_tyrec_11, atslab__0))) ;
+ATSINSmove(tmp61, PMVtmpltcst(equal_key_key<S2Evar(key(4600))>)(arg3, ATSSELfltrec(tmp59, postiats_tyrec_11, atslab__0))) ;
 
 /*
 letpush(end)
 */
 
 ATSif(
-tmp56
+tmp61
 ) ATSthen() {
 /*
 letpush(beg)
 */
-ATSINSstore(ATSderef(arg4, atstyvar_type(itm)), ATSSELfltrec(tmp54, postiats_tyrec_11, atslab__1)) ;
-ATSINSmove(tmp57, PMVtmpltcst(list_reverse_append1_vt<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4595)), 1=S2Evar(itm(4596)))>)(arg2, tmp55)) ;
+ATSINSstore(ATSderef(arg4, atstyvar_type(itm)), ATSSELfltrec(tmp59, postiats_tyrec_11, atslab__1)) ;
+ATSINSmove(tmp62, PMVtmpltcst(list_reverse_append1_vt<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4600)), 1=S2Evar(itm(4601)))>)(arg2, tmp60)) ;
 
-ATSINSstore(ATSderef(arg0, atstype_boxed), tmp57) ;
+ATSINSstore(ATSderef(arg0, atstype_boxed), tmp62) ;
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret53, ATSPMVbool_true()) ;
+ATSINSmove(tmpret58, ATSPMVbool_true()) ;
 /*
 INSletpop()
 */
@@ -1467,17 +1546,17 @@ INSletpop()
 #LINCONSTATUS==0
 */
 ATSINSmove_con1_beg()
-ATSINSmove_con1_new(tmp58, postiats_tysum_12) ;
+ATSINSmove_con1_new(tmp63, postiats_tysum_12) ;
 #if(0)
-ATSINSstore_con1_tag(tmp58, 1) ;
+ATSINSstore_con1_tag(tmp63, 1) ;
 #endif
-ATSINSstore_con1_ofs(tmp58, postiats_tysum_12, atslab__0, tmp54) ;
-ATSINSstore_con1_ofs(tmp58, postiats_tysum_12, atslab__1, arg2) ;
+ATSINSstore_con1_ofs(tmp63, postiats_tysum_12, atslab__0, tmp59) ;
+ATSINSstore_con1_ofs(tmp63, postiats_tysum_12, atslab__1, arg2) ;
 ATSINSmove_con1_end()
 ATStailcal_beg()
 ATSINSmove_tlcal(apy0, ATSPMVrefarg1(arg0)) ;
-ATSINSmove_tlcal(apy1, tmp55) ;
-ATSINSmove_tlcal(apy2, tmp58) ;
+ATSINSmove_tlcal(apy1, tmp60) ;
+ATSINSmove_tlcal(apy2, tmp63) ;
 ATSINSmove_tlcal(apy3, arg3) ;
 ATSINSmove_tlcal(apy4, ATSPMVrefarg1(arg4)) ;
 ATSINSargmove_tlcal(arg0, apy0) ;
@@ -1485,7 +1564,7 @@ ATSINSargmove_tlcal(arg1, apy1) ;
 ATSINSargmove_tlcal(arg2, apy2) ;
 ATSINSargmove_tlcal(arg3, apy3) ;
 ATSINSargmove_tlcal(arg4, apy4) ;
-ATSINSfgoto(__patsflab_loop_26) ;
+ATSINSfgoto(__patsflab_loop_28) ;
 ATStailcal_end()
 
 } /* ATSendif */
@@ -1506,13 +1585,13 @@ ibranch-mbody:
 /*
 letpush(beg)
 */
-ATSINSmove_void(tmp59, PMVtmpltcst(list_vt_free<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4595)), 1=S2Evar(itm(4596)))>)(arg2)) ;
+ATSINSmove_void(tmp64, PMVtmpltcst(list_vt_free<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4600)), 1=S2Evar(itm(4601)))>)(arg2)) ;
 
 /*
 letpush(end)
 */
 
-ATSINSmove(tmpret53, ATSPMVbool_false()) ;
+ATSINSmove(tmpret58, ATSPMVbool_false()) ;
 /*
 INSletpop()
 */
@@ -1524,22 +1603,22 @@ ATSbranch_end()
 ATScaseof_end()
 
 ATSfunbody_end()
-ATSreturn(tmpret53) ;
-} /* end of [loop_26__26] */
+ATSreturn(tmpret58) ;
+} /* end of [loop_28__28] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
-imparg = key(4604), itm(4605), env(4606)
-tmparg = S2Evar(key(4604)), S2Evar(itm(4605)); S2Evar(env(4606))
+imparg = key(4609), itm(4610), env(4611)
+tmparg = S2Evar(key(4609)), S2Evar(itm(4610)); S2Evar(env(4611))
 tmpsub = None()
 */
 atsvoid_t0ype
-ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__27(atstype_boxed arg0, atsrefarg1_type(atstyvar_type(env)) arg1)
+ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__29(atstype_boxed arg0, atsrefarg1_type(atstyvar_type(env)) arg1)
 {
 /* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret62) ;
+// ATStmpdec_void(tmpret67) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_funmap_foreach_env):
@@ -1550,57 +1629,57 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmpret62, PMVtmpltcst(list_foreach_env<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4604)), 1=S2Evar(itm(4605)))><S2Evar(env(4606))>)(arg0, ATSPMVrefarg1(arg1))) ;
+ATSINSmove_void(tmpret67, PMVtmpltcst(list_foreach_env<S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4609)), 1=S2Evar(itm(4610)))><S2Evar(env(4611))>)(arg0, ATSPMVrefarg1(arg1))) ;
 
 /*
 INSletpop()
 */
 ATSfunbody_end()
-ATSreturn_void(tmpret62) ;
-} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__27] */
+ATSreturn_void(tmpret67) ;
+} /* end of [ATSLIB_056_libats_056_funmap_list__funmap_foreach_env__29] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
-imparg = ki(4607), env(4608)
-tmparg = S2Evar(ki(4607)); S2Evar(env(4608))
+imparg = ki(4612), env(4613)
+tmparg = S2Evar(ki(4612)); S2Evar(env(4613))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
-ATSLIB_056_prelude__list_foreach__cont__28(atstyvar_type(ki) arg0, atsrefarg1_type(atstyvar_type(env)) arg1)
+ATSLIB_056_prelude__list_foreach__cont__30(atstyvar_type(ki) arg0, atsrefarg1_type(atstyvar_type(env)) arg1)
 {
 /* tmpvardeclst(beg) */
-ATStmpdec(tmpret63, atstkind_t0ype(atstype_bool)) ;
+ATStmpdec(tmpret68, atstkind_t0ype(atstype_bool)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_list_foreach__cont):
-ATSINSmove(tmpret63, ATSPMVbool_true()) ;
+ATSINSmove(tmpret68, ATSPMVbool_true()) ;
 ATSfunbody_end()
-ATSreturn(tmpret63) ;
-} /* end of [ATSLIB_056_prelude__list_foreach__cont__28] */
+ATSreturn(tmpret68) ;
+} /* end of [ATSLIB_056_prelude__list_foreach__cont__30] */
 #endif // end of [TEMPLATE]
 
 #if(0)
 ATSextern()
 /*
 imparg = 
-tmparg = S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4604)), 1=S2Evar(itm(4605))); S2Evar(env(4606))
+tmparg = S2Etyrec(flt0; npf=-1; 0=S2Evar(key(4609)), 1=S2Evar(itm(4610))); S2Evar(env(4611))
 tmpsub = None()
 */
 atsvoid_t0ype
-ATSLIB_056_prelude__list_foreach__fwork__29(postiats_tyrec_1 arg0, atsrefarg1_type(atstyvar_type(env)) arg1)
+ATSLIB_056_prelude__list_foreach__fwork__31(postiats_tyrec_1 arg0, atsrefarg1_type(atstyvar_type(env)) arg1)
 {
 /* tmpvardeclst(beg) */
-// ATStmpdec_void(tmpret64) ;
+// ATStmpdec_void(tmpret69) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_list_foreach__fwork):
-ATSINSmove_void(tmpret64, PMVtmpltcst(funmap_foreach$fwork<S2Evar(key(4604)), S2Evar(itm(4605))><S2Evar(env(4606))>)(ATSSELfltrec(arg0, postiats_tyrec_1, atslab__0), ATSSELfltrec(arg0, postiats_tyrec_1, atslab__1), ATSPMVrefarg1(arg1))) ;
+ATSINSmove_void(tmpret69, PMVtmpltcst(funmap_foreach$fwork<S2Evar(key(4609)), S2Evar(itm(4610))><S2Evar(env(4611))>)(ATSSELfltrec(arg0, postiats_tyrec_1, atslab__0), ATSSELfltrec(arg0, postiats_tyrec_1, atslab__1), ATSPMVrefarg1(arg1))) ;
 
 ATSfunbody_end()
-ATSreturn_void(tmpret64) ;
-} /* end of [ATSLIB_056_prelude__list_foreach__fwork__29] */
+ATSreturn_void(tmpret69) ;
+} /* end of [ATSLIB_056_prelude__list_foreach__fwork__31] */
 #endif // end of [TEMPLATE]
 
 /*

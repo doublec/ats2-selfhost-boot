@@ -8,14 +8,14 @@
 ** include runtime header files
 */
 #ifndef _ATS_CCOMP_HEADER_NONE_
-#include "pats_ccomp_config.h"
-#include "pats_ccomp_basics.h"
-#include "pats_ccomp_typedefs.h"
-#include "pats_ccomp_instrset.h"
-#include "pats_ccomp_memalloc.h"
-#include "pats_ccomp_memalloca.h"
+#include <pats_ccomp_config.h>
+#include <pats_ccomp_basics.h>
+#include <pats_ccomp_typedefs.h>
+#include <pats_ccomp_instrset.h>
+#include <pats_ccomp_memalloc.h>
+#include <pats_ccomp_memalloca.h>
 #ifndef _ATS_CCOMP_EXCEPTION_NONE_
-#include "pats_ccomp_exception.h"
+#include <pats_ccomp_exception.h>
 #endif // end of [_ATS_CCOMP_EXCEPTION_NONE_]
 #endif /* _ATS_CCOMP_HEADER_NONE_ */
 
@@ -25,32 +25,32 @@
 */
 #ifndef _ATS_CCOMP_PRELUDE_NONE_
 //
-#include "prelude/CATS/basics.cats"
-#include "prelude/CATS/integer.cats"
-#include "prelude/CATS/pointer.cats"
-#include "prelude/CATS/integer_long.cats"
-#include "prelude/CATS/integer_size.cats"
-#include "prelude/CATS/integer_short.cats"
-#include "prelude/CATS/bool.cats"
-#include "prelude/CATS/char.cats"
-#include "prelude/CATS/float.cats"
-#include "prelude/CATS/integer_ptr.cats"
-#include "prelude/CATS/integer_fixed.cats"
-#include "prelude/CATS/memory.cats"
-#include "prelude/CATS/string.cats"
-#include "prelude/CATS/strptr.cats"
+#include <prelude/CATS/basics.cats>
+#include <prelude/CATS/integer.cats>
+#include <prelude/CATS/pointer.cats>
+#include <prelude/CATS/integer_long.cats>
+#include <prelude/CATS/integer_size.cats>
+#include <prelude/CATS/integer_short.cats>
+#include <prelude/CATS/bool.cats>
+#include <prelude/CATS/char.cats>
+#include <prelude/CATS/float.cats>
+#include <prelude/CATS/integer_ptr.cats>
+#include <prelude/CATS/integer_fixed.cats>
+#include <prelude/CATS/memory.cats>
+#include <prelude/CATS/string.cats>
+#include <prelude/CATS/strptr.cats>
 //
-#include "prelude/CATS/fprintf.cats"
+#include <prelude/CATS/fprintf.cats>
 //
-#include "prelude/CATS/filebas.cats"
+#include <prelude/CATS/filebas.cats>
 //
-#include "prelude/CATS/list.cats"
-#include "prelude/CATS/option.cats"
-#include "prelude/CATS/array.cats"
-#include "prelude/CATS/arrayptr.cats"
-#include "prelude/CATS/arrayref.cats"
-#include "prelude/CATS/matrix.cats"
-#include "prelude/CATS/matrixptr.cats"
+#include <prelude/CATS/list.cats>
+#include <prelude/CATS/option.cats>
+#include <prelude/CATS/array.cats>
+#include <prelude/CATS/arrayptr.cats>
+#include <prelude/CATS/arrayref.cats>
+#include <prelude/CATS/matrix.cats>
+#include <prelude/CATS/matrixptr.cats>
 //
 #endif /* _ATS_CCOMP_PRELUDE_NONE_ */
 /*
@@ -75,22 +75,22 @@ staload-prologues(beg)
 */
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include \
-"libats/libc/CATS/sys/stat.cats"
+<libats/libc/CATS/sys/stat.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 
 #include \
-"libats/libc/CATS/stdio.cats"
+<libats/libc/CATS/stdio.cats>
 
 #include \
-"libats/libc/CATS/sys/types.cats"
+<libats/libc/CATS/sys/types.cats>
 /*
 staload-prologues(end)
 */
@@ -775,7 +775,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret6, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4752(1), flab=loop_5$0(level=1)), (atstkind_type(atstype_ptrk), atstkind_type(atstype_ptrk)), atstkind_t0ype(atstype_bool))(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0), ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg1))) ;
+ATSINSmove(tmpret6, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4753(1), flab=loop_5$0(level=1)), (atstkind_type(atstype_ptrk), atstkind_type(atstype_ptrk)), atstkind_t0ype(atstype_bool))(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0), ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg1))) ;
 
 /*
 INSletpop()
@@ -1440,7 +1440,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmp62, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4821(1), flab=loop_22$0(level=1)), (atstkind_type(atstype_ptrk), atstkind_t0ype(atstype_int)), atsvoid_t0ype)(tmp55, ATSPMVcastfn(g1ofg0_int, atstkind_t0ype(atstype_int), arg0))) ;
+ATSINSmove_void(tmp62, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4822(1), flab=loop_22$0(level=1)), (atstkind_type(atstype_ptrk), atstkind_t0ype(atstype_int)), atsvoid_t0ype)(tmp55, ATSPMVcastfn(g1ofg0_int, atstkind_t0ype(atstype_int), arg0))) ;
 
 /*
 INSletpop()
@@ -2149,7 +2149,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmpret96, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4868(1), flab=loop_48$0(level=1)), (atstkind_type(atstype_ptrk)), atsvoid_t0ype)(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0))) ;
+ATSINSmove_void(tmpret96, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4869(1), flab=loop_48$0(level=1)), (atstkind_type(atstype_ptrk)), atsvoid_t0ype)(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0))) ;
 
 /*
 INSletpop()
@@ -2231,7 +2231,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmpret102, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4873(1), flab=loop_50$0(level=1)), (atstkind_t0ype(atstype_int), atstkind_type(atstype_ptrk)), atsvoid_t0ype)(ATSPMVi0nt(0), ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0))) ;
+ATSINSmove_void(tmpret102, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4874(1), flab=loop_50$0(level=1)), (atstkind_t0ype(atstype_int), atstkind_type(atstype_ptrk)), atsvoid_t0ype)(ATSPMVi0nt(0), ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0))) ;
 
 /*
 INSletpop()
@@ -2376,8 +2376,8 @@ ATSreturn_void(tmpret112) ;
 #if(0)
 ATSextern()
 /*
-imparg = res(8773)
-tmparg = S2Evar(res(8773))
+imparg = res(8764)
+tmparg = S2Evar(res(8764))
 tmpsub = None()
 */
 atstyvar_type(res)
@@ -2395,7 +2395,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret113, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4884(1), flab=loop_56$0(level=1)), (atstkind_type(atstype_ptrk), atstyvar_type(res)), atstyvar_type(res))(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0), arg1)) ;
+ATSINSmove(tmpret113, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4885(1), flab=loop_56$0(level=1)), (atstkind_type(atstype_ptrk), atstyvar_type(res)), atstyvar_type(res))(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0), arg1)) ;
 
 /*
 INSletpop()
@@ -2461,8 +2461,8 @@ ATSreturn(tmpret114) ;
 #if(0)
 ATSextern()
 /*
-imparg = res(8774)
-tmparg = S2Evar(res(8774))
+imparg = res(8765)
+tmparg = S2Evar(res(8765))
 tmpsub = None()
 */
 atstype_cloptr
@@ -2489,7 +2489,7 @@ ATStmpdec(tmpret120, atstyvar_type(res)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab___patsfun_58):
-ATSINSmove(tmpret120, PMVtmpltcst(string_foldleft<S2Evar(res(8774))>)(env0, arg0, arg1)) ;
+ATSINSmove(tmpret120, PMVtmpltcst(string_foldleft<S2Evar(res(8765))>)(env0, arg0, arg1)) ;
 
 ATSfunbody_end()
 ATSreturn(tmpret120) ;
@@ -2499,8 +2499,8 @@ ATSreturn(tmpret120) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(8775)
-tmparg = S2Evar(a(8775))
+imparg = a(8766)
+tmparg = S2Evar(a(8766))
 tmpsub = None()
 */
 atstype_boxed
@@ -2530,7 +2530,7 @@ ATSINStmpdec(tmpref130) ;
 letpush(end)
 */
 
-ATSINSmove_void(tmp131, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4893(1), flab=loop_60$0(level=1)), (atstkind_type(atstype_ptrk), atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0), ATSPMVrefarg1(ATSPMVptrof(tmpref130)))) ;
+ATSINSmove_void(tmp131, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4894(1), flab=loop_60$0(level=1)), (atstkind_type(atstype_ptrk), atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(ATSPMVcastfn(string2ptr, atstkind_type(atstype_ptrk), arg0), ATSPMVrefarg1(ATSPMVptrof(tmpref130)))) ;
 
 ATSINSmove(tmpret121, tmpref130) ;
 /*
@@ -2636,8 +2636,8 @@ ATSreturn_void(tmpret122) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(8778)
-tmparg = S2Evar(a(8778))
+imparg = a(8769)
+tmparg = S2Evar(a(8769))
 tmpsub = None()
 */
 atstype_cloptr
@@ -2664,7 +2664,7 @@ ATStmpdec(tmpret133, atstype_boxed) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab___patsfun_62):
-ATSINSmove(tmpret133, PMVtmpltcst(string_list0_map<S2Evar(a(8778))>)(env0, arg0)) ;
+ATSINSmove(tmpret133, PMVtmpltcst(string_list0_map<S2Evar(a(8769))>)(env0, arg0)) ;
 
 ATSfunbody_end()
 ATSreturn(tmpret133) ;
