@@ -779,8 +779,8 @@ ATSreturn(tmpret4) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -800,9 +800,9 @@ ATSreturn(tmpret7) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Etyrec(flt0; npf=-1; sym=S2Ecst(symbol), cst=S2Ecst(d2cstnul)))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Etyrec(flt0; npf=-1; sym=S2Ecst(symbol), cst=S2Ecst(d2cstnul)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__5__1()

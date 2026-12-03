@@ -215,8 +215,8 @@ loop_71__71(atstkind_t0ype(atstyvar_type(tk)), atstkind_t0ype(atstyvar_type(tk))
 #if(0)
 ATSextern()
 /*
-imparg = tk(4397)
-tmparg = S2Evar(tk(4397))
+imparg = tk(4638)
+tmparg = S2Evar(tk(4638))
 tmpsub = None()
 */
 atstkind_t0ype(atstyvar_type(tk))
@@ -280,7 +280,7 @@ ATSINSmove(tmp5, PMVtmpltcst(g0int_asl<S2Eextkind(atstype_int)>)(tmp3, ATSPMVi0n
 
 ATSINSmove(tmp4, PMVtmpltcst(g0int_sub<S2Eextkind(atstype_int)>)(arg2, tmp5)) ;
 
-ATSINSmove(tmp6, PMVtmpltcst(g0float_mul<S2Evar(tk(4397))>)(arg0, arg0)) ;
+ATSINSmove(tmp6, PMVtmpltcst(g0float_mul<S2Evar(tk(4638))>)(arg0, arg0)) ;
 
 /*
 letpush(end)
@@ -302,7 +302,7 @@ ATSINSfgoto(__patsflab_loop_71) ;
 ATStailcal_end()
 
 } ATSelse() {
-ATSINSmove(tmp8, PMVtmpltcst(g0float_mul<S2Evar(tk(4397))>)(arg0, arg1)) ;
+ATSINSmove(tmp8, PMVtmpltcst(g0float_mul<S2Evar(tk(4638))>)(arg0, arg1)) ;
 
 ATStailcal_beg()
 ATSINSmove_tlcal(apy0, tmp6) ;
@@ -324,7 +324,7 @@ ATSINSmove(tmp9, PMVtmpltcst(gt_g0int_int<S2Eextkind(atstype_int)>)(arg2, ATSPMV
 ATSif(
 tmp9
 ) ATSthen() {
-ATSINSmove(tmpret1, PMVtmpltcst(g0float_mul<S2Evar(tk(4397))>)(arg0, arg1)) ;
+ATSINSmove(tmpret1, PMVtmpltcst(g0float_mul<S2Evar(tk(4638))>)(arg0, arg1)) ;
 
 } ATSelse() {
 ATSINSmove(tmpret1, arg1) ;

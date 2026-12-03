@@ -1761,8 +1761,8 @@ ATSreturn(tmpret94) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(5290)
-tmparg = S2Evar(a(5290))
+imparg = a(5531)
+tmparg = S2Evar(a(5531))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_int)
@@ -1835,7 +1835,7 @@ ibranch-mbody:
 /*
 letpush(beg)
 */
-ATSINSmove(tmp112, PMVtmpltcst(stringbuf_insert_val<S2Evar(a(5290))>)(ATSPMVrefarg0(arg0), tmp110)) ;
+ATSINSmove(tmp112, PMVtmpltcst(stringbuf_insert_val<S2Evar(a(5531))>)(ATSPMVrefarg0(arg0), tmp110)) ;
 
 /*
 letpush(end)
@@ -2555,8 +2555,8 @@ ATSreturn(tmpret17__2) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(5011)
-tmparg = S2Evar(a(5011))
+imparg = a(5252)
+tmparg = S2Evar(a(5252))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -2568,7 +2568,7 @@ ATStmpdec(tmp182, atstkind_type(atstype_ptrk)) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_arrayptr_make_uninitized):
-ATSINSmove(tmp182, PMVtmpltcst(array_ptr_alloc<S2Evar(a(5011))>)(arg0)) ;
+ATSINSmove(tmp182, PMVtmpltcst(array_ptr_alloc<S2Evar(a(5252))>)(arg0)) ;
 
 ATSINSmove(tmpret181, ATSPMVcastfn(arrayptr_encode2, atstkind_type(atstype_ptrk), tmp182)) ;
 ATSfunbody_end()
@@ -2578,9 +2578,9 @@ ATSreturn(tmpret181) ;
 
 ATSstatic()
 /*
-imparg = a(5011)
-tmparg = S2Evar(a(5011))
-tmpsub = Some(a(5011) -> S2Ecst(char_t0ype))
+imparg = a(5252)
+tmparg = S2Evar(a(5252))
+tmpsub = Some(a(5252) -> S2Ecst(char_t0ype))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__arrayptr_make_uninitized__51__1(atstkind_t0ype(atstype_size) arg0)
@@ -2601,8 +2601,8 @@ ATSreturn(tmpret181__1) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(4794)
-tmparg = S2Evar(a(4794))
+imparg = a(5035)
+tmparg = S2Evar(a(5035))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -2635,9 +2635,9 @@ ATSreturn(tmpret185) ;
 
 ATSstatic()
 /*
-imparg = a(4794)
-tmparg = S2Evar(a(4794))
-tmpsub = Some(a(4794) -> S2Ecst(char_t0ype))
+imparg = a(5035)
+tmparg = S2Evar(a(5035))
+tmpsub = Some(a(5035) -> S2Ecst(char_t0ype))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__array_ptr_alloc__53__1(atstkind_t0ype(atstype_size) arg0)

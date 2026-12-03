@@ -1369,8 +1369,8 @@ ATSreturn_void(tmpret1) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -1385,7 +1385,7 @@ ATSINSflab(__patsflab_ref_make_elt):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp9, PMVtmpltcst(ptr_alloc<S2Evar(a(5457))>)()) ;
+ATSINSmove(tmp9, PMVtmpltcst(ptr_alloc<S2Evar(a(6101))>)()) ;
 
 /*
 letpush(end)
@@ -1403,9 +1403,9 @@ ATSreturn(tmpret8) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$12418(18396); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$12418(18396)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$13090(19274); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$13090(19274)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__2__1(atstype_boxed arg0)
@@ -1437,8 +1437,8 @@ ATSreturn(tmpret8__1) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -1458,9 +1458,9 @@ ATSreturn(tmpret12) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$12418(18396); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$12418(18396)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$13090(19274); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(flt0; npf=-1; 0=S2Ecst(stampset_vt), 1=S2Ecst(s2explst)), S2Evar(n$13090(19274)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__4__1()
@@ -1607,8 +1607,8 @@ ATSreturn(tmpret24) ;
 #if(0)
 ATSextern()
 /*
-imparg = init(8630), a(8631)
-tmparg = S2Evar(init(8630)); S2Evar(a(8631))
+imparg = init(9274), a(9275)
+tmparg = S2Evar(init(9274)); S2Evar(a(9275))
 tmpsub = None()
 */
 atstyvar_type(init)
@@ -1676,9 +1676,9 @@ ATSreturn(tmpret27) ;
 
 ATSstatic()
 /*
-imparg = init(8630), a(8631)
-tmparg = S2Evar(init(8630)); S2Evar(a(8631))
-tmpsub = Some(init(8630) -> S2Ecst(stampset_viewtype); a(8631) -> S2Ecst(d2var_type))
+imparg = init(9274), a(9275)
+tmparg = S2Evar(init(9274)); S2Evar(a(9275))
+tmpsub = Some(init(9274) -> S2Ecst(stampset_viewtype); a(9275) -> S2Ecst(d2var_type))
 */
 atstkind_type(atstype_ptrk)
 _057_src2_057_pats_list_056_sats__list_fold_left_fun__10__1(atstype_funptr arg0, atstkind_type(atstype_ptrk) arg1, atstype_boxed arg2)
@@ -2299,8 +2299,8 @@ ATSreturn(tmpret46) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(8636), b(8637)
-tmparg = S2Evar(a(8636)); S2Evar(b(8637))
+imparg = a(9280), b(9281)
+tmparg = S2Evar(a(9280)); S2Evar(b(9281))
 tmpsub = None()
 */
 atstype_boxed
@@ -2319,7 +2319,7 @@ letpush(beg)
 /*
 ATSINStmpdec(tmpref74) ;
 */
-ATSINSmove_void(tmp75, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$4831(1), flab=loop_18$0(level=1)), (atstype_boxed, atstype_funptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref74)))) ;
+ATSINSmove_void(tmp75, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$5039(1), flab=loop_18$0(level=1)), (atstype_boxed, atstype_funptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref74)))) ;
 
 /*
 letpush(end)
@@ -2437,9 +2437,9 @@ ATSreturn_void(tmpret67) ;
 
 ATSstatic()
 /*
-imparg = a(8636), b(8637)
-tmparg = S2Evar(a(8636)); S2Evar(b(8637))
-tmpsub = Some(a(8636) -> S2Etyrec(box; npf=-1; s2exp_srt=S2Ecst(s2rt), s2exp_node=S2Ecst(s2exp_node)); b(8637) -> S2Ecst(s2rt))
+imparg = a(9280), b(9281)
+tmparg = S2Evar(a(9280)); S2Evar(b(9281))
+tmpsub = Some(a(9280) -> S2Etyrec(box; npf=-1; s2exp_srt=S2Ecst(s2rt), s2exp_node=S2Ecst(s2exp_node)); b(9281) -> S2Ecst(s2rt))
 */
 atstype_boxed
 _057_src2_057_pats_list_056_sats__list_map_fun__17__1(atstype_boxed arg0, atstype_funptr arg1)

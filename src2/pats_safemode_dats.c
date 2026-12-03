@@ -171,9 +171,9 @@ patsopt_safemode_nodollar (atstype_ptr name)
 }
 
 /* the deny list of pervasive prelude names (an audit of the prelude
-   and its review), of narrowing conversions (#90; size2socklen is in
-   libats), of libats refcnt_vtakeout (#152) and
-   of the libats vStrptr getters whose string is freed under the
+   and its review), of narrowing conversions (#90, and #254 for the
+   fixed widths; size2socklen is in libats), of libats refcnt_vtakeout
+   (#152) and of the libats vStrptr getters whose string is freed under the
    borrow (#162, #163): name, reason; a name ending in '*' is a prefix (per-kind instances) */
 static const char *patsopt_safemode_denied_tbl[][2] = {
   { "praxi_int", "an axiom that makes a value from nothing" },
@@ -269,6 +269,162 @@ static const char *patsopt_safemode_denied_tbl[][2] = {
   { "size2socklen",
     "a narrowing conversion keeps an index the C value can lose"
     " (#90); use size2socklen_fit (needs n <= 4294967295)" },
+  { "g1int2int_int_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int_int8_fit (needs ~128 <= i <= 127) or g1int2int_int_int8_exn" },
+  { "g1int2int_int_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int_int16_fit (needs ~32768 <= i <= 32767) or g1int2int_int_int16_exn" },
+  { "g1int2uint_int_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int_uint8_fit (needs i <= 255) or g1int2uint_int_uint8_exn" },
+  { "g1int2uint_int_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int_uint16_fit (needs i <= 65535) or g1int2uint_int_uint16_exn" },
+  { "g1uint2int_uint_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint_int8_fit (needs u <= 127) or g1uint2int_uint_int8_exn" },
+  { "g1uint2int_uint_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint_int16_fit (needs u <= 32767) or g1uint2int_uint_int16_exn" },
+  { "g1uint2int_uint_int32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint_int32_fit (needs u <= 2147483647) or g1uint2int_uint_int32_exn" },
+  { "g1uint2uint_uint_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint_uint8_fit (needs u <= 255), g1uint2uint_uint_uint8_exn or g1uint2uint_uint_uint8_mask (the low bits)" },
+  { "g1uint2uint_uint_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint_uint16_fit (needs u <= 65535), g1uint2uint_uint_uint16_exn or g1uint2uint_uint_uint16_mask (the low bits)" },
+  { "g1uint2int_size_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_size_int8_fit (needs u <= 127) or g1uint2int_size_int8_exn" },
+  { "g1uint2int_size_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_size_int16_fit (needs u <= 32767) or g1uint2int_size_int16_exn" },
+  { "g1uint2int_size_int32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_size_int32_fit (needs u <= 2147483647) or g1uint2int_size_int32_exn" },
+  { "g1uint2int_size_int64",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_size_int64_fit (needs u <= 9223372036854775807) or g1uint2int_size_int64_exn" },
+  { "g1uint2uint_size_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_size_uint8_fit (needs u <= 255), g1uint2uint_size_uint8_exn or g1uint2uint_size_uint8_mask (the low bits)" },
+  { "g1uint2uint_size_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_size_uint16_fit (needs u <= 65535), g1uint2uint_size_uint16_exn or g1uint2uint_size_uint16_mask (the low bits)" },
+  { "g1uint2uint_size_uint32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_size_uint32_fit (needs u <= 4294967295), g1uint2uint_size_uint32_exn or g1uint2uint_size_uint32_mask (the low bits)" },
+  { "g1int2int_int16_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int16_int8_fit (needs ~128 <= i <= 127) or g1int2int_int16_int8_exn" },
+  { "g1int2uint_int16_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int16_uint8_fit (needs i <= 255) or g1int2uint_int16_uint8_exn" },
+  { "g1int2int_int32_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int32_int8_fit (needs ~128 <= i <= 127) or g1int2int_int32_int8_exn" },
+  { "g1int2int_int32_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int32_int16_fit (needs ~32768 <= i <= 32767) or g1int2int_int32_int16_exn" },
+  { "g1int2uint_int32_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int32_uint8_fit (needs i <= 255) or g1int2uint_int32_uint8_exn" },
+  { "g1int2uint_int32_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int32_uint16_fit (needs i <= 65535) or g1int2uint_int32_uint16_exn" },
+  { "g1int2int_int64_int",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int64_int_fit (needs ~2147483648 <= i <= 2147483647) or g1int2int_int64_int_exn" },
+  { "g1int2uint_int64_uint",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int64_uint_fit (needs i <= 4294967295) or g1int2uint_int64_uint_exn" },
+  { "g1int2int_int64_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int64_int8_fit (needs ~128 <= i <= 127) or g1int2int_int64_int8_exn" },
+  { "g1int2int_int64_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int64_int16_fit (needs ~32768 <= i <= 32767) or g1int2int_int64_int16_exn" },
+  { "g1int2int_int64_int32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2int_int64_int32_fit (needs ~2147483648 <= i <= 2147483647) or g1int2int_int64_int32_exn" },
+  { "g1int2uint_int64_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int64_uint8_fit (needs i <= 255) or g1int2uint_int64_uint8_exn" },
+  { "g1int2uint_int64_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int64_uint16_fit (needs i <= 65535) or g1int2uint_int64_uint16_exn" },
+  { "g1int2uint_int64_uint32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1int2uint_int64_uint32_fit (needs i <= 4294967295) or g1int2uint_int64_uint32_exn" },
+  { "g1uint2int_uint8_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint8_int8_fit (needs u <= 127) or g1uint2int_uint8_int8_exn" },
+  { "g1uint2int_uint16_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint16_int8_fit (needs u <= 127) or g1uint2int_uint16_int8_exn" },
+  { "g1uint2int_uint16_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint16_int16_fit (needs u <= 32767) or g1uint2int_uint16_int16_exn" },
+  { "g1uint2uint_uint16_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint16_uint8_fit (needs u <= 255), g1uint2uint_uint16_uint8_exn or g1uint2uint_uint16_uint8_mask (the low bits)" },
+  { "g1uint2int_uint32_int",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint32_int_fit (needs u <= 2147483647) or g1uint2int_uint32_int_exn" },
+  { "g1uint2int_uint32_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint32_int8_fit (needs u <= 127) or g1uint2int_uint32_int8_exn" },
+  { "g1uint2int_uint32_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint32_int16_fit (needs u <= 32767) or g1uint2int_uint32_int16_exn" },
+  { "g1uint2int_uint32_int32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint32_int32_fit (needs u <= 2147483647) or g1uint2int_uint32_int32_exn" },
+  { "g1uint2uint_uint32_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint32_uint8_fit (needs u <= 255), g1uint2uint_uint32_uint8_exn or g1uint2uint_uint32_uint8_mask (the low bits)" },
+  { "g1uint2uint_uint32_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint32_uint16_fit (needs u <= 65535), g1uint2uint_uint32_uint16_exn or g1uint2uint_uint32_uint16_mask (the low bits)" },
+  { "g1uint2int_uint64_int",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint64_int_fit (needs u <= 2147483647) or g1uint2int_uint64_int_exn" },
+  { "g1uint2uint_uint64_uint",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint64_uint_fit (needs u <= 4294967295) or g1uint2uint_uint64_uint_exn" },
+  { "g1uint2int_uint64_int8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint64_int8_fit (needs u <= 127) or g1uint2int_uint64_int8_exn" },
+  { "g1uint2int_uint64_int16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint64_int16_fit (needs u <= 32767) or g1uint2int_uint64_int16_exn" },
+  { "g1uint2int_uint64_int32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint64_int32_fit (needs u <= 2147483647) or g1uint2int_uint64_int32_exn" },
+  { "g1uint2int_uint64_int64",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_uint64_int64_fit (needs u <= 9223372036854775807) or g1uint2int_uint64_int64_exn" },
+  { "g1uint2uint_uint64_uint8",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint64_uint8_fit (needs u <= 255), g1uint2uint_uint64_uint8_exn or g1uint2uint_uint64_uint8_mask (the low bits)" },
+  { "g1uint2uint_uint64_uint16",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint64_uint16_fit (needs u <= 65535), g1uint2uint_uint64_uint16_exn or g1uint2uint_uint64_uint16_mask (the low bits)" },
+  { "g1uint2uint_uint64_uint32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_uint64_uint32_fit (needs u <= 4294967295), g1uint2uint_uint64_uint32_exn or g1uint2uint_uint64_uint32_mask (the low bits)" },
+  { "g1uint2int_ulint_int64",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_ulint_int64_fit (needs u <= 9223372036854775807) or g1uint2int_ulint_int64_exn" },
+  { "g1uint2uint_ulint_uint32",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2uint_ulint_uint32_fit (needs u <= 4294967295), g1uint2uint_ulint_uint32_exn or g1uint2uint_ulint_uint32_mask (the low bits)" },
+  { "g1uint2int_ullint_int64",
+    "a narrowing conversion keeps an index the C value can lose"
+    " (#254); use g1uint2int_ullint_int64_fit (needs u <= 9223372036854775807) or g1uint2int_ullint_int64_exn" },
   { "g1int2int",
     "a narrowing conversion keeps an index the C value can lose"
     " (#90): one type serves every pair of kinds; use a conversion"
@@ -1097,8 +1253,8 @@ ATSreturn(tmpret12) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -1113,7 +1269,7 @@ ATSINSflab(__patsflab_ref_make_elt):
 /*
 letpush(beg)
 */
-ATSINSmove(tmp20, PMVtmpltcst(ptr_alloc<S2Evar(a(5457))>)()) ;
+ATSINSmove(tmp20, PMVtmpltcst(ptr_alloc<S2Evar(a(6101))>)()) ;
 
 /*
 letpush(end)
@@ -1131,9 +1287,9 @@ ATSreturn(tmpret19) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$11281(16967); S2Eapp(S2Ecst(>=); S2Evar(n$11281(16967)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11281(16967)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$11953(17845); S2Eapp(S2Ecst(>=); S2Evar(n$11953(17845)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11953(17845)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__1(atstype_boxed arg0)
@@ -1165,8 +1321,8 @@ ATSreturn(tmpret19__1) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -1186,9 +1342,9 @@ ATSreturn(tmpret23) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$11281(16967); S2Eapp(S2Ecst(>=); S2Evar(n$11281(16967)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11281(16967)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$11953(17845); S2Eapp(S2Ecst(>=); S2Evar(n$11953(17845)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11953(17845)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__1()
@@ -1206,9 +1362,9 @@ ATSreturn(tmpret23__1) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$11285(16971); S2Eapp(S2Ecst(>=); S2Evar(n$11285(16971)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11285(16971)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$11957(17849); S2Eapp(S2Ecst(>=); S2Evar(n$11957(17849)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11957(17849)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__2(atstype_boxed arg0)
@@ -1239,9 +1395,9 @@ ATSreturn(tmpret19__2) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$11285(16971); S2Eapp(S2Ecst(>=); S2Evar(n$11285(16971)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11285(16971)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$11957(17849); S2Eapp(S2Ecst(>=); S2Evar(n$11957(17849)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11957(17849)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__2()
@@ -1259,9 +1415,9 @@ ATSreturn(tmpret23__2) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__3(atstkind_t0ype(atstype_int) arg0)
@@ -1292,9 +1448,9 @@ ATSreturn(tmpret19__3) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__3()
@@ -1312,9 +1468,9 @@ ATSreturn(tmpret23__3) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__4(atstkind_t0ype(atstype_int) arg0)
@@ -1345,9 +1501,9 @@ ATSreturn(tmpret19__4) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eapp(S2Ecst(g0int_t0ype); S2Eextkind(atstype_int)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__4()
@@ -1365,9 +1521,9 @@ ATSreturn(tmpret23__4) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$11289(16975); S2Eapp(S2Ecst(>=); S2Evar(n$11289(16975)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11289(16975)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$11961(17853); S2Eapp(S2Ecst(>=); S2Evar(n$11961(17853)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11961(17853)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__5(atstype_boxed arg0)
@@ -1398,9 +1554,9 @@ ATSreturn(tmpret19__5) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$11289(16975); S2Eapp(S2Ecst(>=); S2Evar(n$11289(16975)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11289(16975)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$11961(17853); S2Eapp(S2Ecst(>=); S2Evar(n$11961(17853)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11961(17853)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__5()
@@ -1418,9 +1574,9 @@ ATSreturn(tmpret23__5) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$11293(16979); S2Eapp(S2Ecst(>=); S2Evar(n$11293(16979)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11293(16979)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$11965(17857); S2Eapp(S2Ecst(>=); S2Evar(n$11965(17857)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11965(17857)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__6(atstype_boxed arg0)
@@ -1451,9 +1607,9 @@ ATSreturn(tmpret19__6) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$11293(16979); S2Eapp(S2Ecst(>=); S2Evar(n$11293(16979)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11293(16979)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$11965(17857); S2Eapp(S2Ecst(>=); S2Evar(n$11965(17857)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11965(17857)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__6()
@@ -1471,9 +1627,9 @@ ATSreturn(tmpret23__6) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$11297(16983); S2Eapp(S2Ecst(>=); S2Evar(n$11297(16983)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11297(16983)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$11969(17861); S2Eapp(S2Ecst(>=); S2Evar(n$11969(17861)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11969(17861)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__7(atstype_boxed arg0)
@@ -1504,9 +1660,9 @@ ATSreturn(tmpret19__7) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$11297(16983); S2Eapp(S2Ecst(>=); S2Evar(n$11297(16983)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11297(16983)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$11969(17861); S2Eapp(S2Ecst(>=); S2Evar(n$11969(17861)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(string_type), S2Evar(n$11969(17861)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__7()
@@ -1524,9 +1680,9 @@ ATSreturn(tmpret23__7) ;
 
 ATSstatic()
 /*
-imparg = a(5457)
-tmparg = S2Evar(a(5457))
-tmpsub = Some(a(5457) -> S2Eexi(n$11301(16987); S2Eapp(S2Ecst(>=); S2Evar(n$11301(16987)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(cachent), S2Evar(n$11301(16987)))))
+imparg = a(6101)
+tmparg = S2Evar(a(6101))
+tmpsub = Some(a(6101) -> S2Eexi(n$11973(17865); S2Eapp(S2Ecst(>=); S2Evar(n$11973(17865)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(cachent), S2Evar(n$11973(17865)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__6__8(atstype_boxed arg0)
@@ -1557,9 +1713,9 @@ ATSreturn(tmpret19__8) ;
 
 ATSstatic()
 /*
-imparg = a(4767)
-tmparg = S2Evar(a(4767))
-tmpsub = Some(a(4767) -> S2Eexi(n$11301(16987); S2Eapp(S2Ecst(>=); S2Evar(n$11301(16987)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(cachent), S2Evar(n$11301(16987)))))
+imparg = a(5008)
+tmparg = S2Evar(a(5008))
+tmpsub = Some(a(5008) -> S2Eexi(n$11973(17865); S2Eapp(S2Ecst(>=); S2Evar(n$11973(17865)), S2Eintinf(0)); S2Eapp(S2Ecst(list_t0ype_int_type); S2Ecst(cachent), S2Evar(n$11973(17865)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__8__8()
@@ -1943,8 +2099,8 @@ ATSreturn(tmpret76) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
@@ -1956,9 +2112,9 @@ ATStmpdec(tmp80, atstkind_t0ype(atstyvar_type(tk))) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_gt_g0int_int):
-ATSINSmove(tmp80, PMVtmpltcst(g0int2int<S2Eextkind(atstype_int), S2Evar(tk(4653))>)(arg1)) ;
+ATSINSmove(tmp80, PMVtmpltcst(g0int2int<S2Eextkind(atstype_int), S2Evar(tk(4894))>)(arg1)) ;
 
-ATSINSmove(tmpret79, PMVtmpltcst(g0int_gt<S2Evar(tk(4653))>)(arg0, tmp80)) ;
+ATSINSmove(tmpret79, PMVtmpltcst(g0int_gt<S2Evar(tk(4894))>)(arg0, tmp80)) ;
 
 ATSfunbody_end()
 ATSreturn(tmpret79) ;
@@ -1967,9 +2123,9 @@ ATSreturn(tmpret79) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__1(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -1990,9 +2146,9 @@ ATSreturn(tmpret79__1) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__2(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -2210,9 +2366,9 @@ ATSreturn(tmpret123) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__3(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -2372,8 +2528,8 @@ ATSreturn(tmpret128) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4654)
-tmparg = S2Evar(tk(4654))
+imparg = tk(4895)
+tmparg = S2Evar(tk(4895))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
@@ -2385,9 +2541,9 @@ ATStmpdec(tmp133, atstkind_t0ype(atstyvar_type(tk))) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_gte_g0int_int):
-ATSINSmove(tmp133, PMVtmpltcst(g0int2int<S2Eextkind(atstype_int), S2Evar(tk(4654))>)(arg1)) ;
+ATSINSmove(tmp133, PMVtmpltcst(g0int2int<S2Eextkind(atstype_int), S2Evar(tk(4895))>)(arg1)) ;
 
-ATSINSmove(tmpret132, PMVtmpltcst(g0int_gte<S2Evar(tk(4654))>)(arg0, tmp133)) ;
+ATSINSmove(tmpret132, PMVtmpltcst(g0int_gte<S2Evar(tk(4895))>)(arg0, tmp133)) ;
 
 ATSfunbody_end()
 ATSreturn(tmpret132) ;
@@ -2396,9 +2552,9 @@ ATSreturn(tmpret132) ;
 
 ATSstatic()
 /*
-imparg = tk(4654)
-tmparg = S2Evar(tk(4654))
-tmpsub = Some(tk(4654) -> S2Eextkind(atstype_int))
+imparg = tk(4895)
+tmparg = S2Evar(tk(4895))
+tmpsub = Some(tk(4895) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gte_g0int_int__48__1(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -2419,9 +2575,9 @@ ATSreturn(tmpret132__1) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__4(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -2512,9 +2668,9 @@ ATSreturn(tmpret149) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__5(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -2643,9 +2799,9 @@ ATSreturn(tmpret163) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__6(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -3329,9 +3485,9 @@ ATSreturn(tmpret247) ;
 
 ATSstatic()
 /*
-imparg = tk(4653)
-tmparg = S2Evar(tk(4653))
-tmpsub = Some(tk(4653) -> S2Eextkind(atstype_int))
+imparg = tk(4894)
+tmparg = S2Evar(tk(4894))
+tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__31__7(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
