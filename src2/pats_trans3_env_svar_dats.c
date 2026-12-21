@@ -988,7 +988,7 @@ ATSstatic()
 /*
 imparg = a(6101)
 tmparg = S2Evar(a(6101))
-tmpsub = Some(a(6101) -> S2Eexi(n$12730(18783); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12730(18783)))))
+tmpsub = Some(a(6101) -> S2Eexi(n$12722(18774); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12722(18774)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__0__2(atstype_boxed arg0)
@@ -1021,7 +1021,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Eexi(n$12730(18783); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12730(18783)))))
+tmpsub = Some(a(5008) -> S2Eexi(n$12722(18774); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12722(18774)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__2__2()
@@ -1041,7 +1041,7 @@ ATSstatic()
 /*
 imparg = a(6101)
 tmparg = S2Evar(a(6101))
-tmpsub = Some(a(6101) -> S2Eexi(n$12738(18791); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Eexi(n$12737(18790); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12737(18790)))), S2Evar(n$12738(18791)))))
+tmpsub = Some(a(6101) -> S2Eexi(n$12730(18782); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Eexi(n$12729(18781); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12729(18781)))), S2Evar(n$12730(18782)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__0__3(atstype_boxed arg0)
@@ -1074,7 +1074,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Eexi(n$12738(18791); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Eexi(n$12737(18790); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12737(18790)))), S2Evar(n$12738(18791)))))
+tmpsub = Some(a(5008) -> S2Eexi(n$12730(18782); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Eexi(n$12729(18781); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(s2var_type), S2Evar(n$12729(18781)))), S2Evar(n$12730(18782)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__2__3()

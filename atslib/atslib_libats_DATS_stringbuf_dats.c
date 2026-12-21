@@ -1780,7 +1780,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret108, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$955(1), flab=loop_31$0(level=1)), (atsrefarg0_type(atstype_boxed), atstype_boxed, atstkind_t0ype(atstype_int)), atstkind_t0ype(atstype_int))(ATSPMVrefarg0(arg0), arg1, ATSPMVi0nt(0))) ;
+ATSINSmove(tmpret108, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$952(1), flab=loop_31$0(level=1)), (atsrefarg0_type(atstype_boxed), atstype_boxed, atstkind_t0ype(atstype_int)), atstkind_t0ype(atstype_int))(ATSPMVrefarg0(arg0), arg1, ATSPMVi0nt(0))) ;
 
 /*
 INSletpop()
@@ -2181,7 +2181,7 @@ ATSINSmove(tmp151, PMVtmpltcst(ptr0_add_guint<S2Ecst(char_t0ype)><S2Eextkind(ats
 
 ATSINSmove(tmp153, PMVtmpltcst(g0uint_sub<S2Eextkind(atstype_size)>)(ATSPMVcastfn(cast, atstkind_t0ype(atstype_size), tmp149), arg1)) ;
 
-ATSINSmove(tmp152, ATSfunclo_fun(PMVd2vfunlab(d2v=aux$1004(1), flab=aux_38$0(level=1)), (atstkind_type(atstype_ptrk), atstkind_t0ype(atstype_size)), atstkind_type(atstype_ptrk))(tmp151, tmp153)) ;
+ATSINSmove(tmp152, ATSfunclo_fun(PMVd2vfunlab(d2v=aux$1001(1), flab=aux_38$0(level=1)), (atstkind_type(atstype_ptrk), atstkind_t0ype(atstype_size)), atstkind_type(atstype_ptrk))(tmp151, tmp153)) ;
 
 ATSINSstore(ATSSELcon(arg0, postiats_tysum_0, atslab__1), tmp151) ;
 /*

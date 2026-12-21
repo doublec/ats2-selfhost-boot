@@ -3326,7 +3326,7 @@ letpush(end)
 ATSINSmove_con1_beg()
 ATSINSmove_con1_new(tmp116, postiats_tysum_18) ;
 // #if(1)
-ATSINSstore_con1_tag(tmp116, 107) ;
+ATSINSstore_con1_tag(tmp116, 105) ;
 // #endif
 ATSINSstore_con1_ofs(tmp116, postiats_tysum_18, atslab__0, arg0) ;
 ATSINSstore_con1_ofs(tmp116, postiats_tysum_18, atslab__1, arg1) ;
@@ -3545,7 +3545,7 @@ letpush(beg)
 /*
 ATSINStmpdec(tmpref140) ;
 */
-ATSINSmove_void(tmp141, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$1881(1), flab=loop_37$0(level=1)), (atstype_boxed, atstype_boxed, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref140)))) ;
+ATSINSmove_void(tmp141, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$1882(1), flab=loop_37$0(level=1)), (atstype_boxed, atstype_boxed, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref140)))) ;
 
 /*
 letpush(end)

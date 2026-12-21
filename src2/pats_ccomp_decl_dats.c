@@ -5464,7 +5464,7 @@ ATStmpdec(tmp152, atstype_boxed) ;
 // ATStmpdec_void(tmp154) ;
 // ATStmpdec_void(tmp159) ;
 // ATStmpdec_void(tmp160) ;
-ATStmpdec(tmp161, atstyvar_type(a__11109)) ;
+ATStmpdec(tmp161, atstyvar_type(a__11101)) ;
 ATStmpdec(tmp162, atstype_boxed) ;
 ATStmpdec(tmp163, atstype_boxed) ;
 ATStmpdec(tmp164, atstkind_type(atstype_ptrk)) ;
@@ -6068,7 +6068,7 @@ letpush(beg)
 /*
 ATSINStmpdec(tmpref213) ;
 */
-ATSINSmove_void(tmp214, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$1866(1), flab=loop_42$0(level=1)), (atstype_boxed, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, ATSPMVrefarg1(ATSPMVptrof(tmpref213)))) ;
+ATSINSmove_void(tmp214, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$1867(1), flab=loop_42$0(level=1)), (atstype_boxed, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, ATSPMVrefarg1(ATSPMVptrof(tmpref213)))) ;
 
 /*
 letpush(end)

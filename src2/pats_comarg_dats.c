@@ -1125,7 +1125,7 @@ ATSstatic()
 /*
 imparg = a(6384)
 tmparg = S2Evar(a(6384))
-tmpsub = Some(a(6384) -> S2Eexi(c$12340(18344); S2Eapp(S2Ecst(<=); S2Eapp(S2Ecst(~); S2Eintinf(128)), S2Evar(c$12340(18344))), S2Eapp(S2Ecst(<); S2Evar(c$12340(18344)), S2Eintinf(128)), S2Eapp(S2Ecst(!=); S2Evar(c$12340(18344)), S2Eintinf(0)); S2Eapp(S2Ecst(char_int_t0ype); S2Evar(c$12340(18344)))))
+tmpsub = Some(a(6384) -> S2Eexi(c$12332(18335); S2Eapp(S2Ecst(<=); S2Eapp(S2Ecst(~); S2Eintinf(128)), S2Evar(c$12332(18335))), S2Eapp(S2Ecst(<); S2Evar(c$12332(18335)), S2Eintinf(128)), S2Eapp(S2Ecst(!=); S2Evar(c$12332(18335)), S2Eintinf(0)); S2Eapp(S2Ecst(char_int_t0ype); S2Evar(c$12332(18335)))))
 */
 atstkind_t0ype(atstype_char)
 ATSLIB_056_prelude_056_unsafe__ptr0_get__14__1(atstkind_type(atstype_ptrk) arg0)

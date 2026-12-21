@@ -753,7 +753,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Eapp(S2Ecst(FILEptr_vtype); S2Evar(l1(9148)), S2Evar(m(9147))))
+tmpsub = Some(a(5008) -> S2Eapp(S2Ecst(FILEptr_vtype); S2Evar(l1(9147)), S2Evar(m(9146))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__3__1()
@@ -1203,7 +1203,7 @@ ATSstatic()
 /*
 imparg = a(6384)
 tmparg = S2Evar(a(6384))
-tmpsub = Some(a(6384) -> S2Eexi(c$11758(17660); S2Eapp(S2Ecst(<=); S2Eapp(S2Ecst(~); S2Eintinf(128)), S2Evar(c$11758(17660))), S2Eapp(S2Ecst(<); S2Evar(c$11758(17660)), S2Eintinf(128)), S2Eapp(S2Ecst(!=); S2Evar(c$11758(17660)), S2Eintinf(0)); S2Eapp(S2Ecst(char_int_t0ype); S2Evar(c$11758(17660)))))
+tmpsub = Some(a(6384) -> S2Eexi(c$11750(17651); S2Eapp(S2Ecst(<=); S2Eapp(S2Ecst(~); S2Eintinf(128)), S2Evar(c$11750(17651))), S2Eapp(S2Ecst(<); S2Evar(c$11750(17651)), S2Eintinf(128)), S2Eapp(S2Ecst(!=); S2Evar(c$11750(17651)), S2Eintinf(0)); S2Eapp(S2Ecst(char_int_t0ype); S2Evar(c$11750(17651)))))
 */
 atstkind_t0ype(atstype_char)
 ATSLIB_056_prelude_056_unsafe__ptr0_get__17__2(atstkind_type(atstype_ptrk) arg0)
@@ -1524,7 +1524,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmpret60, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2455(1), flab=loop_35$0(level=1)), (atstype_boxed), atsvoid_t0ype)(arg0)) ;
+ATSINSmove_void(tmpret60, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2456(1), flab=loop_35$0(level=1)), (atstype_boxed), atsvoid_t0ype)(arg0)) ;
 
 /*
 INSletpop()
@@ -1884,7 +1884,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Eexi(n$11757(17659); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(char_t0ype), S2Evar(n$11757(17659)))))
+tmpsub = Some(a(5008) -> S2Eexi(n$11749(17650); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(char_t0ype), S2Evar(n$11749(17650)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__3__3()

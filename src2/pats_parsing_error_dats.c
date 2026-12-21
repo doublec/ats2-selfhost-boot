@@ -638,7 +638,7 @@ ATSstatic()
 /*
 imparg = a(6101)
 tmparg = S2Evar(a(6101))
-tmpsub = Some(a(6101) -> S2Eexi(n$12027(18066); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(box; npf=-1; parerr_loc=S2Ecst(location), parerr_node=S2Ecst(parerr_node)), S2Evar(n$12027(18066)))))
+tmpsub = Some(a(6101) -> S2Eexi(n$12019(18057); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(box; npf=-1; parerr_loc=S2Ecst(location), parerr_node=S2Ecst(parerr_node)), S2Evar(n$12019(18057)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__2__2(atstype_boxed arg0)
@@ -671,7 +671,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Eexi(n$12027(18066); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(box; npf=-1; parerr_loc=S2Ecst(location), parerr_node=S2Ecst(parerr_node)), S2Evar(n$12027(18066)))))
+tmpsub = Some(a(5008) -> S2Eexi(n$12019(18057); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Etyrec(box; npf=-1; parerr_loc=S2Ecst(location), parerr_node=S2Ecst(parerr_node)), S2Evar(n$12019(18057)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__4__2()
@@ -836,7 +836,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove_void(tmpret18, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2455(1), flab=loop_13$0(level=1)), (atstype_boxed), atsvoid_t0ype)(arg0)) ;
+ATSINSmove_void(tmpret18, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2456(1), flab=loop_13$0(level=1)), (atstype_boxed), atsvoid_t0ype)(arg0)) ;
 
 /*
 INSletpop()
@@ -1261,7 +1261,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret46, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2491(1), flab=loop_27$0(level=1)), (atstype_boxed, atstype_boxed), atstype_boxed)(arg0, arg1)) ;
+ATSINSmove(tmpret46, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2492(1), flab=loop_27$0(level=1)), (atstype_boxed, atstype_boxed), atstype_boxed)(arg0, arg1)) ;
 
 /*
 INSletpop()

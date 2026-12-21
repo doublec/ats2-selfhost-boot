@@ -562,7 +562,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Etyrec(flt0; npf=-1; map=S2Eapp(S2Ecst(symmap); S2Evar(itm(9187))), maplst=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(9187))), savedlst=S2Eapp(S2Ecst(List_vt); S2Etyrec(flt0; npf=-1; 0=S2Eapp(S2Ecst(symmap); S2Evar(itm(9187))), 1=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(9187))))), pervasive=S2Eapp(S2Ecst(symmap); S2Evar(itm(9187)))))
+tmpsub = Some(a(5008) -> S2Etyrec(flt0; npf=-1; map=S2Eapp(S2Ecst(symmap); S2Evar(itm(9186))), maplst=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(9186))), savedlst=S2Eapp(S2Ecst(List_vt); S2Etyrec(flt0; npf=-1; 0=S2Eapp(S2Ecst(symmap); S2Evar(itm(9186))), 1=S2Eapp(S2Ecst(symmaplst); S2Evar(itm(9186))))), pervasive=S2Eapp(S2Ecst(symmap); S2Evar(itm(9186)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__3__1()

@@ -1749,7 +1749,7 @@ ATSstatic()
 /*
 imparg = a(6101)
 tmparg = S2Evar(a(6101))
-tmpsub = Some(a(6101) -> S2Eexi(n$13076(19136); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(lamlp), S2Evar(n$13076(19136)))))
+tmpsub = Some(a(6101) -> S2Eexi(n$13071(19130); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(lamlp), S2Evar(n$13071(19130)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ref_make_elt__2__1(atstype_boxed arg0)
@@ -1804,7 +1804,7 @@ ATSstatic()
 /*
 imparg = a(5008)
 tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Eexi(n$13076(19136); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(lamlp), S2Evar(n$13076(19136)))))
+tmpsub = Some(a(5008) -> S2Eexi(n$13071(19130); ; S2Eapp(S2Ecst(list_vt0ype_int_vtype); S2Ecst(lamlp), S2Evar(n$13071(19130)))))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__4__1()

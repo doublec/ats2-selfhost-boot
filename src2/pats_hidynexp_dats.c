@@ -1833,7 +1833,7 @@ _057_src2_057_pats_hidynexp_056_sats__hidexp_foldat(atstkind_type(atstype_ptrk),
 #if(0)
 ATSextern()
 atstype_boxed
-_057_src2_057_pats_hidynexp_056_sats__hidexp_freeat(atstkind_type(atstype_ptrk), atstype_boxed, atstype_boxed) ;
+_057_src2_057_pats_hidynexp_056_sats__hidexp_freeat(atstkind_type(atstype_ptrk), atstype_boxed, atstkind_type(atstype_ptrk), atstype_boxed) ;
 #endif // end of [QUALIFIED]
 
 #if(0)
@@ -2495,8 +2495,8 @@ ATSreturn(tmpret2) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(9208)
-tmparg = S2Evar(a(9208))
+imparg = a(9207)
+tmparg = S2Evar(a(9207))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
@@ -2567,9 +2567,9 @@ ATSreturn(tmpret4) ;
 
 ATSstatic()
 /*
-imparg = a(9208)
-tmparg = S2Evar(a(9208))
-tmpsub = Some(a(9208) -> S2EVar(6206))
+imparg = a(9207)
+tmparg = S2Evar(a(9207))
+tmpsub = Some(a(9207) -> S2EVar(6213))
 */
 atstkind_t0ype(atstype_bool)
 _057_src2_057_pats_list_056_sats__list_forall_fun__3__1(atstype_boxed arg0, atstype_funptr arg1)
@@ -3581,8 +3581,8 @@ ATSreturn(tmpret89) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(9280), b(9281)
-tmparg = S2Evar(a(9280)); S2Evar(b(9281))
+imparg = a(9279), b(9280)
+tmparg = S2Evar(a(9279)); S2Evar(b(9280))
 tmpsub = None()
 */
 atstype_boxed
@@ -3601,7 +3601,7 @@ letpush(beg)
 /*
 ATSINStmpdec(tmpref99) ;
 */
-ATSINSmove_void(tmp100, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$5039(1), flab=loop_34$0(level=1)), (atstype_boxed, atstype_funptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref99)))) ;
+ATSINSmove_void(tmp100, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$5042(1), flab=loop_34$0(level=1)), (atstype_boxed, atstype_funptr, atsrefarg1_type(atstkind_type(atstype_ptrk))), atsvoid_t0ype)(arg0, arg1, ATSPMVrefarg1(ATSPMVptrof(tmpref99)))) ;
 
 /*
 letpush(end)
@@ -3719,9 +3719,9 @@ ATSreturn_void(tmpret92) ;
 
 ATSstatic()
 /*
-imparg = a(9280), b(9281)
-tmparg = S2Evar(a(9280)); S2Evar(b(9281))
-tmpsub = Some(a(9280) -> S2EVar(6264); b(9281) -> S2EVar(6265))
+imparg = a(9279), b(9280)
+tmparg = S2Evar(a(9279)); S2Evar(b(9280))
+tmpsub = Some(a(9279) -> S2EVar(6271); b(9280) -> S2EVar(6272))
 */
 atstype_boxed
 _057_src2_057_pats_list_056_sats__list_map_fun__33__1(atstype_boxed arg0, atstype_funptr arg1)
@@ -4481,7 +4481,7 @@ ATSreturn(tmpret156) ;
 
 ATSextern()
 atstype_boxed
-_057_src2_057_pats_hidynexp_056_sats__hidexp_freeat(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1, atstype_boxed arg2)
+_057_src2_057_pats_hidynexp_056_sats__hidexp_freeat(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1, atstkind_type(atstype_ptrk) arg2, atstype_boxed arg3)
 {
 /* tmpvardeclst(beg) */
 ATStmpdec(tmpret158, atstype_boxed) ;
@@ -4494,11 +4494,12 @@ ATSINSflab(__patsflab_hidexp_freeat):
 #LINCONSTATUS==1
 */
 ATSINSmove_con1_beg()
-ATSINSmove_con1_new(tmp159, postiats_tysum_10) ;
+ATSINSmove_con1_new(tmp159, postiats_tysum_15) ;
 // #if(1)
 ATSINSstore_con1_tag(tmp159, 23) ;
 // #endif
-ATSINSstore_con1_ofs(tmp159, postiats_tysum_10, atslab__0, arg2) ;
+ATSINSstore_con1_ofs(tmp159, postiats_tysum_15, atslab__0, arg2) ;
+ATSINSstore_con1_ofs(tmp159, postiats_tysum_15, atslab__1, arg3) ;
 ATSINSmove_con1_end()
 ATSINSmove(tmpret158, _057_src2_057_pats_hidynexp_056_sats__hidexp_make_node(arg0, arg1, tmp159)) ;
 
@@ -5991,7 +5992,7 @@ ATSstatic()
 /*
 imparg = a(6387)
 tmparg = S2Evar(a(6387))
-tmpsub = Some(a(6387) -> S2Eexi(b$14169(20353); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Etyrec(box; npf=-1; hidecl_loc=S2Ecst(loc_t), hidecl_node=S2Ecst(hidecl_node)), S2Evar(b$14169(20353)))))
+tmpsub = Some(a(6387) -> S2Eexi(b$14161(20344); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Etyrec(box; npf=-1; hidecl_loc=S2Ecst(loc_t), hidecl_node=S2Ecst(hidecl_node)), S2Evar(b$14161(20344)))))
 */
 atsvoid_t0ype
 ATSLIB_056_prelude_056_unsafe__ptr0_set__107__1(atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1)
@@ -6806,7 +6807,7 @@ ATSstatic()
 /*
 imparg = a(6384)
 tmparg = S2Evar(a(6384))
-tmpsub = Some(a(6384) -> S2Eexi(b$14283(20467); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Eapp(S2Ecst(d2cstmap_type); S2Eexi(n$14282(20466); ; S2Eapp(S2Ecst(list_t0ype_int_type); S2Etyrec(box; npf=-1; hiimpdec_loc=S2Ecst(loc_t), hiimpdec_knd=S2Ecst(int), hiimpdec_cst=S2Ecst(d2cst), hiimpdec_imparg=S2Ecst(s2varlst), hiimpdec_tmparg=S2Ecst(s2explstlst), hiimpdec_def=S2Ecst(hidexp), hiimpdec_funlab=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_funlab_type)), hiimpdec_instrlst=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_instrlst_type))), S2Evar(n$14282(20466))))), S2Evar(b$14283(20467)))))
+tmpsub = Some(a(6384) -> S2Eexi(b$14275(20458); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Eapp(S2Ecst(d2cstmap_type); S2Eexi(n$14274(20457); ; S2Eapp(S2Ecst(list_t0ype_int_type); S2Etyrec(box; npf=-1; hiimpdec_loc=S2Ecst(loc_t), hiimpdec_knd=S2Ecst(int), hiimpdec_cst=S2Ecst(d2cst), hiimpdec_imparg=S2Ecst(s2varlst), hiimpdec_tmparg=S2Ecst(s2explstlst), hiimpdec_def=S2Ecst(hidexp), hiimpdec_funlab=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_funlab_type)), hiimpdec_instrlst=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_instrlst_type))), S2Evar(n$14274(20457))))), S2Evar(b$14275(20458)))))
 */
 atstype_boxed
 ATSLIB_056_prelude_056_unsafe__ptr0_get__135__1(atstkind_type(atstype_ptrk) arg0)
@@ -6864,7 +6865,7 @@ ATSstatic()
 /*
 imparg = a(6384)
 tmparg = S2Evar(a(6384))
-tmpsub = Some(a(6384) -> S2Eexi(b$14288(20472); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Eapp(S2Ecst(d2varmap_type); S2Etyrec(box; npf=-1; hifundec_loc=S2Ecst(loc_t), hifundec_var=S2Ecst(d2var), hifundec_imparg=S2Ecst(s2varlst), hifundec_def=S2Ecst(hidexp), hifundec_hidecl=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_hidecl_type)), hifundec_funlab=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_funlab_type)))), S2Evar(b$14288(20472)))))
+tmpsub = Some(a(6384) -> S2Eexi(b$14280(20463); ; S2Eapp(S2Ecst(option_t0ype_bool_type); S2Eapp(S2Ecst(d2varmap_type); S2Etyrec(box; npf=-1; hifundec_loc=S2Ecst(loc_t), hifundec_var=S2Ecst(d2var), hifundec_imparg=S2Ecst(s2varlst), hifundec_def=S2Ecst(hidexp), hifundec_hidecl=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_hidecl_type)), hifundec_funlab=S2Eapp(S2Ecst(Option); S2Ecst(hidynexp_funlab_type)))), S2Evar(b$14280(20463)))))
 */
 atstype_boxed
 ATSLIB_056_prelude_056_unsafe__ptr0_get__135__2(atstkind_type(atstype_ptrk) arg0)

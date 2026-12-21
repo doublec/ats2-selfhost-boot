@@ -3488,7 +3488,7 @@ letpush(beg)
 letpush(end)
 */
 
-ATSINSmove(tmpret141, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2385(1), flab=loop_64$0(level=1)), (atsrefarg0_type(atstype_boxed), atstkind_t0ype(atstype_int)), atstkind_t0ype(atstype_int))(ATSPMVrefarg0(arg0), ATSPMVi0nt(0))) ;
+ATSINSmove(tmpret141, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2386(1), flab=loop_64$0(level=1)), (atsrefarg0_type(atstype_boxed), atstkind_t0ype(atstype_int)), atstkind_t0ype(atstype_int))(ATSPMVrefarg0(arg0), ATSPMVi0nt(0))) ;
 
 /*
 INSletpop()
@@ -3677,7 +3677,7 @@ letpush(end)
 /*
 letpush(beg)
 */
-ATSINSmove_void(tmp157, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2472(1), flab=loop_69$0(level=1)), (atsrefarg1_type(atstype_boxed), atstype_boxed), atsvoid_t0ype)(ATSPMVrefarg1(ATSPMVptrof(tmpref156)), arg1)) ;
+ATSINSmove_void(tmp157, ATSfunclo_fun(PMVd2vfunlab(d2v=loop$2473(1), flab=loop_69$0(level=1)), (atsrefarg1_type(atstype_boxed), atstype_boxed), atsvoid_t0ype)(ATSPMVrefarg1(ATSPMVptrof(tmpref156)), arg1)) ;
 
 /*
 letpush(end)
