@@ -98,6 +98,8 @@ staload-prologues(beg)
 
 #include "pats_location.cats"
 
+#include "pats_error.cats"
+
 #include "pats_location.cats"
 
 #include "pats_location.cats"
@@ -1690,8 +1692,8 @@ ATSreturn(tmpret4) ;
 #if(0)
 ATSextern()
 /*
-imparg = a(5008)
-tmparg = S2Evar(a(5008))
+imparg = a(5013)
+tmparg = S2Evar(a(5013))
 tmpsub = None()
 */
 atstkind_type(atstype_ptrk)
@@ -1711,9 +1713,9 @@ ATSreturn(tmpret7) ;
 
 ATSstatic()
 /*
-imparg = a(5008)
-tmparg = S2Evar(a(5008))
-tmpsub = Some(a(5008) -> S2Etyrec(flt0; npf=-1; sym=S2Ecst(symbol), cst=S2Ecst(s2cstnul)))
+imparg = a(5013)
+tmparg = S2Evar(a(5013))
+tmpsub = Some(a(5013) -> S2Etyrec(flt0; npf=-1; sym=S2Ecst(symbol), cst=S2Ecst(s2cstnul)))
 */
 atstkind_type(atstype_ptrk)
 ATSLIB_056_prelude__ptr_alloc__5__1()

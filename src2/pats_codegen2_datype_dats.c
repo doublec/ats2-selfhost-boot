@@ -610,9 +610,10 @@ ATSstatic()
 atsvoid_t0ype
 auxfun0_3__cfun
 (
-auxfun0_3__closure_t0ype *p_cenv
+atstype_cloptr p_clo
 )
 {
+auxfun0_3__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxfun0_3(p_cenv->env0, p_cenv->env1)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -648,9 +649,10 @@ ATSstatic()
 atsvoid_t0ype
 auxfun1_4__cfun
 (
-auxfun1_4__closure_t0ype *p_cenv, atstype_boxed arg0
+atstype_cloptr p_clo, atstype_boxed arg0
 )
 {
+auxfun1_4__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxfun1_4(p_cenv->env0, p_cenv->env1, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -685,9 +687,10 @@ ATSstatic()
 atsvoid_t0ype
 auxcon_5__cfun
 (
-auxcon_5__closure_t0ype *p_cenv, atstkind_type(atstype_ptrk) arg0
+atstype_cloptr p_clo, atstkind_type(atstype_ptrk) arg0
 )
 {
+auxcon_5__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxcon_5(p_cenv->env0, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -721,9 +724,10 @@ ATSstatic()
 atsvoid_t0ype
 auxconlst_6__cfun
 (
-auxconlst_6__closure_t0ype *p_cenv, atstype_boxed arg0
+atstype_cloptr p_clo, atstype_boxed arg0
 )
 {
+auxconlst_6__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxconlst_6(p_cenv->env0, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -758,9 +762,10 @@ ATSstatic()
 atsvoid_t0ype
 auxfun0_11__cfun
 (
-auxfun0_11__closure_t0ype *p_cenv
+atstype_cloptr p_clo
 )
 {
+auxfun0_11__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxfun0_11(p_cenv->env0, p_cenv->env1)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -796,9 +801,10 @@ ATSstatic()
 atsvoid_t0ype
 auxfun1_12__cfun
 (
-auxfun1_12__closure_t0ype *p_cenv, atstype_boxed arg0
+atstype_cloptr p_clo, atstype_boxed arg0
 )
 {
+auxfun1_12__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxfun1_12(p_cenv->env0, p_cenv->env1, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -833,9 +839,10 @@ ATSstatic()
 atsvoid_t0ype
 auxcon_13__cfun
 (
-auxcon_13__closure_t0ype *p_cenv, atstkind_type(atstype_ptrk) arg0
+atstype_cloptr p_clo, atstkind_type(atstype_ptrk) arg0
 )
 {
+auxcon_13__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxcon_13(p_cenv->env0, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -869,9 +876,10 @@ ATSstatic()
 atsvoid_t0ype
 auxconlst_14__cfun
 (
-auxconlst_14__closure_t0ype *p_cenv, atstype_boxed arg0
+atstype_cloptr p_clo, atstype_boxed arg0
 )
 {
+auxconlst_14__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxconlst_14(p_cenv->env0, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()

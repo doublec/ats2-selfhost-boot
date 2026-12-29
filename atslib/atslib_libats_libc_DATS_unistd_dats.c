@@ -199,7 +199,7 @@ atslib_libats_libc_dup2_fildes
 ) {
   int flags ;
 //
-  flags = fcntl(fd, F_GETFD) ;
+  flags = fcntl(fd2, F_GETFD) ;
 //
   if (flags >= 0) {
     errno = EINVAL ; return -1 ; // [fd2] in use

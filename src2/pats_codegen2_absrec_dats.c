@@ -745,9 +745,10 @@ ATSstatic()
 atsvoid_t0ype
 auxproc_13__cfun
 (
-auxproc_13__closure_t0ype *p_cenv, atstype_boxed arg0
+atstype_cloptr p_clo, atstype_boxed arg0
 )
 {
+auxproc_13__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxproc_13(p_cenv->env0, p_cenv->env1, p_cenv->env2, p_cenv->env3, arg0)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -787,9 +788,10 @@ ATSstatic()
 atsvoid_t0ype
 auxdecl_14__cfun
 (
-auxdecl_14__closure_t0ype *p_cenv, atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1
+atstype_cloptr p_clo, atstkind_type(atstype_ptrk) arg0, atstype_boxed arg1
 )
 {
+auxdecl_14__closure_t0ype *p_cenv = p_clo ;
 ATSFCreturn_void(auxdecl_14(p_cenv->env0, p_cenv->env1, p_cenv->env2, p_cenv->env3, arg0, arg1)) ;
 } /* end of [cfun] */
 ATSstatic()
@@ -1026,8 +1028,8 @@ ATSreturn_void(tmpret3) ;
 #if(0)
 ATSextern()
 /*
-imparg = tk(4894)
-tmparg = S2Evar(tk(4894))
+imparg = tk(4899)
+tmparg = S2Evar(tk(4899))
 tmpsub = None()
 */
 atstkind_t0ype(atstype_bool)
@@ -1039,9 +1041,9 @@ ATStmpdec(tmp9, atstkind_t0ype(atstyvar_type(tk))) ;
 /* tmpvardeclst(end) */
 ATSfunbody_beg()
 ATSINSflab(__patsflab_gt_g0int_int):
-ATSINSmove(tmp9, PMVtmpltcst(g0int2int<S2Eextkind(atstype_int), S2Evar(tk(4894))>)(arg1)) ;
+ATSINSmove(tmp9, PMVtmpltcst(g0int2int<S2Eextkind(atstype_int), S2Evar(tk(4899))>)(arg1)) ;
 
-ATSINSmove(tmpret8, PMVtmpltcst(g0int_gt<S2Evar(tk(4894))>)(arg0, tmp9)) ;
+ATSINSmove(tmpret8, PMVtmpltcst(g0int_gt<S2Evar(tk(4899))>)(arg0, tmp9)) ;
 
 ATSfunbody_end()
 ATSreturn(tmpret8) ;
@@ -1050,9 +1052,9 @@ ATSreturn(tmpret8) ;
 
 ATSstatic()
 /*
-imparg = tk(4894)
-tmparg = S2Evar(tk(4894))
-tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
+imparg = tk(4899)
+tmparg = S2Evar(tk(4899))
+tmpsub = Some(tk(4899) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__3__1(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
@@ -1243,9 +1245,9 @@ ATSreturn_void(tmpret23) ;
 
 ATSstatic()
 /*
-imparg = tk(4894)
-tmparg = S2Evar(tk(4894))
-tmpsub = Some(tk(4894) -> S2Eextkind(atstype_int))
+imparg = tk(4899)
+tmparg = S2Evar(tk(4899))
+tmpsub = Some(tk(4899) -> S2Eextkind(atstype_int))
 */
 atstkind_t0ype(atstype_bool)
 ATSLIB_056_prelude__gt_g0int_int__3__2(atstkind_t0ype(atstype_int) arg0, atstkind_t0ype(atstype_int) arg1)
